@@ -1,0 +1,15 @@
+--- before-normalised
++++ after-normalised
+@@ -15,6 +15,12 @@
+ ### Why this series
+ 
+ This series is for builders who can already produce answers with an LLM, RAG pipeline or agent, but cannot yet prove the system works: good retrieval recall can still end in a wrong answer, and successful tool calls can still miss the business objective. It builds on the evaluation, prompt-evaluation and enterprise-RAG evaluation prerequisites above, and it supplies the measurement layer that production and governance decisions later depend on.
++
++### Verify
++
++<b>Readiness check:</b> you can name which system you are evaluating — LLM, RAG pipeline or agent — and state its intended outcome in one sentence, so metrics can be tied to that outcome.
++
++<b>Completion check:</b> for that system you can present component-level and end-to-end results side by side, explain one failure mode behind each weak metric, and show how latency and cost were measured alongside quality.
+ 
+ <page url="https://app.notion.com/p/40dce9e8954181a1a19be2bf239f9460">
+ 1. The complete evaluation landscape

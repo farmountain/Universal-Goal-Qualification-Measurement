@@ -1,0 +1,13 @@
+--- before-normalised
++++ after-normalised
+@@ -3,6 +3,10 @@
+ </callout>
+ 
+ A personal, hands-on learning journey through LangChain, LangGraph and other open-source tools — code-named <b>Open Agent Reliability Lab (OARL)</b>: build an agent that can reason, retrieve knowledge, use tools, maintain state, interact with a real environment, recover from failures, and prove that it achieved its goal. LangChain teaches the components; LangGraph teaches the control system. Every lab answers: what problem the abstraction solves, what state it introduces, what can fail, how we observe and recover, and how we prove the outcome.
++
++### Why this series
++
++This series is for readers who can call a model but cannot yet make an agent reliable: state, tools, recovery and proof of outcome are where demos usually break. It sits after the structured-output and system-prompt prerequisites named above, and it prepares the ground for later work on agent architecture and evaluation by building the LangChain components and the LangGraph control system hands-on, lab by lab.
+ 
+ <page url="https://app.notion.com/p/277ce9e8954180988abadfb6d7d085d8">
+ Lab 0: Pre-requisites (Provider SDKs, .env, Model Router)

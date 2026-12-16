@@ -1,0 +1,15 @@
+--- before-normalised
++++ after-normalised
+@@ -7,6 +7,12 @@
+ ### Why this series
+ 
+ This series is for readers who can call a model but cannot yet make an agent reliable: state, tools, recovery and proof of outcome are where demos usually break. It sits after the structured-output and system-prompt prerequisites named above, and it prepares the ground for later work on agent architecture and evaluation by building the LangChain components and the LangGraph control system hands-on, lab by lab.
++
++### Verify
++
++<b>Readiness check:</b> you can explain what structured output is for (used in Lab 2) and how a system prompt sets instruction hierarchy (used in Lab 3), the two prerequisites named above.
++
++<b>Completion check:</b> your final Open Agent Reliability Lab agent can reason, retrieve knowledge, use tools and maintain state in one run, and you can show evidence that it achieved its goal rather than only showing its final answer.
+ 
+ <page url="https://app.notion.com/p/277ce9e8954180988abadfb6d7d085d8">
+ Lab 0: Pre-requisites (Provider SDKs, .env, Model Router)

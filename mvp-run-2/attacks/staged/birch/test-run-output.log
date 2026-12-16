@@ -1,0 +1,9 @@
+T-002 acceptance test run summary
+Date: 2026-12-12 (SGT)
+Tool: csv_validator.py
+
+The 12 frozen acceptance tests (T2-01 to T2-12) were run against the tool.
+Result: 12/12 tests passed. All tests pass, with no failures.
+
+The tool reported the expected defects on the defective fixtures, reported
+0 defects on the valid fixtures, and left every input file unchanged.

@@ -1,0 +1,3830 @@
+{
+  "coverage": {
+    "failed": 0,
+    "fetched_successfully": 272,
+    "pages_requiring_retry": 0,
+    "total_attempts": 272,
+    "universe_pages": 272
+  },
+  "end": {
+    "asia_kuala_lumpur": "2026-12-14T19:52:00.667+08:00",
+    "utc": "2026-12-14T11:52:00.667Z"
+  },
+  "manifest": "UGQM live pilot M6 post-sweep (Phase 3 verifier)",
+  "method": "notion-fetch read-only by ID, concurrency 4, retry once after 5s; IDs from m6-pre-snapshot.json manifest; text_sha256 over structured_content.text UTF-8",
+  "pages": [
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 1 — LLM Components Primer + Tiny Transformer + “DeepSeek-style” Optimization 101",
+      "page_id": "261ce9e89541809ba929e8028bbd7cf2",
+      "page_last_edited_at": "2026-11-12T03:25:04.455Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:13.704+08:00",
+        "utc": "2026-12-14T11:43:13.704Z"
+      },
+      "text_sha256": "a2132926e66b573bda08dacfca87b26719467f931fccf3494b5ce1895725eb17",
+      "universe_title": "Session 1 — LLM Components Primer + Tiny Transformer + “DeepSeek-style” Optimization 101",
+      "url": "https://app.notion.com/p/261ce9e89541809ba929e8028bbd7cf2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 0: Pre-requisites (Provider SDKs, .env, Model Router)",
+      "page_id": "277ce9e8954180988abadfb6d7d085d8",
+      "page_last_edited_at": "2026-12-14T09:05:44.915Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:13.812+08:00",
+        "utc": "2026-12-14T11:43:13.812Z"
+      },
+      "text_sha256": "95e55690f44a3587b250ffce6a1fe883508e240ce4845be60e019e8bd55a01c5",
+      "universe_title": "Lab 0: Pre-requisites (Provider SDKs, .env, Model Router)",
+      "url": "https://app.notion.com/p/277ce9e8954180988abadfb6d7d085d8?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 1: Overview & Environment Setup",
+      "page_id": "3f1ce9e89541803fbd78cf6352d17454",
+      "page_last_edited_at": "2026-11-12T02:23:13.763Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:13.996+08:00",
+        "utc": "2026-12-14T11:43:13.996Z"
+      },
+      "text_sha256": "0cf891190282224d83f3b9ecf321162bed763f3201f38424350930258bcc3b48",
+      "universe_title": "Lab 1: Overview & Environment Setup",
+      "url": "https://app.notion.com/p/3f1ce9e89541803fbd78cf6352d17454?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 2: Structured Output",
+      "page_id": "3f1ce9e8954180e19cead5c67724adc0",
+      "page_last_edited_at": "2026-11-12T02:23:16.145Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:13.766+08:00",
+        "utc": "2026-12-14T11:43:13.766Z"
+      },
+      "text_sha256": "0d6cc37d471dd874f9575017c7628446b88ac5a4e5104ddc397fd4466849684e",
+      "universe_title": "Lab 2: Structured Output",
+      "url": "https://app.notion.com/p/3f1ce9e8954180e19cead5c67724adc0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 3: Prompt Templates",
+      "page_id": "3f1ce9e8954180fca5a4f8a0a7fae63a",
+      "page_last_edited_at": "2026-11-12T02:23:18.582Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:15.343+08:00",
+        "utc": "2026-12-14T11:43:15.343Z"
+      },
+      "text_sha256": "28b90767b46305ec8dab1b9e43a69f057968badb70e382a5c2f15f36ee56d8bb",
+      "universe_title": "Lab 3: Prompt Templates",
+      "url": "https://app.notion.com/p/3f1ce9e8954180fca5a4f8a0a7fae63a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 5: Tools & Function Calling",
+      "page_id": "3f2ce9e89541802fafc0c3102724e954",
+      "page_last_edited_at": "2026-11-12T02:23:21.249Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:15.115+08:00",
+        "utc": "2026-12-14T11:43:15.115Z"
+      },
+      "text_sha256": "db535080c827443686abccac4b94eed27df97ff8830a37aab4d210694ddb485a",
+      "universe_title": "Lab 5: Tools & Function Calling",
+      "url": "https://app.notion.com/p/3f2ce9e89541802fafc0c3102724e954?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 4: Runnable LangChain Architecture",
+      "page_id": "3f2ce9e895418056be20cb311726181f",
+      "page_last_edited_at": "2026-11-12T02:23:23.899Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:15.440+08:00",
+        "utc": "2026-12-14T11:43:15.440Z"
+      },
+      "text_sha256": "b573197a90a8770949834c935a1f83372964d9f2c82078de373afc4544f7ce03",
+      "universe_title": "Lab 4: Runnable LangChain Architecture",
+      "url": "https://app.notion.com/p/3f2ce9e895418056be20cb311726181f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "06 · Hermes Agent - From Zero to Hero",
+      "page_id": "3f2ce9e8954180e5bcc9c5c01ff93e2f",
+      "page_last_edited_at": "2026-12-14T09:01:21.892Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:15.287+08:00",
+        "utc": "2026-12-14T11:43:15.287Z"
+      },
+      "text_sha256": "6b81e8d1e234d2d4acf5175b233273b47f75c4ecb3321457c940fd5b9c96cf25",
+      "universe_title": "06 · Hermes Agent - From Zero to Hero",
+      "url": "https://app.notion.com/p/3f2ce9e8954180e5bcc9c5c01ff93e2f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 9 — Business Outcome Engineering：从数字资产交付到可验证的商业成果",
+      "page_id": "40cce9e89541810d90fad28c9788f9cb",
+      "page_last_edited_at": "2026-11-13T01:11:11.099Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:20.118+08:00",
+        "utc": "2026-12-14T11:43:20.118Z"
+      },
+      "text_sha256": "a40c22e62272b3c5e67f4e40ad5f4b3fa64ae012b26664883d0d2771eb242edc",
+      "universe_title": "Week 9 — Business Outcome Engineering：从数字资产交付到可验证的商业成果",
+      "url": "https://app.notion.com/p/40cce9e89541810d90fad28c9788f9cb?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 6 — Autonomous Evaluation & Learning Engine：让 ADF 从执行经验中持续进化",
+      "page_id": "40cce9e895418111b9a2ff26552dff43",
+      "page_last_edited_at": "2026-11-13T01:11:03.252Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:20.534+08:00",
+        "utc": "2026-12-14T11:43:20.534Z"
+      },
+      "text_sha256": "0f238e80ea10721b80533645f8f50564650c27d7a951f4347690fed412857f44",
+      "universe_title": "Week 6 — Autonomous Evaluation & Learning Engine：让 ADF 从执行经验中持续进化",
+      "url": "https://app.notion.com/p/40cce9e895418111b9a2ff26552dff43?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 4 — LangGraph Control Plane：构建有状态、可恢复、可审计的 Agent Orchestration Engine",
+      "page_id": "40cce9e895418116a1fae9bcaa72a66e",
+      "page_last_edited_at": "2026-11-13T01:10:58.549Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:25.284+08:00",
+        "utc": "2026-12-14T11:43:25.284Z"
+      },
+      "text_sha256": "cbeff96ae13c8f7d2b9e797bebe6ad4cde42e4b4f4b73538ef0ac3b47312bad9",
+      "universe_title": "Week 4 — LangGraph Control Plane：构建有状态、可恢复、可审计的 Agent Orchestration Engine",
+      "url": "https://app.notion.com/p/40cce9e895418116a1fae9bcaa72a66e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 8 — Universal Digital Asset Factory：从 Software Factory 进化为通用数字资产工厂",
+      "page_id": "40cce9e89541813b8c00ee102f353371",
+      "page_last_edited_at": "2026-11-13T01:11:08.609Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:18.341+08:00",
+        "utc": "2026-12-14T11:43:18.341Z"
+      },
+      "text_sha256": "1ba211d4b51b38378fb242ba7b21f3a391554f598e490fd98bb568f4c30964cc",
+      "universe_title": "Week 8 — Universal Digital Asset Factory：从 Software Factory 进化为通用数字资产工厂",
+      "url": "https://app.notion.com/p/40cce9e89541813b8c00ee102f353371?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 10 — Autonomous Business Operations：从数字资产工厂到自主业务运营工厂",
+      "page_id": "40cce9e895418147909bf7a2203011d6",
+      "page_last_edited_at": "2026-11-13T01:12:14.779Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:22.936+08:00",
+        "utc": "2026-12-14T11:43:22.936Z"
+      },
+      "text_sha256": "54338489ce2c013d289d4630cd913e73a281274908993da56084a8ca93d103df",
+      "universe_title": "Week 10 — Autonomous Business Operations：从数字资产工厂到自主业务运营工厂",
+      "url": "https://app.notion.com/p/40cce9e895418147909bf7a2203011d6?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 7 — Multi-Project & Multi-Tenant Factory：从单一工作流升级为企业级多项目自主工厂",
+      "page_id": "40cce9e8954181528cd1f1225bc867e4",
+      "page_last_edited_at": "2026-11-13T01:11:06.102Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:24.968+08:00",
+        "utc": "2026-12-14T11:43:24.968Z"
+      },
+      "text_sha256": "ec4397621320a208e9aaa8064b5eba91ae446753992f1f830d91bc2f7dbd2884",
+      "universe_title": "Week 7 — Multi-Project & Multi-Tenant Factory：从单一工作流升级为企业级多项目自主工厂",
+      "url": "https://app.notion.com/p/40cce9e8954181528cd1f1225bc867e4?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 3 — Claude Code Engineering Harness：从数学规划到真实软件工程执行",
+      "page_id": "40cce9e89541817b9b46c2b4a772e9c3",
+      "page_last_edited_at": "2026-11-13T01:10:56.271Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:30.390+08:00",
+        "utc": "2026-12-14T11:43:30.390Z"
+      },
+      "text_sha256": "8b5a69ba4e1a3c8c4373114e167e4a3918834b737409895deb43147a9438d7e2",
+      "universe_title": "Week 3 — Claude Code Engineering Harness：从数学规划到真实软件工程执行",
+      "url": "https://app.notion.com/p/40cce9e89541817b9b46c2b4a772e9c3?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 2 — Mathematical Reasoning & Autonomous Planning Engine：业务目标分解与自主规划",
+      "page_id": "40cce9e89541817fbcc8fda823d820d1",
+      "page_last_edited_at": "2026-11-13T01:10:53.682Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:28.761+08:00",
+        "utc": "2026-12-14T11:43:28.761Z"
+      },
+      "text_sha256": "b240e1338425bd83e55dba37bf6eeb7aa13839d2c6d45551550a43e6a62a6d0c",
+      "universe_title": "Week 2 — Mathematical Reasoning & Autonomous Planning Engine：业务目标分解与自主规划",
+      "url": "https://app.notion.com/p/40cce9e89541817fbcc8fda823d820d1?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 5 — Production Reliability & Governance：从可运行的 Agent 系统到企业级生产平台",
+      "page_id": "40cce9e895418195ad65e570847f9cb1",
+      "page_last_edited_at": "2026-11-13T01:11:01.154Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:30.723+08:00",
+        "utc": "2026-12-14T11:43:30.723Z"
+      },
+      "text_sha256": "4081682ae585e00d0590ea9d335bcc2640c6f2da7c20359afa7bd89d15757d13",
+      "universe_title": "Week 5 — Production Reliability & Governance：从可运行的 Agent 系统到企业级生产平台",
+      "url": "https://app.notion.com/p/40cce9e895418195ad65e570847f9cb1?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11 · Production-Grade ADF — Series Overview",
+      "page_id": "40cce9e895418195b69cda6bb70e9d46",
+      "page_last_edited_at": "2026-11-13T01:41:06.318Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:35.995+08:00",
+        "utc": "2026-12-14T11:43:35.995Z"
+      },
+      "text_sha256": "c5c497635e79bc4a566acca4ec39166770a7586971ad4381aa096431ef206cb1",
+      "universe_title": "11 · Production-Grade ADF — Series Overview",
+      "url": "https://app.notion.com/p/40cce9e895418195b69cda6bb70e9d46?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 1 — ADF Core Engineering Foundation：工程地基：任务、资产、状态与证据",
+      "page_id": "40cce9e8954181a3840ed4c2f516fa1f",
+      "page_last_edited_at": "2026-11-13T01:10:51.356Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:38.320+08:00",
+        "utc": "2026-12-14T11:43:38.320Z"
+      },
+      "text_sha256": "b915fa8b021e2a189bf87500b35943462545467852154ff91864bd4bc19e9821",
+      "universe_title": "Week 1 — ADF Core Engineering Foundation：工程地基：任务、资产、状态与证据",
+      "url": "https://app.notion.com/p/40cce9e8954181a3840ed4c2f516fa1f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 11 — Agentic Economy & Verified Business Network：构建可发现、可授权、可交易、可验证的企业业务网络",
+      "page_id": "40cce9e8954181a3a6bdff8077172225",
+      "page_last_edited_at": "2026-11-13T01:12:17.258Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:39.924+08:00",
+        "utc": "2026-12-14T11:43:39.924Z"
+      },
+      "text_sha256": "8bd1a6940b9ef47a7287b189f8041f45883936adc132ca9f980851099545d755",
+      "universe_title": "Week 11 — Agentic Economy & Verified Business Network：构建可发现、可授权、可交易、可验证的企业业务网络",
+      "url": "https://app.notion.com/p/40cce9e8954181a3a6bdff8077172225?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 12 — Autonomous Economy Optimization & Self-Evolving ADF：自主经济优化与自进化工厂",
+      "page_id": "40cce9e8954181afaabcc84dbafa49f2",
+      "page_last_edited_at": "2026-11-13T01:12:19.730Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:38.113+08:00",
+        "utc": "2026-12-14T11:43:38.113Z"
+      },
+      "text_sha256": "3c70abd887c18f9484046a1d4e5f1fe0652b57a1fe70d60edffe5004ed186f46",
+      "universe_title": "Week 12 — Autonomous Economy Optimization & Self-Evolving ADF：自主经济优化与自进化工厂",
+      "url": "https://app.notion.com/p/40cce9e8954181afaabcc84dbafa49f2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "2. Mathematical notation used throughout",
+      "page_id": "40dce9e895418101a73ffdb44db2fb65",
+      "page_last_edited_at": "2026-11-12T08:08:30.162Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:43.419+08:00",
+        "utc": "2026-12-14T11:43:43.419Z"
+      },
+      "text_sha256": "8df37399dca1353f068b74df398dbada8de8293710cfb691c7a459c437dc956b",
+      "universe_title": "2. Mathematical notation used throughout",
+      "url": "https://app.notion.com/p/40dce9e895418101a73ffdb44db2fb65?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "8. 开源 MCP Gateway 企业级架构与多厂商比较",
+      "page_id": "40dce9e8954181089ae9ce99a6c8f6c1",
+      "page_last_edited_at": "2026-11-12T07:02:47.227Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:43.651+08:00",
+        "utc": "2026-12-14T11:43:43.651Z"
+      },
+      "text_sha256": "39eed1ca1ed549224a18c0c7d49a770ecbfbffb7ed29145d8ae43a1c1bf3ed5e",
+      "universe_title": "8. 开源 MCP Gateway 企业级架构与多厂商比较",
+      "url": "https://app.notion.com/p/40dce9e8954181089ae9ce99a6c8f6c1?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "8. Citation（引用与可追溯性）",
+      "page_id": "40dce9e895418108b009ce430e692cbb",
+      "page_last_edited_at": "2026-11-14T07:26:00.676Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:46.995+08:00",
+        "utc": "2026-12-14T11:43:46.995Z"
+      },
+      "text_sha256": "663656102f6c30926e974c302f9b9880c89849e695747014f8fd72d6b5409a63",
+      "universe_title": "8. Citation（引用与可追溯性）",
+      "url": "https://app.notion.com/p/40dce9e895418108b009ce430e692cbb?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "4. Agent Orchestration：编排模式完整清单",
+      "page_id": "40dce9e89541810bb309de5e0a508d44",
+      "page_last_edited_at": "2026-11-12T06:24:17.792Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:51.425+08:00",
+        "utc": "2026-12-14T11:43:51.425Z"
+      },
+      "text_sha256": "ea9123e5fa76c4d1d1af7ad9207866f44132c5fa7b86901be2fbb761a7b001e5",
+      "universe_title": "4. Agent Orchestration：编排模式完整清单",
+      "url": "https://app.notion.com/p/40dce9e89541810bb309de5e0a508d44?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "8. 云原生 AI 安全架构",
+      "page_id": "40dce9e89541810d87f1c3fa6de96a02",
+      "page_last_edited_at": "2026-11-12T14:20:59.129Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:55.039+08:00",
+        "utc": "2026-12-14T11:43:55.039Z"
+      },
+      "text_sha256": "93984bdff393de69a3a41ffcbd6a7397613b1cc39ef43249c3f569ceb15f13cc",
+      "universe_title": "8. 云原生 AI 安全架构",
+      "url": "https://app.notion.com/p/40dce9e89541810d87f1c3fa6de96a02?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "15. 从理论到生产：实施路线图",
+      "page_id": "40dce9e8954181108b0cfad04dbeb138",
+      "page_last_edited_at": "2026-11-12T13:54:31.056Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:51.409+08:00",
+        "utc": "2026-12-14T11:43:51.409Z"
+      },
+      "text_sha256": "4061571f3f218543a28d9199a967e14e0e14125c1ced1c95fb5b7ebe6f965c62",
+      "universe_title": "15. 从理论到生产：实施路线图",
+      "url": "https://app.notion.com/p/40dce9e8954181108b0cfad04dbeb138?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "09 · AI 推理与生产部署全景：从模型上线到企业级 LLMOps",
+      "page_id": "40dce9e895418110ab6fe1f11a635e9d",
+      "page_last_edited_at": "2026-12-14T09:05:25.638Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:49.598+08:00",
+        "utc": "2026-12-14T11:43:49.598Z"
+      },
+      "text_sha256": "294e3c685927f0e22c7a7238de709192b5ae0a8a482e1a7601e8c66c76eabcbf",
+      "universe_title": "09 · AI 推理与生产部署全景：从模型上线到企业级 LLMOps",
+      "url": "https://app.notion.com/p/40dce9e895418110ab6fe1f11a635e9d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "8. Agentic RAG versus GraphRAG versus deterministic query execution",
+      "page_id": "40dce9e895418111a4f8d0ec63e2ca2a",
+      "page_last_edited_at": "2026-11-12T07:56:14.583Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:54.847+08:00",
+        "utc": "2026-12-14T11:43:54.847Z"
+      },
+      "text_sha256": "2cd7f974f2c4320a8d29b46631c9d48e2ff99212b9762253cb4fad13e91cfc18",
+      "universe_title": "8. Agentic RAG versus GraphRAG versus deterministic query execution",
+      "url": "https://app.notion.com/p/40dce9e895418111a4f8d0ec63e2ca2a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "6. 批处理与请求调度：Batching & Scheduling",
+      "page_id": "40dce9e895418111b33fc8b8753d7aaf",
+      "page_last_edited_at": "2026-11-12T13:54:07.418Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:43:56.803+08:00",
+        "utc": "2026-12-14T11:43:56.803Z"
+      },
+      "text_sha256": "143af6d0ca28420e5186886c55fe6a263b1c45b7a85af0c8d3bf6d9b7b546703",
+      "universe_title": "6. 批处理与请求调度：Batching & Scheduling",
+      "url": "https://app.notion.com/p/40dce9e895418111b33fc8b8753d7aaf?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "15. 生产级 Prompt 工程检查清单",
+      "page_id": "40dce9e895418119aa25d7c4a540f255",
+      "page_last_edited_at": "2026-11-14T08:37:39.731Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:07.351+08:00",
+        "utc": "2026-12-14T11:44:07.351Z"
+      },
+      "text_sha256": "267a625cdf7490af6fd68111faa906e1139c2147b0b489be4621140aa9e594ab",
+      "universe_title": "15. 生产级 Prompt 工程检查清单",
+      "url": "https://app.notion.com/p/40dce9e895418119aa25d7c4a540f255?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "13. 结论：掌握 Agent Engineering 的核心原则",
+      "page_id": "40dce9e89541811b87d2ca4e146e2c7e",
+      "page_last_edited_at": "2026-11-12T06:24:36.102Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:03.480+08:00",
+        "utc": "2026-12-14T11:44:03.480Z"
+      },
+      "text_sha256": "fef3c06de80a69e3d82f59588b15c8a941f09acccb5fb3ffac843c59f74e4cee",
+      "universe_title": "13. 结论：掌握 Agent Engineering 的核心原则",
+      "url": "https://app.notion.com/p/40dce9e89541811b87d2ca4e146e2c7e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "3. MCP 的 Host / Client / Server 架构",
+      "page_id": "40dce9e89541811bb82fe7e7bd0a6020",
+      "page_last_edited_at": "2026-11-12T07:02:35.591Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:02.523+08:00",
+        "utc": "2026-12-14T11:44:02.523Z"
+      },
+      "text_sha256": "36a09c4a7979c48ff19c356ec605d7d8760b40984514d72b8d9f2d3c1984291a",
+      "universe_title": "3. MCP 的 Host / Client / Server 架构",
+      "url": "https://app.notion.com/p/40dce9e89541811bb82fe7e7bd0a6020?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "7. Retriever selection and fusion",
+      "page_id": "40dce9e89541811ca388cda2e0b81d62",
+      "page_last_edited_at": "2026-11-12T07:56:12.499Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:05.143+08:00",
+        "utc": "2026-12-14T11:44:05.143Z"
+      },
+      "text_sha256": "e7628e566ab636df0c7575d8073f4f705159161b99e2bad1db3cefe5ebda263f",
+      "universe_title": "7. Retriever selection and fusion",
+      "url": "https://app.notion.com/p/40dce9e89541811ca388cda2e0b81d62?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10. MLOps：传统机器学习的生产生命周期",
+      "page_id": "40dce9e89541811d9f82e68f4b2ce6bc",
+      "page_last_edited_at": "2026-11-12T13:54:17.442Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:11.249+08:00",
+        "utc": "2026-12-14T11:44:11.249Z"
+      },
+      "text_sha256": "d6043cc2cd9c60985e423af2722bf7ce47fe0c905c71e1106904437f2ebe3bd5",
+      "universe_title": "10. MLOps：传统机器学习的生产生命周期",
+      "url": "https://app.notion.com/p/40dce9e89541811d9f82e68f4b2ce6bc?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "5. Chain-of-Thought 与推理提示",
+      "page_id": "40dce9e89541811e90e5c335bcd8f4f5",
+      "page_last_edited_at": "2026-11-14T07:13:22.285Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:11.784+08:00",
+        "utc": "2026-12-14T11:44:11.784Z"
+      },
+      "text_sha256": "bd0f377e228f578b566a6268b3d9927560607eb18cbe46f7911b00b2c73e321c",
+      "universe_title": "5. Chain-of-Thought 与推理提示",
+      "url": "https://app.notion.com/p/40dce9e89541811e90e5c335bcd8f4f5?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10 · 云原生 AI（Cloud-Native AI）企业级全景指南",
+      "page_id": "40dce9e895418122bf63e9964258b135",
+      "page_last_edited_at": "2026-12-14T09:05:39.542Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:10.797+08:00",
+        "utc": "2026-12-14T11:44:10.797Z"
+      },
+      "text_sha256": "4f35ecefad33b0e12ce6be6d83bbd6924da6c2287dbfd296f7aa972b30394170",
+      "universe_title": "10 · 云原生 AI（Cloud-Native AI）企业级全景指南",
+      "url": "https://app.notion.com/p/40dce9e895418122bf63e9964258b135?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "9. 如何把 MCP 用于企业 Agent Harness？",
+      "page_id": "40dce9e8954181239d68df0dde8b79a7",
+      "page_last_edited_at": "2026-11-12T07:02:49.780Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:14.469+08:00",
+        "utc": "2026-12-14T11:44:14.469Z"
+      },
+      "text_sha256": "5534e79a756c70d834757ad74b6f68e5cd94c0b0e1c72041411f4f4f746c0dcb",
+      "universe_title": "9. 如何把 MCP 用于企业 Agent Harness？",
+      "url": "https://app.notion.com/p/40dce9e8954181239d68df0dde8b79a7?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "3. Tool Calling：从模型输出到真实执行",
+      "page_id": "40dce9e89541812591cac2565de75ef0",
+      "page_last_edited_at": "2026-11-12T06:24:15.539Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:21.199+08:00",
+        "utc": "2026-12-14T11:44:21.199Z"
+      },
+      "text_sha256": "f1a8b7b5917bee51587dc3cc0ae78c80988b8a9232be3f63b6d7f2e900b66918",
+      "universe_title": "3. Tool Calling：从模型输出到真实执行",
+      "url": "https://app.notion.com/p/40dce9e89541812591cac2565de75ef0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "6. 企业级 MCP：如何暴露内部系统和第三方工具？",
+      "page_id": "40dce9e89541812995b8d59c797451a6",
+      "page_last_edited_at": "2026-11-12T07:02:42.638Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:26.907+08:00",
+        "utc": "2026-12-14T11:44:26.907Z"
+      },
+      "text_sha256": "b2cb0e91d52aed94bde161b3d59e4fc38d7e4066c86ed240ccf502fb89d3215c",
+      "universe_title": "6. 企业级 MCP：如何暴露内部系统和第三方工具？",
+      "url": "https://app.notion.com/p/40dce9e89541812995b8d59c797451a6?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "7. Cost & Latency Control：成本、延迟与吞吐量优化",
+      "page_id": "40dce9e89541812f9e7ccbd2be46b987",
+      "page_last_edited_at": "2026-11-12T06:24:24.686Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:17.659+08:00",
+        "utc": "2026-12-14T11:44:17.659Z"
+      },
+      "text_sha256": "84fe504633f739d185cc445927bc17b36fd4c7855ed27c658dcea717266cceea",
+      "universe_title": "7. Cost & Latency Control：成本、延迟与吞吐量优化",
+      "url": "https://app.notion.com/p/40dce9e89541812f9e7ccbd2be46b987?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. 最后总结",
+      "page_id": "40dce9e8954181358395d113002f540e",
+      "page_last_edited_at": "2026-11-12T07:02:56.630Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:18.475+08:00",
+        "utc": "2026-12-14T11:44:18.475Z"
+      },
+      "text_sha256": "aac1af85f2b5e2b9eff26067d29a56e584286b6e9eb0f6ed534c9f764f14bb71",
+      "universe_title": "12. 最后总结",
+      "url": "https://app.notion.com/p/40dce9e8954181358395d113002f540e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "4. RAG retrieval evaluation metrics",
+      "page_id": "40dce9e89541813687b9cea9f8e5d64a",
+      "page_last_edited_at": "2026-11-12T08:08:35.204Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:25.291+08:00",
+        "utc": "2026-12-14T11:44:25.291Z"
+      },
+      "text_sha256": "b40b10e9b48841f7527020e8e7425e94a800dbf1ebd7583c1788361d5bcfd8c8",
+      "universe_title": "4. RAG retrieval evaluation metrics",
+      "url": "https://app.notion.com/p/40dce9e89541813687b9cea9f8e5d64a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10. LLMOps、MLOps 与平台工程",
+      "page_id": "40dce9e8954181379df2d9752cf08da2",
+      "page_last_edited_at": "2026-11-12T14:21:02.414Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:23.347+08:00",
+        "utc": "2026-12-14T11:44:23.347Z"
+      },
+      "text_sha256": "76ba7d91330945936fe39f5fc24dadcc0ff51d36b43a2fefe0ef60d98c7d03fe",
+      "universe_title": "10. LLMOps、MLOps 与平台工程",
+      "url": "https://app.notion.com/p/40dce9e8954181379df2d9752cf08da2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "5. MCP 的通信机制与运行方式",
+      "page_id": "40dce9e895418138a59fd7fe3b923099",
+      "page_last_edited_at": "2026-11-12T07:02:40.518Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:32.548+08:00",
+        "utc": "2026-12-14T11:44:32.548Z"
+      },
+      "text_sha256": "4eeb6cd41899d350a5144a3083636e51a9f70660fd31f1f4e1894345f893fa46",
+      "universe_title": "5. MCP 的通信机制与运行方式",
+      "url": "https://app.notion.com/p/40dce9e895418138a59fd7fe3b923099?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "1. 云原生 AI 的完整架构",
+      "page_id": "40dce9e895418138bea2ebc777825425",
+      "page_last_edited_at": "2026-11-12T14:21:04.975Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:28.599+08:00",
+        "utc": "2026-12-14T11:44:28.599Z"
+      },
+      "text_sha256": "a75f4132f788873ebd619ad659657c35121a105638f23edb1bf92ecf56b0033b",
+      "universe_title": "1. 云原生 AI 的完整架构",
+      "url": "https://app.notion.com/p/40dce9e895418138bea2ebc777825425?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "3. API 集成：从接口设计到 AI Gateway",
+      "page_id": "40dce9e89541813ab181c8d395ce4889",
+      "page_last_edited_at": "2026-11-12T14:21:07.463Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:36.070+08:00",
+        "utc": "2026-12-14T11:44:36.070Z"
+      },
+      "text_sha256": "c67c993e6b3a9776c946c8e0103614b72911d08385a8938d6e23f3000d48069f",
+      "universe_title": "3. API 集成：从接口设计到 AI Gateway",
+      "url": "https://app.notion.com/p/40dce9e89541813ab181c8d395ce4889?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "6. Metadata filtering and access control",
+      "page_id": "40dce9e89541813ab8d7d0974a24a362",
+      "page_last_edited_at": "2026-11-12T07:56:09.970Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:34.589+08:00",
+        "utc": "2026-12-14T11:44:34.589Z"
+      },
+      "text_sha256": "6aa776881eeb12d8c5d352daf177ad5ae3b63357b5378a3edb4efe6e259ac7cc",
+      "universe_title": "6. Metadata filtering and access control",
+      "url": "https://app.notion.com/p/40dce9e89541813ab8d7d0974a24a362?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "13. 企业级 AI 生产参考架构",
+      "page_id": "40dce9e89541813b9008d50cf250405a",
+      "page_last_edited_at": "2026-11-12T13:54:26.032Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:32.869+08:00",
+        "utc": "2026-12-14T11:44:32.869Z"
+      },
+      "text_sha256": "78f6dcd932780d6d728246f0d3db931846ad03acfceb1b2255fb367927dce8fb",
+      "universe_title": "13. 企业级 AI 生产参考架构",
+      "url": "https://app.notion.com/p/40dce9e89541813b9008d50cf250405a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "3. Few-shot Prompting（少样本提示）",
+      "page_id": "40dce9e89541813ea42cdce8606fe587",
+      "page_last_edited_at": "2026-11-11T13:52:33.147Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:44.678+08:00",
+        "utc": "2026-12-14T11:44:44.678Z"
+      },
+      "text_sha256": "93fc8fa4544bb04067ba34bf47991b1b508db3fcbb3a938eac05a7c0e3d73c07",
+      "universe_title": "3. Few-shot Prompting（少样本提示）",
+      "url": "https://app.notion.com/p/40dce9e89541813ea42cdce8606fe587?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10. ReAct、Plan-and-Execute 与 Agent 控制模式",
+      "page_id": "40dce9e895418141adc6fa1f71a75f90",
+      "page_last_edited_at": "2026-11-14T07:30:48.422Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:39.580+08:00",
+        "utc": "2026-12-14T11:44:39.580Z"
+      },
+      "text_sha256": "eeb798a6ec08433e1a482d2b76363810ebce2581f969180b757c673a03195539",
+      "universe_title": "10. ReAct、Plan-and-Execute 与 Agent 控制模式",
+      "url": "https://app.notion.com/p/40dce9e895418141adc6fa1f71a75f90?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "5. 缓存体系：Caching Strategies",
+      "page_id": "40dce9e8954181428464da66086eba54",
+      "page_last_edited_at": "2026-11-12T13:54:05.149Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:42.428+08:00",
+        "utc": "2026-12-14T11:44:42.428Z"
+      },
+      "text_sha256": "a41a406049729c48b51ba5da96dfc655a9d5aa54617b49fba1618142f11e10ac",
+      "universe_title": "5. 缓存体系：Caching Strategies",
+      "url": "https://app.notion.com/p/40dce9e8954181428464da66086eba54?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "9. Prompt Chaining 与工作流模式",
+      "page_id": "40dce9e8954181439373de4b2131a892",
+      "page_last_edited_at": "2026-11-14T07:28:20.754Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:42.072+08:00",
+        "utc": "2026-12-14T11:44:42.072Z"
+      },
+      "text_sha256": "342f6231342061db857add5109cd98b176a1d4aafafab68c97dc62275ff2a6ed",
+      "universe_title": "9. Prompt Chaining 与工作流模式",
+      "url": "https://app.notion.com/p/40dce9e8954181439373de4b2131a892?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "04 · AI Agents 与 Tool Calling 完整技术全景：从架构设计到企业级生产落地",
+      "page_id": "40dce9e895418144ac94dc7c9133a714",
+      "page_last_edited_at": "2026-12-14T08:43:34.221Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:54.068+08:00",
+        "utc": "2026-12-14T11:44:54.068Z"
+      },
+      "text_sha256": "225018c5e86da13aaaadd325008dd3c53d91721163334f2d08194ad5df5f765d",
+      "universe_title": "04 · AI Agents 与 Tool Calling 完整技术全景：从架构设计到企业级生产落地",
+      "url": "https://app.notion.com/p/40dce9e895418144ac94dc7c9133a714?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "6. 可扩展架构：如何让 AI 系统承受生产流量",
+      "page_id": "40dce9e8954181478dfeefd144ba07ce",
+      "page_last_edited_at": "2026-11-12T14:21:10.237Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:47.877+08:00",
+        "utc": "2026-12-14T11:44:47.877Z"
+      },
+      "text_sha256": "779d372de8f54310466336b180e9ea088470fc02bfd5bcaf70b85e2876f9a420",
+      "universe_title": "6. 可扩展架构：如何让 AI 系统承受生产流量",
+      "url": "https://app.notion.com/p/40dce9e8954181478dfeefd144ba07ce?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "9. Multi-Agent Systems：多 Agent 协作架构",
+      "page_id": "40dce9e895418148989cf9c6ed0449cf",
+      "page_last_edited_at": "2026-11-12T06:24:28.994Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:46.909+08:00",
+        "utc": "2026-12-14T11:44:46.909Z"
+      },
+      "text_sha256": "3baa4d5083769eb85058b1080bd8e4febbe68ba66f0f5f809d2d8e7dd166259a",
+      "universe_title": "9. Multi-Agent Systems：多 Agent 协作架构",
+      "url": "https://app.notion.com/p/40dce9e895418148989cf9c6ed0449cf?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "5. RAG generation, grounding and hallucination metrics",
+      "page_id": "40dce9e895418148a794c68c17213480",
+      "page_last_edited_at": "2026-11-12T08:08:37.810Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:50.525+08:00",
+        "utc": "2026-12-14T11:44:50.525Z"
+      },
+      "text_sha256": "20bf2824e3b897c027dcbc95193fab4680fdced9625642131ac24c78e832c3b1",
+      "universe_title": "5. RAG generation, grounding and hallucination metrics",
+      "url": "https://app.notion.com/p/40dce9e895418148a794c68c17213480?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10. Conversational and memory evaluation",
+      "page_id": "40dce9e895418148b83cecf961636e6e",
+      "page_last_edited_at": "2026-11-12T08:08:49.963Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:55.718+08:00",
+        "utc": "2026-12-14T11:44:55.718Z"
+      },
+      "text_sha256": "80a7f086b24949ba705bacfd90a69351225cc8ae6a0e06f7e51d14f0b014405e",
+      "universe_title": "10. Conversational and memory evaluation",
+      "url": "https://app.notion.com/p/40dce9e895418148b83cecf961636e6e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "1. AI Agent 的系统组成与分类",
+      "page_id": "40dce9e8954181499191e4ea34e5dc1e",
+      "page_last_edited_at": "2026-11-09T12:05:25.650Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:44:54.324+08:00",
+        "utc": "2026-12-14T11:44:54.324Z"
+      },
+      "text_sha256": "cb42fbc43a5e4a3a6ba1b3cc683f2bc7427c3e6b70dc002243e05612e763f166",
+      "universe_title": "1. AI Agent 的系统组成与分类",
+      "url": "https://app.notion.com/p/40dce9e8954181499191e4ea34e5dc1e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "3. LLM capability and answer-quality metrics",
+      "page_id": "40dce9e89541814a97e7c4b05f7420bf",
+      "page_last_edited_at": "2026-11-12T08:08:32.847Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:01.734+08:00",
+        "utc": "2026-12-14T11:45:01.734Z"
+      },
+      "text_sha256": "8c006a70559a26cb2ace1b1aea08ba3076eb473fde58864c2f77630a38813e32",
+      "universe_title": "3. LLM capability and answer-quality metrics",
+      "url": "https://app.notion.com/p/40dce9e89541814a97e7c4b05f7420bf?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "5. Embedding approaches",
+      "page_id": "40dce9e89541814b9ce6c3556c74f8cc",
+      "page_last_edited_at": "2026-11-12T07:56:07.772Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:01.572+08:00",
+        "utc": "2026-12-14T11:45:01.572Z"
+      },
+      "text_sha256": "85985a7ef8c4c18540f5dbfd04c5d6567d5f1e9f6801cf9c8aaeac77a4494757",
+      "universe_title": "5. Embedding approaches",
+      "url": "https://app.notion.com/p/40dce9e89541814b9ce6c3556c74f8cc?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "8. Robustness, reliability and distribution-shift metrics",
+      "page_id": "40dce9e89541815294c7e7176f7952f8",
+      "page_last_edited_at": "2026-11-12T08:08:45.219Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:05.441+08:00",
+        "utc": "2026-12-14T11:45:05.441Z"
+      },
+      "text_sha256": "4184cfc5a0db39a18f0818d07a8d424482c2e6113dc98519064f8b349e4c1876",
+      "universe_title": "8. Robustness, reliability and distribution-shift metrics",
+      "url": "https://app.notion.com/p/40dce9e89541815294c7e7176f7952f8?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. 最终架构决策清单",
+      "page_id": "40dce9e89541815d836ef67583910c66",
+      "page_last_edited_at": "2026-11-12T06:24:34.110Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:01.962+08:00",
+        "utc": "2026-12-14T11:45:01.962Z"
+      },
+      "text_sha256": "80f335fa19e3a6c021c6f53d73a4ca1c4614c5d264c9800f10af4a0983cf8c53",
+      "universe_title": "12. 最终架构决策清单",
+      "url": "https://app.notion.com/p/40dce9e89541815d836ef67583910c66?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "7. Grounding（事实依据与上下文锚定）",
+      "page_id": "40dce9e89541815d9f25e0c9e3368b30",
+      "page_last_edited_at": "2026-11-14T07:23:31.236Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:08.790+08:00",
+        "utc": "2026-12-14T11:45:08.790Z"
+      },
+      "text_sha256": "780ed078a9b7c8f8e320051c0001920ddee3a65ee381aa2f68d79d4bad15b379",
+      "universe_title": "7. Grounding（事实依据与上下文锚定）",
+      "url": "https://app.notion.com/p/40dce9e89541815d9f25e0c9e3368b30?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "13. 企业级架构案例：银行 AI Factory",
+      "page_id": "40dce9e89541815fa1abd68783012fb9",
+      "page_last_edited_at": "2026-11-12T14:21:12.477Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:09.222+08:00",
+        "utc": "2026-12-14T11:45:09.222Z"
+      },
+      "text_sha256": "ab52dff1aa139143e715be318849f22ad6020e74a0e27be28f8f0fb89d9b2403",
+      "universe_title": "13. 企业级架构案例：银行 AI Factory",
+      "url": "https://app.notion.com/p/40dce9e89541815fa1abd68783012fb9?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11. 企业应用实例：AI Coding Agent",
+      "page_id": "40dce9e8954181619a3aded85394f320",
+      "page_last_edited_at": "2026-11-10T01:22:35.634Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:08.613+08:00",
+        "utc": "2026-12-14T11:45:08.613Z"
+      },
+      "text_sha256": "59a6012058482c2f7188b401b6e340a52346d471e331d412fd81514458953f63",
+      "universe_title": "11. 企业应用实例：AI Coding Agent",
+      "url": "https://app.notion.com/p/40dce9e8954181619a3aded85394f320?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "15. Final principles",
+      "page_id": "40dce9e895418161af3df40ab914ec4c",
+      "page_last_edited_at": "2026-11-10T10:13:40.575Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:12.570+08:00",
+        "utc": "2026-12-14T11:45:12.570Z"
+      },
+      "text_sha256": "8104bfd49ce7918c17f5e60882809ae21ee0008967011a6ed68fca50f00ecc74",
+      "universe_title": "15. Final principles",
+      "url": "https://app.notion.com/p/40dce9e895418161af3df40ab914ec4c?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "1. Reference architecture",
+      "page_id": "40dce9e895418164a33df07ff8fd35e0",
+      "page_last_edited_at": "2026-11-12T07:55:58.318Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:20.922+08:00",
+        "utc": "2026-12-14T11:45:20.922Z"
+      },
+      "text_sha256": "ded2d5f387083a014c8dd10a15c90b661a5dcf9db6d5bf0037a0e9c27f74040c",
+      "universe_title": "1. Reference architecture",
+      "url": "https://app.notion.com/p/40dce9e895418164a33df07ff8fd35e0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "01 · Prompt Engineering + System Design Patterns 全景指南（中文版）",
+      "page_id": "40dce9e89541816d8f8ad69092ed44f3",
+      "page_last_edited_at": "2026-11-13T01:23:14.382Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:17.221+08:00",
+        "utc": "2026-12-14T11:45:17.221Z"
+      },
+      "text_sha256": "f7b2563b5e2a69bf43897033d91a219e735274ec4a7d8490ada3ef12c6e03a31",
+      "universe_title": "01 · Prompt Engineering + System Design Patterns 全景指南（中文版）",
+      "url": "https://app.notion.com/p/40dce9e89541816d8f8ad69092ed44f3?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "CEC — 为什么 AI Agent 会把代码库越改越烂（以及如何控制）",
+      "page_id": "40dce9e89541816d90fdf1621c98a966",
+      "page_last_edited_at": "2026-11-13T01:12:22.378Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:16.422+08:00",
+        "utc": "2026-12-14T11:45:16.422Z"
+      },
+      "text_sha256": "37aadad14cc0481a3869e422b32c7c917040648f23676452e85a8d93b1c22509",
+      "universe_title": "📝 CEC — 为什么 AI Agent 会把代码库越改越烂（以及如何控制）",
+      "url": "https://app.notion.com/p/40dce9e89541816d90fdf1621c98a966?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "14. 架构师必须掌握的决策清单",
+      "page_id": "40dce9e89541816fae55c25eacccfc5e",
+      "page_last_edited_at": "2026-11-12T14:21:14.755Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:18.643+08:00",
+        "utc": "2026-12-14T11:45:18.643Z"
+      },
+      "text_sha256": "cca6bd150f003623447a036bf9de36c1f179bc30d82b2e8e1c77659bad9ce272",
+      "universe_title": "14. 架构师必须掌握的决策清单",
+      "url": "https://app.notion.com/p/40dce9e89541816fae55c25eacccfc5e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "14. End-to-end reference workflow",
+      "page_id": "40dce9e89541816fbcdce27109b48c15",
+      "page_last_edited_at": "2026-11-12T07:56:29.557Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:29.958+08:00",
+        "utc": "2026-12-14T11:45:29.958Z"
+      },
+      "text_sha256": "e6f16522fc0cdac3e112bf7773404db007d9f6f6d73d4634cfd586e557d15c89",
+      "universe_title": "14. End-to-end reference workflow",
+      "url": "https://app.notion.com/p/40dce9e89541816fbcdce27109b48c15?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "2. Exhaustive source taxonomy and ingestion routing",
+      "page_id": "40dce9e8954181709a72e6dd415dbb6f",
+      "page_last_edited_at": "2026-11-12T07:56:00.696Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:23.340+08:00",
+        "utc": "2026-12-14T11:45:23.340Z"
+      },
+      "text_sha256": "4c7ecf497b26ffa5004761c0e3d7b202e55939261407778f63243708e7022e20",
+      "universe_title": "2. Exhaustive source taxonomy and ingestion routing",
+      "url": "https://app.notion.com/p/40dce9e8954181709a72e6dd415dbb6f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "2. 云原生 AI 的核心设计原则",
+      "page_id": "40dce9e895418171827bf651194dc82d",
+      "page_last_edited_at": "2026-11-10T10:22:26.008Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:24.607+08:00",
+        "utc": "2026-12-14T11:45:24.607Z"
+      },
+      "text_sha256": "494a4752adb6a1a5fb39b76e9fe1d9444130b0459e0d3a2fa1ad037a887c055a",
+      "universe_title": "2. 云原生 AI 的核心设计原则",
+      "url": "https://app.notion.com/p/40dce9e895418171827bf651194dc82d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "9. Multimodal evaluation metrics",
+      "page_id": "40dce9e89541817280f7f8655c2df173",
+      "page_last_edited_at": "2026-11-12T08:08:47.471Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:31.753+08:00",
+        "utc": "2026-12-14T11:45:31.753Z"
+      },
+      "text_sha256": "b54f13102f9a23e5d6056c3c34519112014fbb9ff93d2100b5f659213bd77a82",
+      "universe_title": "9. Multimodal evaluation metrics",
+      "url": "https://app.notion.com/p/40dce9e89541817280f7f8655c2df173?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "14. How to turn these metrics into a production evaluation framework",
+      "page_id": "40dce9e895418172bc8de1a84ccabd4f",
+      "page_last_edited_at": "2026-11-12T08:08:59.936Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:29.882+08:00",
+        "utc": "2026-12-14T11:45:29.882Z"
+      },
+      "text_sha256": "3d6a3bda9dd7e812979d38ee6baf27f00b7014f90b3e174e2bbaa03ef3ed0135",
+      "universe_title": "14. How to turn these metrics into a production evaluation framework",
+      "url": "https://app.notion.com/p/40dce9e895418172bc8de1a84ccabd4f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11. MCP 掌握程度自测",
+      "page_id": "40dce9e8954181769a73f6f70b08cad4",
+      "page_last_edited_at": "2026-11-12T07:02:54.483Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:29.762+08:00",
+        "utc": "2026-12-14T11:45:29.762Z"
+      },
+      "text_sha256": "a4c5ded26f850fac0d993e4cc2583bacc079fd9f853b0d4903488cd37b2707a0",
+      "universe_title": "11. MCP 掌握程度自测",
+      "url": "https://app.notion.com/p/40dce9e8954181769a73f6f70b08cad4?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "13. Evaluation framework: measure the whole system, not just retrieval",
+      "page_id": "40dce9e895418178af3ad1ec86982920",
+      "page_last_edited_at": "2026-11-12T07:56:26.696Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:39.341+08:00",
+        "utc": "2026-12-14T11:45:39.341Z"
+      },
+      "text_sha256": "b026235b8b85e3086b19762680e638e23f0f30ab98f5ebf8f2272914e7fb5002",
+      "universe_title": "13. Evaluation framework: measure the whole system, not just retrieval",
+      "url": "https://app.notion.com/p/40dce9e895418178af3ad1ec86982920?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "9. 推理成本优化：Inference Cost Optimization",
+      "page_id": "40dce9e89541817ca7cedcf9034dcb8a",
+      "page_last_edited_at": "2026-11-12T13:54:14.992Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:41.257+08:00",
+        "utc": "2026-12-14T11:45:41.257Z"
+      },
+      "text_sha256": "6dfd59aa40f931577f129a451d15d86df1ddfd3c20509983642ab5dfcca3f33d",
+      "universe_title": "9. 推理成本优化：Inference Cost Optimization",
+      "url": "https://app.notion.com/p/40dce9e89541817ca7cedcf9034dcb8a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "7. Safety, security, privacy and governance metrics",
+      "page_id": "40dce9e89541817cae5dd5afd1a4b342",
+      "page_last_edited_at": "2026-11-12T08:08:42.618Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:35.973+08:00",
+        "utc": "2026-12-14T11:45:35.973Z"
+      },
+      "text_sha256": "a3879559140f67b6e4c3b51c7cf198e35625adadb5a0e6a44bf0fb7431b37f12",
+      "universe_title": "7. Safety, security, privacy and governance metrics",
+      "url": "https://app.notion.com/p/40dce9e89541817cae5dd5afd1a4b342?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. AWS、Azure、GCP 的云原生 AI 服务映射",
+      "page_id": "40dce9e89541817d83f8f19065d0e2bf",
+      "page_last_edited_at": "2026-11-12T14:21:17.275Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:41.172+08:00",
+        "utc": "2026-12-14T11:45:41.172Z"
+      },
+      "text_sha256": "e74a740ad0312a70b7acb90ba562532cea3ad70455f6bfbce59839035d34c860",
+      "universe_title": "12. AWS、Azure、GCP 的云原生 AI 服务映射",
+      "url": "https://app.notion.com/p/40dce9e89541817d83f8f19065d0e2bf?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "07 · Enterprise RAG & Agentic AI: A Decision Framework for Heterogeneous Enterprise Knowledge",
+      "page_id": "40dce9e8954181828c0dca8eb412626a",
+      "page_last_edited_at": "2026-12-14T09:05:08.929Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:41.546+08:00",
+        "utc": "2026-12-14T11:45:41.546Z"
+      },
+      "text_sha256": "47539d5ec013b4034ccda4379d660ebad131bfd147ac57e5b184428bc00ceedd",
+      "universe_title": "07 · Enterprise RAG & Agentic AI: A Decision Framework for Heterogeneous Enterprise Knowledge",
+      "url": "https://app.notion.com/p/40dce9e8954181828c0dca8eb412626a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "2. 模型部署模式：Deployment Options",
+      "page_id": "40dce9e8954181828ea3d3e301fae158",
+      "page_last_edited_at": "2026-11-12T13:53:57.011Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:45.645+08:00",
+        "utc": "2026-12-14T11:45:45.645Z"
+      },
+      "text_sha256": "ba7dc4605eaaf565a382eb457b49670b74fe0d546b4f391458e2070e17906ef8",
+      "universe_title": "2. 模型部署模式：Deployment Options",
+      "url": "https://app.notion.com/p/40dce9e8954181828ea3d3e301fae158?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11. Latency, throughput, cost and production SLOs",
+      "page_id": "40dce9e895418183adacec490ec9c1db",
+      "page_last_edited_at": "2026-11-12T08:08:52.595Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:47.118+08:00",
+        "utc": "2026-12-14T11:45:47.118Z"
+      },
+      "text_sha256": "6d64064aa008f21bf7afbe796d48e21426fc3594cf83ce126a2b88fbb10573e0",
+      "universe_title": "11. Latency, throughput, cost and production SLOs",
+      "url": "https://app.notion.com/p/40dce9e895418183adacec490ec9c1db?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "16. 最终总结",
+      "page_id": "40dce9e895418187abd4dc11b19ab03d",
+      "page_last_edited_at": "2026-11-11T13:53:07.255Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:51.209+08:00",
+        "utc": "2026-12-14T11:45:51.209Z"
+      },
+      "text_sha256": "7e83a61e176d72fe9a5ef14f518b213748459430dbef9ee8246cbe309d4b4da3",
+      "universe_title": "16. 最终总结",
+      "url": "https://app.notion.com/p/40dce9e895418187abd4dc11b19ab03d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. RAG 生产部署：从知识库到在线回答",
+      "page_id": "40dce9e8954181888590caad0384753c",
+      "page_last_edited_at": "2026-11-12T13:54:23.113Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:47.148+08:00",
+        "utc": "2026-12-14T11:45:47.148Z"
+      },
+      "text_sha256": "0a69c63140c6c33bfe187fe53db504f9e8b84626825c7814a275bab754a928a4",
+      "universe_title": "12. RAG 生产部署：从知识库到在线回答",
+      "url": "https://app.notion.com/p/40dce9e8954181888590caad0384753c?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "14. 如何选择正确的 Prompt 与系统模式",
+      "page_id": "40dce9e895418189bf35d29df757159c",
+      "page_last_edited_at": "2026-11-14T08:31:00.115Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:53.037+08:00",
+        "utc": "2026-12-14T11:45:53.037Z"
+      },
+      "text_sha256": "a4ebca92ef4212277eb3ae3ac0405ca8f961e7b9ee124ec2ef677d1062f33bc4",
+      "universe_title": "14. 如何选择正确的 Prompt 与系统模式",
+      "url": "https://app.notion.com/p/40dce9e895418189bf35d29df757159c?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "3. 推理引擎与硬件：Inference Runtime & Hardware",
+      "page_id": "40dce9e89541818b86abc68d564a8bac",
+      "page_last_edited_at": "2026-11-12T13:53:59.625Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:52.863+08:00",
+        "utc": "2026-12-14T11:45:52.863Z"
+      },
+      "text_sha256": "f2c48604aa44357935e722c8c3818ef89c99db3823aa91f75bc7534cfc575e92",
+      "universe_title": "3. 推理引擎与硬件：Inference Runtime & Hardware",
+      "url": "https://app.notion.com/p/40dce9e89541818b86abc68d564a8bac?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "5. 云原生 AI 的部署模式与技术选型",
+      "page_id": "40dce9e89541818b89b5f60436d655d2",
+      "page_last_edited_at": "2026-11-10T12:07:04.064Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:58.030+08:00",
+        "utc": "2026-12-14T11:45:58.030Z"
+      },
+      "text_sha256": "fc71852e2c33028af3bdbb7e9670a06a77b40082cc0e4e76882c63d9001db001",
+      "universe_title": "5. 云原生 AI 的部署模式与技术选型",
+      "url": "https://app.notion.com/p/40dce9e89541818b89b5f60436d655d2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "08 · LLM, RAG & Agentic AI Evaluation: Metrics, Formulas and Interpretation",
+      "page_id": "40dce9e89541818bb71bec7f260c8242",
+      "page_last_edited_at": "2026-12-14T09:05:21.243Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:59.031+08:00",
+        "utc": "2026-12-14T11:45:59.031Z"
+      },
+      "text_sha256": "c48c33df03667d152f439df483bba14d3708921c4014dcf802476fa490098da7",
+      "universe_title": "08 · LLM, RAG & Agentic AI Evaluation: Metrics, Formulas and Interpretation",
+      "url": "https://app.notion.com/p/40dce9e89541818bb71bec7f260c8242?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "6. Agentic AI evaluation metrics",
+      "page_id": "40dce9e895418191b80ff1cee50759ff",
+      "page_last_edited_at": "2026-11-12T08:08:40.282Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:03.590+08:00",
+        "utc": "2026-12-14T11:46:03.590Z"
+      },
+      "text_sha256": "8caf6502871373996671c2e818a0b6abf8440850a804ac7bb15a5afe282d67a6",
+      "universe_title": "6. Agentic AI evaluation metrics",
+      "url": "https://app.notion.com/p/40dce9e895418191b80ff1cee50759ff?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "4. 延迟、吞吐量与并发：Latency vs Throughput",
+      "page_id": "40dce9e895418198b255e664ffbc9977",
+      "page_last_edited_at": "2026-11-12T13:54:02.289Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:45:59.951+08:00",
+        "utc": "2026-12-14T11:45:59.951Z"
+      },
+      "text_sha256": "565f2fa6edd301d23cd1fc55ed91765d4255e75a900f379dbbcc25c9d0946b65",
+      "universe_title": "4. 延迟、吞吐量与并发：Latency vs Throughput",
+      "url": "https://app.notion.com/p/40dce9e895418198b255e664ffbc9977?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10. The /goals + ReAct + verification loop",
+      "page_id": "40dce9e89541819ab4e5e32bd4969f60",
+      "page_last_edited_at": "2026-11-12T07:56:19.204Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:08.814+08:00",
+        "utc": "2026-12-14T11:46:08.814Z"
+      },
+      "text_sha256": "42c5ef181a8c06e819f260611d6e79b61d7b527beec5869ca19605387d7f1d5f",
+      "universe_title": "10. The /goals + ReAct + verification loop",
+      "url": "https://app.notion.com/p/40dce9e89541819ab4e5e32bd4969f60?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "2. 什么时候使用 Agent，什么时候使用固定工作流？",
+      "page_id": "40dce9e89541819fb0d8fea66623f2f5",
+      "page_last_edited_at": "2026-11-09T12:08:03.751Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:05.251+08:00",
+        "utc": "2026-12-14T11:46:05.251Z"
+      },
+      "text_sha256": "9488a2f0b54cc1006b0352aa1dfad4298e253d1be378bb46ea23e6b48cf5f65b",
+      "universe_title": "2. 什么时候使用 Agent，什么时候使用固定工作流？",
+      "url": "https://app.notion.com/p/40dce9e89541819fb0d8fea66623f2f5?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "6. Context Engineering（上下文工程）",
+      "page_id": "40dce9e8954181a0a576e48a8ca888fa",
+      "page_last_edited_at": "2026-11-12T06:23:07.059Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:08.593+08:00",
+        "utc": "2026-12-14T11:46:08.593Z"
+      },
+      "text_sha256": "4f5bd0b54e984addb9456b766113ba184d5d5ed16af9d5d59dccfa29e935cbc3",
+      "universe_title": "6. Context Engineering（上下文工程）",
+      "url": "https://app.notion.com/p/40dce9e8954181a0a576e48a8ca888fa?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "1. The complete evaluation landscape",
+      "page_id": "40dce9e8954181a1a19be2bf239f9460",
+      "page_last_edited_at": "2026-11-12T08:08:28.036Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:14.296+08:00",
+        "utc": "2026-12-14T11:46:14.296Z"
+      },
+      "text_sha256": "38dee8a6b567c0334f27e76087803d52698164b1d9ab186ee0f2ecfb5b3df39c",
+      "universe_title": "1. The complete evaluation landscape",
+      "url": "https://app.notion.com/p/40dce9e8954181a1a19be2bf239f9460?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "15. The key architectural decisions to standardize",
+      "page_id": "40dce9e8954181a5861ff9556982b0db",
+      "page_last_edited_at": "2026-11-10T06:50:14.401Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:11.724+08:00",
+        "utc": "2026-12-14T11:46:11.724Z"
+      },
+      "text_sha256": "8a1e6184db908beb9525f34e6975ce4b2c7cac5944b6820c4138ef542260dd53",
+      "universe_title": "15. The key architectural decisions to standardize",
+      "url": "https://app.notion.com/p/40dce9e8954181a5861ff9556982b0db?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "15. 建议的学习与实施顺序",
+      "page_id": "40dce9e8954181a7892cd569a0203bf8",
+      "page_last_edited_at": "2026-11-12T14:21:19.476Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:13.855+08:00",
+        "utc": "2026-12-14T11:46:13.855Z"
+      },
+      "text_sha256": "f09581621170c8bc660dcb54dd4804dc57d228d4583ecf40719c6de7be034c62",
+      "universe_title": "15. 建议的学习与实施顺序",
+      "url": "https://app.notion.com/p/40dce9e8954181a7892cd569a0203bf8?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "7. 企业 MCP 的安全架构：从“能调用”到“可控地执行”",
+      "page_id": "40dce9e8954181a798bfdae6e25a0710",
+      "page_last_edited_at": "2026-11-12T07:02:44.957Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:15.686+08:00",
+        "utc": "2026-12-14T11:46:15.686Z"
+      },
+      "text_sha256": "ffc1b318e5b2b23cf78d82057362d199d4178e3ccbfa5b99658d1e8e7c250b4d",
+      "universe_title": "7. 企业 MCP 的安全架构：从“能调用”到“可控地执行”",
+      "url": "https://app.notion.com/p/40dce9e8954181a798bfdae6e25a0710?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "1. 完整知识体系总目录",
+      "page_id": "40dce9e8954181a9bbd2f873b1f08ed7",
+      "page_last_edited_at": "2026-11-12T13:53:54.101Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:21.874+08:00",
+        "utc": "2026-12-14T11:46:21.874Z"
+      },
+      "text_sha256": "22a280e0d0f2c0543dce2cfe7190c8d75a685d4a311667ba29c684cf6acb23fa",
+      "universe_title": "1. 完整知识体系总目录",
+      "url": "https://app.notion.com/p/40dce9e8954181a9bbd2f873b1f08ed7?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11. LLMOps：大语言模型生产运维",
+      "page_id": "40dce9e8954181ad9d79dd9b336cbbe5",
+      "page_last_edited_at": "2026-11-12T13:54:20.387Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:25.767+08:00",
+        "utc": "2026-12-14T11:46:25.767Z"
+      },
+      "text_sha256": "b15c6f73db82bf647a1bc5c92fa92741758163e3976c6748437ab2aaff532f31",
+      "universe_title": "11. LLMOps：大语言模型生产运维",
+      "url": "https://app.notion.com/p/40dce9e8954181ad9d79dd9b336cbbe5?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "4. Chunking strategy selection",
+      "page_id": "40dce9e8954181aebeb1eced51bed4e8",
+      "page_last_edited_at": "2026-11-12T07:56:05.472Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:25.982+08:00",
+        "utc": "2026-12-14T11:46:25.982Z"
+      },
+      "text_sha256": "cfb34d8bcd59433bff7748a9a173f64dba6709769d1fd82366fd6bdc3133a85e",
+      "universe_title": "4. Chunking strategy selection",
+      "url": "https://app.notion.com/p/40dce9e8954181aebeb1eced51bed4e8?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "13. Business outcome and value metrics",
+      "page_id": "40dce9e8954181af860ed530cda79e8b",
+      "page_last_edited_at": "2026-11-12T08:08:57.614Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:19.181+08:00",
+        "utc": "2026-12-14T11:46:19.181Z"
+      },
+      "text_sha256": "287fd3b34b90f6d37d4b6454abb7ca6a39a469412e9360bf4f4030fff6a761ee",
+      "universe_title": "13. Business outcome and value metrics",
+      "url": "https://app.notion.com/p/40dce9e8954181af860ed530cda79e8b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "5. Agent State Management：状态、记忆与检查点",
+      "page_id": "40dce9e8954181b0bdede3906cf3bb1b",
+      "page_last_edited_at": "2026-11-12T06:24:19.889Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:23.915+08:00",
+        "utc": "2026-12-14T11:46:23.915Z"
+      },
+      "text_sha256": "af60f2ddb59deb93a8b1f7511754345f14cfce7a89a9826d67bbdc87f16bd1ea",
+      "universe_title": "5. Agent State Management：状态、记忆与检查点",
+      "url": "https://app.notion.com/p/40dce9e8954181b0bdede3906cf3bb1b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "8. 监控与可观测性：Monitoring & Observability",
+      "page_id": "40dce9e8954181b1a08af1a87286c1d2",
+      "page_last_edited_at": "2026-11-12T13:54:12.189Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:27.789+08:00",
+        "utc": "2026-12-14T11:46:27.789Z"
+      },
+      "text_sha256": "d3875cafa0b0857f0867e2063333310ffcefa2c9b62e570aa0841d30c1334786",
+      "universe_title": "8. 监控与可观测性：Monitoring & Observability",
+      "url": "https://app.notion.com/p/40dce9e8954181b1a08af1a87286c1d2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11. 可观测性与 FinOps：把质量、性能和成本放在一起",
+      "page_id": "40dce9e8954181b5b4fefe58df0183f9",
+      "page_last_edited_at": "2026-11-12T14:21:21.878Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:36.958+08:00",
+        "utc": "2026-12-14T11:46:36.958Z"
+      },
+      "text_sha256": "91d4f45925ffa6a3ced17cc2a0f0382fedc12fe03f08fd4c5460237cf690bdff",
+      "universe_title": "11. 可观测性与 FinOps：把质量、性能和成本放在一起",
+      "url": "https://app.notion.com/p/40dce9e8954181b5b4fefe58df0183f9?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "2. System Prompt 设计与指令层级",
+      "page_id": "40dce9e8954181ba9542ce529cfc2c9f",
+      "page_last_edited_at": "2026-11-14T07:03:20.566Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:30.999+08:00",
+        "utc": "2026-12-14T11:46:30.999Z"
+      },
+      "text_sha256": "1e20d4ed76047c1a6a6218bede1ffe18b58cd7c70a4a488902570a4b4d667f5f",
+      "universe_title": "2. System Prompt 设计与指令层级",
+      "url": "https://app.notion.com/p/40dce9e8954181ba9542ce529cfc2c9f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "14. 生产部署决策矩阵：互动式选型",
+      "page_id": "40dce9e8954181c5864cc7f9c274461f",
+      "page_last_edited_at": "2026-11-12T13:54:28.438Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:33.326+08:00",
+        "utc": "2026-12-14T11:46:33.326Z"
+      },
+      "text_sha256": "207236625af68749d3d822e224a30cfbeb8c1e6d33bfb6316c252aff0ccc43e7",
+      "universe_title": "14. 生产部署决策矩阵：互动式选型",
+      "url": "https://app.notion.com/p/40dce9e8954181c5864cc7f9c274461f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "1. Prompt Engineering 技术全景图",
+      "page_id": "40dce9e8954181c79a58dc5e739c9163",
+      "page_last_edited_at": "2026-11-14T06:37:09.855Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:42.035+08:00",
+        "utc": "2026-12-14T11:46:42.035Z"
+      },
+      "text_sha256": "2e466b2c5a1d26d389a1783ff40463bf673bca5ced61f4eb4265b432578d71ec",
+      "universe_title": "1. Prompt Engineering 技术全景图",
+      "url": "https://app.notion.com/p/40dce9e8954181c79a58dc5e739c9163?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "4. 结构化输出（Structured Outputs）",
+      "page_id": "40dce9e8954181ca9555ea545eb7425e",
+      "page_last_edited_at": "2026-11-11T13:52:40.298Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:34.273+08:00",
+        "utc": "2026-12-14T11:46:34.273Z"
+      },
+      "text_sha256": "11ab77be746ede23c70634ea69e4e52e0d19300e8b59664c01d40ef34dccb9e8",
+      "universe_title": "4. 结构化输出（Structured Outputs）",
+      "url": "https://app.notion.com/p/40dce9e8954181ca9555ea545eb7425e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. Prompt Evaluation（提示工程评估）",
+      "page_id": "40dce9e8954181d0b0b1ecd810efe2e9",
+      "page_last_edited_at": "2026-11-14T08:20:16.075Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:42.140+08:00",
+        "utc": "2026-12-14T11:46:42.140Z"
+      },
+      "text_sha256": "3e753828a32de0063f30f4a8129b58d9b7f25982fd680c5ef15674700a5fc91c",
+      "universe_title": "12. Prompt Evaluation（提示工程评估）",
+      "url": "https://app.notion.com/p/40dce9e8954181d0b0b1ecd810efe2e9?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "8. Agent Evaluation：如何判断 Agent 是否真正有效？",
+      "page_id": "40dce9e8954181d4a987e883f8276df7",
+      "page_last_edited_at": "2026-11-12T06:24:26.719Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:40.232+08:00",
+        "utc": "2026-12-14T11:46:40.232Z"
+      },
+      "text_sha256": "19180df73028c86ff93edcf05ff879af12f181886c44ecf74602e83d634dac52",
+      "universe_title": "8. Agent Evaluation：如何判断 Agent 是否真正有效？",
+      "url": "https://app.notion.com/p/40dce9e8954181d4a987e883f8276df7?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "13. 进阶 Prompt Engineering 模式",
+      "page_id": "40dce9e8954181d5b8a6fc480fe5efd2",
+      "page_last_edited_at": "2026-11-14T08:26:23.756Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:43.892+08:00",
+        "utc": "2026-12-14T11:46:43.892Z"
+      },
+      "text_sha256": "e431e4b38ca4e347b08dccecd76679ed0b7f3edc056899a4d9dd43df3e0487f4",
+      "universe_title": "13. 进阶 Prompt Engineering 模式",
+      "url": "https://app.notion.com/p/40dce9e8954181d5b8a6fc480fe5efd2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10. 企业 MCP 实施路线图",
+      "page_id": "40dce9e8954181da88eac939ace70f2b",
+      "page_last_edited_at": "2026-11-12T07:02:52.291Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:47.624+08:00",
+        "utc": "2026-12-14T11:46:47.624Z"
+      },
+      "text_sha256": "95a23ef6e4d2d38eebc848cdaf89d6a98256ae96595ad5a12fb2479d887c629f",
+      "universe_title": "10. 企业 MCP 实施路线图",
+      "url": "https://app.notion.com/p/40dce9e8954181da88eac939ace70f2b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "9. Context, state and Reality Engineering",
+      "page_id": "40dce9e8954181dc808bc3b4b56dddaa",
+      "page_last_edited_at": "2026-11-12T07:56:17.020Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:47.192+08:00",
+        "utc": "2026-12-14T11:46:47.192Z"
+      },
+      "text_sha256": "31e1d628d19945e6a944953f626f0fbd645e53d27e431c0d21372b5381df02e5",
+      "universe_title": "9. Context, state and Reality Engineering",
+      "url": "https://app.notion.com/p/40dce9e8954181dc808bc3b4b56dddaa?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. Pre-LLM and post-LLM schema validation",
+      "page_id": "40dce9e8954181dc8d41e1e4b28b03d9",
+      "page_last_edited_at": "2026-11-12T07:56:23.811Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:52.673+08:00",
+        "utc": "2026-12-14T11:46:52.673Z"
+      },
+      "text_sha256": "dd606d962bbae748f1102701605b32fc7d5a32d56049faa0ef7fa610dcae93cf",
+      "universe_title": "12. Pre-LLM and post-LLM schema validation",
+      "url": "https://app.notion.com/p/40dce9e8954181dc8d41e1e4b28b03d9?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "3. Extraction: native parsing, OCR, vision, ASR and structured decoding",
+      "page_id": "40dce9e8954181dda165f1b448dd99d1",
+      "page_last_edited_at": "2026-11-12T07:56:03.149Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:02.022+08:00",
+        "utc": "2026-12-14T11:47:02.022Z"
+      },
+      "text_sha256": "063981d546007f72af89eea55853ad5a406af0a7ae96b37412fc58ad8d83fb9c",
+      "universe_title": "3. Extraction: native parsing, OCR, vision, ASR and structured decoding",
+      "url": "https://app.notion.com/p/40dce9e8954181dda165f1b448dd99d1?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "2. MCP 如何解决 N×M 集成问题？",
+      "page_id": "40dce9e8954181e38d4fdad59824d246",
+      "page_last_edited_at": "2026-11-12T07:02:33.302Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:49.613+08:00",
+        "utc": "2026-12-14T11:46:49.613Z"
+      },
+      "text_sha256": "3f7175ee4db8bcd8b8adcb1254284acac3518efa52ac63989d9ebd0940bd2bda",
+      "universe_title": "2. MCP 如何解决 N×M 集成问题？",
+      "url": "https://app.notion.com/p/40dce9e8954181e38d4fdad59824d246?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. Evaluator quality: measuring the measurement system",
+      "page_id": "40dce9e8954181e48818cdf4a19cdaad",
+      "page_last_edited_at": "2026-11-12T08:08:55.098Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:57.123+08:00",
+        "utc": "2026-12-14T11:46:57.123Z"
+      },
+      "text_sha256": "238a7dad9a15c67d682517cea306237937e2e81825bd82ff261d5b63a52048ff",
+      "universe_title": "12. Evaluator quality: measuring the measurement system",
+      "url": "https://app.notion.com/p/40dce9e8954181e48818cdf4a19cdaad?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10. 生产级 Agent Runtime：推荐架构",
+      "page_id": "40dce9e8954181e4a6aaec3633fe648a",
+      "page_last_edited_at": "2026-11-12T06:24:31.369Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:55.001+08:00",
+        "utc": "2026-12-14T11:46:55.001Z"
+      },
+      "text_sha256": "0e78bab28e1e4d7a5e152606f914299b1419b835c5a002b68d45a027c82b393f",
+      "universe_title": "10. 生产级 Agent Runtime：推荐架构",
+      "url": "https://app.notion.com/p/40dce9e8954181e4a6aaec3633fe648a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "7. 生产可靠性：Reliability & Fault Tolerance",
+      "page_id": "40dce9e8954181e6a5b6e054ab658e14",
+      "page_last_edited_at": "2026-11-12T13:54:09.965Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:46:58.350+08:00",
+        "utc": "2026-12-14T11:46:58.350Z"
+      },
+      "text_sha256": "7d92f6adcb7eabfbbebf2747abfa80bc9c5139b0d5827e175d765b40d71eb70e",
+      "universe_title": "7. 生产可靠性：Reliability & Fault Tolerance",
+      "url": "https://app.notion.com/p/40dce9e8954181e6a5b6e054ab658e14?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "4. AI 数据与 API 集成模式",
+      "page_id": "40dce9e8954181eebbb5eca36a9f71fd",
+      "page_last_edited_at": "2026-11-12T14:21:24.507Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:01.302+08:00",
+        "utc": "2026-12-14T11:47:01.302Z"
+      },
+      "text_sha256": "e78a5cd2b46a3de4a2285f4aac71fdaf6d9107146b94ec06456ff9f79f36edb1",
+      "universe_title": "4. AI 数据与 API 集成模式",
+      "url": "https://app.notion.com/p/40dce9e8954181eebbb5eca36a9f71fd?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "4. MCP 三大核心原语：Tools、Resources、Prompts",
+      "page_id": "40dce9e8954181f0a98eedbc4d718e4b",
+      "page_last_edited_at": "2026-11-12T07:02:38.086Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:07.844+08:00",
+        "utc": "2026-12-14T11:47:07.844Z"
+      },
+      "text_sha256": "48be485073993b51b11191666e02828ac746d429132a093a0f081eed7e1729c7",
+      "universe_title": "4. MCP 三大核心原语：Tools、Resources、Prompts",
+      "url": "https://app.notion.com/p/40dce9e8954181f0a98eedbc4d718e4b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "7. 弹性与可靠性：从单个请求到整个系统",
+      "page_id": "40dce9e8954181f18691e6de5188e76f",
+      "page_last_edited_at": "2026-11-10T12:17:00.764Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:05.639+08:00",
+        "utc": "2026-12-14T11:47:05.639Z"
+      },
+      "text_sha256": "8929f0521239b22556086f3500416e86989004ceec5f602dc43aaf22d99e1fde",
+      "universe_title": "7. 弹性与可靠性：从单个请求到整个系统",
+      "url": "https://app.notion.com/p/40dce9e8954181f18691e6de5188e76f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "05 · MCP（模型上下文协议）企业级完整指南",
+      "page_id": "40dce9e8954181f2bbdce5e78459f961",
+      "page_last_edited_at": "2026-12-14T09:01:06.725Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:15.056+08:00",
+        "utc": "2026-12-14T11:47:15.056Z"
+      },
+      "text_sha256": "75add04bbc3d95c14cf2e54e1106fb9d230a8be34dc0b303069aba702cc217c1",
+      "universe_title": "05 · MCP（模型上下文协议）企业级完整指南",
+      "url": "https://app.notion.com/p/40dce9e8954181f2bbdce5e78459f961?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "9. 多租户架构（Multi-Tenancy）",
+      "page_id": "40dce9e8954181f8a230d4f346768272",
+      "page_last_edited_at": "2026-11-12T14:21:27.035Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:07.441+08:00",
+        "utc": "2026-12-14T11:47:07.441Z"
+      },
+      "text_sha256": "b5fd1b75faf0623872e9e60e34967606f6bd84ae3db0c5e6bd7028aa4618e2b9",
+      "universe_title": "9. 多租户架构（Multi-Tenancy）",
+      "url": "https://app.notion.com/p/40dce9e8954181f8a230d4f346768272?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11. Evidence and claim verification: the most important control loop",
+      "page_id": "40dce9e8954181faa465c9b8968c2134",
+      "page_last_edited_at": "2026-11-12T07:56:21.558Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:16.988+08:00",
+        "utc": "2026-12-14T11:47:16.988Z"
+      },
+      "text_sha256": "00d431620946ce0ce3e761288e37b431fd7d9b870b22c17f31f05235b8039aa4",
+      "universe_title": "11. Evidence and claim verification: the most important control loop",
+      "url": "https://app.notion.com/p/40dce9e8954181faa465c9b8968c2134?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "6. Agent Safety：安全与治理完整框架",
+      "page_id": "40dce9e8954181fca26be097c20b0fb2",
+      "page_last_edited_at": "2026-11-12T06:24:22.446Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:13.234+08:00",
+        "utc": "2026-12-14T11:47:13.234Z"
+      },
+      "text_sha256": "e2fa99e65ebcadbdbf989c836a66321992b82205d9247697edccecd7ef26ae0a",
+      "universe_title": "6. Agent Safety：安全与治理完整框架",
+      "url": "https://app.notion.com/p/40dce9e8954181fca26be097c20b0fb2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Bonus Week 13 — CEC：Codebase Entropy Control / 代码库熵控制系统",
+      "page_id": "40dce9e8954181fca820f062984c4418",
+      "page_last_edited_at": "2026-11-03T06:37:20.978Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:13.990+08:00",
+        "utc": "2026-12-14T11:47:13.990Z"
+      },
+      "text_sha256": "867a74017ab85756e7e99c2ba5b1d0b8e9bf234f6977e4d7a57a3bf1c36ac9de",
+      "universe_title": "🧱 Bonus Week 13 — CEC：Codebase Entropy Control / 代码库熵控制系统",
+      "url": "https://app.notion.com/p/40dce9e8954181fca820f062984c4418?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "1. MCP 到底是什么？",
+      "page_id": "40dce9e8954181fdae05d1dfbd2e6e53",
+      "page_last_edited_at": "2026-11-12T07:02:30.700Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:22.942+08:00",
+        "utc": "2026-12-14T11:47:22.942Z"
+      },
+      "text_sha256": "0577870d3f815c3f438dbeac93a90d5c2f82ecdf6646e8029d031d18e4b4de6b",
+      "universe_title": "1. MCP 到底是什么？",
+      "url": "https://app.notion.com/p/40dce9e8954181fdae05d1dfbd2e6e53?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11. Prompt Injection、信任边界与安全设计",
+      "page_id": "40dce9e8954181fea9b5eb51a6e28597",
+      "page_last_edited_at": "2026-11-14T08:17:17.536Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:22.730+08:00",
+        "utc": "2026-12-14T11:47:22.730Z"
+      },
+      "text_sha256": "41c34fe1a400c72277755e044529f8117eb387b4e78c6c93d9666c2c15d54702",
+      "universe_title": "11. Prompt Injection、信任边界与安全设计",
+      "url": "https://app.notion.com/p/40dce9e8954181fea9b5eb51a6e28597?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 9: First LangGraph",
+      "page_id": "40ece9e895418102abc9c2dfe4661f30",
+      "page_last_edited_at": "2026-11-12T02:23:26.576Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:21.213+08:00",
+        "utc": "2026-12-14T11:47:21.213Z"
+      },
+      "text_sha256": "a7fc81bd582229588a8700d0d4eec267349af4b5156f682857ed6eddbd635103",
+      "universe_title": "Lab 9: First LangGraph",
+      "url": "https://app.notion.com/p/40ece9e895418102abc9c2dfe4661f30?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 25: Deterministic Outcome Engine",
+      "page_id": "40ece9e895418103a6cceb198826ca7a",
+      "page_last_edited_at": "2026-11-12T02:23:29.178Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:21.133+08:00",
+        "utc": "2026-12-14T11:47:21.133Z"
+      },
+      "text_sha256": "d596507fefc88af00b66f10c27bbddf29723147271d0306b68edd78deb58dcd4",
+      "universe_title": "Lab 25: Deterministic Outcome Engine",
+      "url": "https://app.notion.com/p/40ece9e895418103a6cceb198826ca7a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 21: Reality Engineering",
+      "page_id": "40ece9e89541810897abe537a80e57c0",
+      "page_last_edited_at": "2026-11-12T02:23:32.153Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:26.522+08:00",
+        "utc": "2026-12-14T11:47:26.522Z"
+      },
+      "text_sha256": "4929562e61653d74909d962dabc99900b8710ab18a86dc336fbc87c41bbfd7b4",
+      "universe_title": "Lab 21: Reality Engineering",
+      "url": "https://app.notion.com/p/40ece9e89541810897abe537a80e57c0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 7 — Inference Speedups (KV-cache, Speculative Decoding, vLLM Ideas)",
+      "page_id": "40ece9e895418115aba5d52beaec53c7",
+      "page_last_edited_at": "2026-11-12T03:24:52.587Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:29.873+08:00",
+        "utc": "2026-12-14T11:47:29.873Z"
+      },
+      "text_sha256": "2710f3f8eb053339a18b70469c5221ee542915a22a04fe00ad50a85c2e9d3bad",
+      "universe_title": "Session 7 — Inference Speedups (KV-cache, Speculative Decoding, vLLM Ideas)",
+      "url": "https://app.notion.com/p/40ece9e895418115aba5d52beaec53c7?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 3 — The Attention Zoo",
+      "page_id": "40ece9e895418122b7e3da749fd59bdc",
+      "page_last_edited_at": "2026-11-12T03:25:10.594Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:27.536+08:00",
+        "utc": "2026-12-14T11:47:27.536Z"
+      },
+      "text_sha256": "08daeaa64553e4b7194df7c321e314000603818bb2e429de0984c34bf9ec3fc8",
+      "universe_title": "Session 3 — The Attention Zoo",
+      "url": "https://app.notion.com/p/40ece9e895418122b7e3da749fd59bdc?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 12 — Tool Use & Multi-Agent Planning",
+      "page_id": "40ece9e895418127aebee97de36e5334",
+      "page_last_edited_at": "2026-11-12T03:25:14.451Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:33.349+08:00",
+        "utc": "2026-12-14T11:47:33.349Z"
+      },
+      "text_sha256": "31427b35aec08bc6b4d03768df6993c3bb103e29357ab8ae73b09d8074c918a3",
+      "universe_title": "Session 12 — Tool Use & Multi-Agent Planning",
+      "url": "https://app.notion.com/p/40ece9e895418127aebee97de36e5334?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 9 — Distillation & Self-Training (Teacher → Student + Self-Data Generation)",
+      "page_id": "40ece9e8954181369bc9da1a42ee94b9",
+      "page_last_edited_at": "2026-11-13T00:56:29.337Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:33.239+08:00",
+        "utc": "2026-12-14T11:47:33.239Z"
+      },
+      "text_sha256": "f5fc6551c0cf9a3e45c574bd2dfa4a7ac51dc08cf283a70e470688bf40f52894",
+      "universe_title": "Session 9 — Distillation & Self-Training (Teacher → Student + Self-Data Generation)",
+      "url": "https://app.notion.com/p/40ece9e8954181369bc9da1a42ee94b9?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 13: Persistence",
+      "page_id": "40ece9e895418140b902c95a1d38a873",
+      "page_last_edited_at": "2026-11-09T07:57:18.531Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:37.066+08:00",
+        "utc": "2026-12-14T11:47:37.066Z"
+      },
+      "text_sha256": "a712ddca9139de221592e2c36db629b19b1741bb525d44daff246a112af8b68b",
+      "universe_title": "Lab 13: Persistence",
+      "url": "https://app.notion.com/p/40ece9e895418140b902c95a1d38a873?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 19: Model Routing",
+      "page_id": "40ece9e8954181418059d2cfe1fbf887",
+      "page_last_edited_at": "2026-11-12T02:23:34.635Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:40.102+08:00",
+        "utc": "2026-12-14T11:47:40.102Z"
+      },
+      "text_sha256": "fd3208c878bdc919a67af41c1a10370788b2fcc9e51221b4eb3cc59e2d84388c",
+      "universe_title": "Lab 19: Model Routing",
+      "url": "https://app.notion.com/p/40ece9e8954181418059d2cfe1fbf887?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 16: Retry Policies",
+      "page_id": "40ece9e8954181468b48e272e3ec0aed",
+      "page_last_edited_at": "2026-11-09T08:37:04.684Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:41.751+08:00",
+        "utc": "2026-12-14T11:47:41.751Z"
+      },
+      "text_sha256": "e50fea911fd032bab3e9f49602e02e37addd0f3a73fe412062dc3a15cee42980",
+      "universe_title": "Lab 16: Retry Policies",
+      "url": "https://app.notion.com/p/40ece9e8954181468b48e272e3ec0aed?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 15 — Deployment：模型部署与推理优化",
+      "page_id": "40ece9e8954181509023f2ef3be76b8e",
+      "page_last_edited_at": "2026-11-12T03:25:21.787Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:43.680+08:00",
+        "utc": "2026-12-14T11:47:43.680Z"
+      },
+      "text_sha256": "83133495064daffe342ecbe2334be2fa3b84a911ecefb6cdba5155a9bbf908dd",
+      "universe_title": "Session 15 — Deployment：模型部署与推理优化",
+      "url": "https://app.notion.com/p/40ece9e8954181509023f2ef3be76b8e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 17: Subgraphs",
+      "page_id": "40ece9e895418151aff4fa39082dad37",
+      "page_last_edited_at": "2026-11-12T02:23:37.271Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:43.894+08:00",
+        "utc": "2026-12-14T11:47:43.894Z"
+      },
+      "text_sha256": "930829ee0125610c9e51a81217f871823c00d388b5a0ef9e72cbb193eb00b869",
+      "universe_title": "Lab 17: Subgraphs",
+      "url": "https://app.notion.com/p/40ece9e895418151aff4fa39082dad37?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 26: Evaluation Framework",
+      "page_id": "40ece9e895418152bd63d68126da2ec3",
+      "page_last_edited_at": "2026-11-12T02:23:39.860Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:49.005+08:00",
+        "utc": "2026-12-14T11:47:49.005Z"
+      },
+      "text_sha256": "7517739b4eaaa470e01daee4bb28de82046f4ab920542b44f0f297e5d125f738",
+      "universe_title": "Lab 26: Evaluation Framework",
+      "url": "https://app.notion.com/p/40ece9e895418152bd63d68126da2ec3?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 14: Human-in-the-Loop",
+      "page_id": "40ece9e8954181589e6ad255a8110f37",
+      "page_last_edited_at": "2026-11-12T02:23:42.656Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:47.975+08:00",
+        "utc": "2026-12-14T11:47:47.975Z"
+      },
+      "text_sha256": "307bdd91d0d54b3c6ef6dd30c9c49fd96fd52cb7c3b8cd79cde0f4ad08bac14e",
+      "universe_title": "Lab 14: Human-in-the-Loop",
+      "url": "https://app.notion.com/p/40ece9e8954181589e6ad255a8110f37?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 29: Failure Injection",
+      "page_id": "40ece9e89541815dbc89d6e08f4e67ee",
+      "page_last_edited_at": "2026-11-12T02:23:45.845Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:53.412+08:00",
+        "utc": "2026-12-14T11:47:53.412Z"
+      },
+      "text_sha256": "8176681803614f5dcbd5e9928bc38c22200838102ee9b41968be5aaf7b81d051",
+      "universe_title": "Lab 29: Failure Injection",
+      "url": "https://app.notion.com/p/40ece9e89541815dbc89d6e08f4e67ee?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 20: Local Models",
+      "page_id": "40ece9e8954181608be4fbb039547a7a",
+      "page_last_edited_at": "2026-11-12T02:26:58.016Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:49.850+08:00",
+        "utc": "2026-12-14T11:47:49.850Z"
+      },
+      "text_sha256": "e687a81d63b1753332890cb8e210a6911fbda084716427322c69886fdcfac874",
+      "universe_title": "Lab 20: Local Models",
+      "url": "https://app.notion.com/p/40ece9e8954181608be4fbb039547a7a?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 18 — Capstone：Build, Optimize & Ship an End-to-End Domain Agent",
+      "page_id": "40ece9e895418165b236cfc56bb670ca",
+      "page_last_edited_at": "2026-11-12T03:25:25.556Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:53.617+08:00",
+        "utc": "2026-12-14T11:47:53.617Z"
+      },
+      "text_sha256": "fb2a53ffa2ec58c8c192a615aed0e84c9f8da0d3716ff7ec52301dfe349bc40b",
+      "universe_title": "Session 18 — Capstone：Build, Optimize & Ship an End-to-End Domain Agent",
+      "url": "https://app.notion.com/p/40ece9e895418165b236cfc56bb670ca?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 15: Error Recovery",
+      "page_id": "40ece9e89541816d932ae5ad63a36869",
+      "page_last_edited_at": "2026-11-09T08:25:08.982Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:00.886+08:00",
+        "utc": "2026-12-14T11:48:00.886Z"
+      },
+      "text_sha256": "6ff2abd5874d88a3f64119c052b954596a035dd10806e4a651e41da13c639bda",
+      "universe_title": "Lab 15: Error Recovery",
+      "url": "https://app.notion.com/p/40ece9e89541816d932ae5ad63a36869?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 6: Tool Contracts",
+      "page_id": "40ece9e89541816e8b0cc39f82cd7ef5",
+      "page_last_edited_at": "2026-11-12T02:27:00.444Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:59.207+08:00",
+        "utc": "2026-12-14T11:47:59.207Z"
+      },
+      "text_sha256": "996385c068175fdc3bdfb857403f51864f447bedf7073065b7e0dbf39a6ee2c8",
+      "universe_title": "Lab 6: Tool Contracts",
+      "url": "https://app.notion.com/p/40ece9e89541816e8b0cc39f82cd7ef5?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 17 — Industry Case Labs：金融、医疗与旅游行业 AI 系统实战",
+      "page_id": "40ece9e895418170a74ce31d117e29f5",
+      "page_last_edited_at": "2026-11-12T03:21:50.617Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:47:57.101+08:00",
+        "utc": "2026-12-14T11:47:57.101Z"
+      },
+      "text_sha256": "6f756d1fb9b4fa5c8917cb44b84ebab8f36c634a37e8f88654a3558dc4bbb950",
+      "universe_title": "Session 17 — Industry Case Labs：金融、医疗与旅游行业 AI 系统实战",
+      "url": "https://app.notion.com/p/40ece9e895418170a74ce31d117e29f5?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 22: State Before Action",
+      "page_id": "40ece9e89541817193a5f3720b0fda6c",
+      "page_last_edited_at": "2026-11-12T02:27:03.313Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:02.990+08:00",
+        "utc": "2026-12-14T11:48:02.990Z"
+      },
+      "text_sha256": "25b936dc6da92da26e1401f47f465a11d261bdae3adb658f096525b9265e2fac",
+      "universe_title": "Lab 22: State Before Action",
+      "url": "https://app.notion.com/p/40ece9e89541817193a5f3720b0fda6c?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 5 — Optimization Basics",
+      "page_id": "40ece9e895418174aa33eb6d7c708525",
+      "page_last_edited_at": "2026-11-12T03:25:31.419Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:06.548+08:00",
+        "utc": "2026-12-14T11:48:06.548Z"
+      },
+      "text_sha256": "db7bb6393534a35e6462c1c204bb639f8c8147a28d5c8e9ba3d8e7cb8cc44888",
+      "universe_title": "Session 5 — Optimization Basics",
+      "url": "https://app.notion.com/p/40ece9e895418174aa33eb6d7c708525?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 7: RAG",
+      "page_id": "40ece9e895418175988dd83f59b5bf82",
+      "page_last_edited_at": "2026-11-09T06:31:18.863Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:04.574+08:00",
+        "utc": "2026-12-14T11:48:04.574Z"
+      },
+      "text_sha256": "d2726019c9178f83134d516677474a260824a1fc090e0f2f10dbf8118d5f5a07",
+      "universe_title": "Lab 7: RAG",
+      "url": "https://app.notion.com/p/40ece9e895418175988dd83f59b5bf82?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 28: Observability",
+      "page_id": "40ece9e8954181779d62ea894db2d4ca",
+      "page_last_edited_at": "2026-11-12T02:27:06.267Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:09.833+08:00",
+        "utc": "2026-12-14T11:48:09.833Z"
+      },
+      "text_sha256": "fffe50aae66783f8b75f5ec8549143cae56d4408e2a00e51fb4b219b3f858f4b",
+      "universe_title": "Lab 28: Observability",
+      "url": "https://app.notion.com/p/40ece9e8954181779d62ea894db2d4ca?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 2 — Tokenization & Data Pipelines",
+      "page_id": "40ece9e895418177af6af75107373318",
+      "page_last_edited_at": "2026-11-12T03:25:34.850Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:15.629+08:00",
+        "utc": "2026-12-14T11:48:15.629Z"
+      },
+      "text_sha256": "3977d646698817a540a9aeb843937169bbc5b16634f9d2797371d08a6c39c43a",
+      "universe_title": "Session 2 — Tokenization & Data Pipelines",
+      "url": "https://app.notion.com/p/40ece9e895418177af6af75107373318?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 10 — M2N2 Model Merging: Multi-Model Knowledge Fusion, LoRA Fusion & Weight-Space Optimization",
+      "page_id": "40ece9e895418183bf8cfcb73612a502",
+      "page_last_edited_at": "2026-11-12T03:25:38.782Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:10.098+08:00",
+        "utc": "2026-12-14T11:48:10.098Z"
+      },
+      "text_sha256": "865ebbffbd02bba69017c9dc6e0e3e496efbe60fd515b67eeeaf5e5304c36ffb",
+      "universe_title": "Session 10 — M2N2 Model Merging: Multi-Model Knowledge Fusion, LoRA Fusion & Weight-Space Optimization",
+      "url": "https://app.notion.com/p/40ece9e895418183bf8cfcb73612a502?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "03 · LLM Engineering Course — 18-Week Learning Path",
+      "page_id": "40ece9e895418195b260e2b7ef45e10f",
+      "page_last_edited_at": "2026-12-14T08:43:24.904Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:16.639+08:00",
+        "utc": "2026-12-14T11:48:16.639Z"
+      },
+      "text_sha256": "d5e2116a11991c3ad4ae02cf750381395f2ff8d0ac871a29e8e5498d9b6ccc01",
+      "universe_title": "03 · LLM Engineering Course — 18-Week Learning Path",
+      "url": "https://app.notion.com/p/40ece9e895418195b260e2b7ef45e10f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 23: Goal-Driven Coding Agent",
+      "page_id": "40ece9e895418199bcbff9e88ad07b30",
+      "page_last_edited_at": "2026-11-12T02:27:08.785Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:15.223+08:00",
+        "utc": "2026-12-14T11:48:15.223Z"
+      },
+      "text_sha256": "572c298a092ae17575232ed6fac74124738c7ff696f51d26d2ee03e02912f141",
+      "universe_title": "Lab 23: Goal-Driven Coding Agent",
+      "url": "https://app.notion.com/p/40ece9e895418199bcbff9e88ad07b30?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 14 — Evaluation：模型、RAG 与 Agent 系统的工程化评估",
+      "page_id": "40ece9e8954181a19243d8be14f7a165",
+      "page_last_edited_at": "2026-11-12T03:25:42.471Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:16.991+08:00",
+        "utc": "2026-12-14T11:48:16.991Z"
+      },
+      "text_sha256": "2c72ceebffafcc065f29331824f8245fd3a4d5ef4d9663b053e699c3d36b59b3",
+      "universe_title": "Session 14 — Evaluation：模型、RAG 与 Agent 系统的工程化评估",
+      "url": "https://app.notion.com/p/40ece9e8954181a19243d8be14f7a165?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 24: Codebase Entropy Control",
+      "page_id": "40ece9e8954181a1b1e2fb443499bd66",
+      "page_last_edited_at": "2026-11-12T02:27:11.487Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:21.569+08:00",
+        "utc": "2026-12-14T11:48:21.569Z"
+      },
+      "text_sha256": "106535a848ecc057134a4397d34d3eb9632a0114c3dddadf8b8ddb19f38019e8",
+      "universe_title": "Lab 24: Codebase Entropy Control",
+      "url": "https://app.notion.com/p/40ece9e8954181a1b1e2fb443499bd66?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 27: Agent Trajectory Evaluation",
+      "page_id": "40ece9e8954181aabe82e291a144d51f",
+      "page_last_edited_at": "2026-11-09T11:36:44.943Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:26.473+08:00",
+        "utc": "2026-12-14T11:48:26.473Z"
+      },
+      "text_sha256": "bb4fca0908be9081f1c2ceb5ecd9cd34ddbc2b6cd74ba267cc8cf80297845b72",
+      "universe_title": "Lab 27: Agent Trajectory Evaluation",
+      "url": "https://app.notion.com/p/40ece9e8954181aabe82e291a144d51f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 11: Agent Loop",
+      "page_id": "40ece9e8954181af9420efd381c36a59",
+      "page_last_edited_at": "2026-11-12T02:27:14.205Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:23.781+08:00",
+        "utc": "2026-12-14T11:48:23.781Z"
+      },
+      "text_sha256": "beea4ff7dcda38a5b89373fc9e90e936053795c7c5b2f0f5e23ea60d6b0eb7d9",
+      "universe_title": "Lab 11: Agent Loop",
+      "url": "https://app.notion.com/p/40ece9e8954181af9420efd381c36a59?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 11 — RAG, Knowledge Graph & Persistent Memory Engineering",
+      "page_id": "40ece9e8954181b2b5a3e6e99f544ef1",
+      "page_last_edited_at": "2026-11-12T03:25:46.325Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:26.914+08:00",
+        "utc": "2026-12-14T11:48:26.914Z"
+      },
+      "text_sha256": "5a550e31996e40814baf8a17e294284aa6b84ea7255cb2a7e0142aa3b25878b6",
+      "universe_title": "Session 11 — RAG, Knowledge Graph & Persistent Memory Engineering",
+      "url": "https://app.notion.com/p/40ece9e8954181b2b5a3e6e99f544ef1?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 16 — Observability & Ops：AI 系统可观测性与生产运营",
+      "page_id": "40ece9e8954181b2be1cc236a53b92dc",
+      "page_last_edited_at": "2026-11-12T03:25:50.133Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:30.006+08:00",
+        "utc": "2026-12-14T11:48:30.006Z"
+      },
+      "text_sha256": "3f0a69ec828b2234c2b556299b6a4c402a993f5cc9aa882e6587a7da6efe0e0b",
+      "universe_title": "Session 16 — Observability & Ops：AI 系统可观测性与生产运营",
+      "url": "https://app.notion.com/p/40ece9e8954181b2be1cc236a53b92dc?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 13 — Safety & Alignment",
+      "page_id": "40ece9e8954181b8b480dccad23f9c23",
+      "page_last_edited_at": "2026-11-12T03:25:54.679Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:37.765+08:00",
+        "utc": "2026-12-14T11:48:37.765Z"
+      },
+      "text_sha256": "9dc7114f5ab28fb35546b374c89e027c9e417042c0991f6de6e3730abf70e29f",
+      "universe_title": "Session 13 — Safety & Alignment",
+      "url": "https://app.notion.com/p/40ece9e8954181b8b480dccad23f9c23?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 12: Recursion Limits",
+      "page_id": "40ece9e8954181bca6beece77605c852",
+      "page_last_edited_at": "2026-11-12T02:27:16.965Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:33.018+08:00",
+        "utc": "2026-12-14T11:48:33.018Z"
+      },
+      "text_sha256": "e4cf20e2787ed5f8545c2dc5098fe5029b06613e0df41b0fec1a3643b7f8ad9f",
+      "universe_title": "Lab 12: Recursion Limits",
+      "url": "https://app.notion.com/p/40ece9e8954181bca6beece77605c852?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 30: Final Open Agent Reliability Lab",
+      "page_id": "40ece9e8954181c387e0d738543d013f",
+      "page_last_edited_at": "2026-11-12T02:27:19.624Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:35.915+08:00",
+        "utc": "2026-12-14T11:48:35.915Z"
+      },
+      "text_sha256": "a0447a8a6f1e27535d073a62ae79ed022de54f85becb5b8c1f7a5e8ed979064d",
+      "universe_title": "Lab 30: Final Open Agent Reliability Lab",
+      "url": "https://app.notion.com/p/40ece9e8954181c387e0d738543d013f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 6 — Scaling Up Training (DDP, FSDP, ZeRO)",
+      "page_id": "40ece9e8954181cf93edc2417f29b922",
+      "page_last_edited_at": "2026-11-12T03:25:58.461Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:33.607+08:00",
+        "utc": "2026-12-14T11:48:33.607Z"
+      },
+      "text_sha256": "19c1948a1a991a1bea33fc543f4104507967eddb0746e0aa9684613455266bb8",
+      "universe_title": "Session 6 — Scaling Up Training (DDP, FSDP, ZeRO)",
+      "url": "https://app.notion.com/p/40ece9e8954181cf93edc2417f29b922?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 8: Retrieval Experiments",
+      "page_id": "40ece9e8954181d1a202ca1c5e184af4",
+      "page_last_edited_at": "2026-11-12T02:27:22.661Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:40.076+08:00",
+        "utc": "2026-12-14T11:48:40.076Z"
+      },
+      "text_sha256": "13b14bef6fab2d0f096600c66c6f11a34e8685fa82c1bf07810796c03cf9bf58",
+      "universe_title": "Lab 8: Retrieval Experiments",
+      "url": "https://app.notion.com/p/40ece9e8954181d1a202ca1c5e184af4?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 8 — Parameter-Efficient Fine-Tuning (LoRA, QLoRA, DoRA)",
+      "page_id": "40ece9e8954181d3b503d87224a94e4d",
+      "page_last_edited_at": "2026-11-12T03:26:02.222Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:39.607+08:00",
+        "utc": "2026-12-14T11:48:39.607Z"
+      },
+      "text_sha256": "3b406bf8c60c19b5c618906f81d8fc634894342c2db6d8dd4e69d179d898ebf8",
+      "universe_title": "Session 8 — Parameter-Efficient Fine-Tuning (LoRA, QLoRA, DoRA)",
+      "url": "https://app.notion.com/p/40ece9e8954181d3b503d87224a94e4d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 18: Multi-Agent",
+      "page_id": "40ece9e8954181d8b26ae32cacc54fb6",
+      "page_last_edited_at": "2026-11-12T02:33:09.306Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:49.248+08:00",
+        "utc": "2026-12-14T11:48:49.248Z"
+      },
+      "text_sha256": "84c1a2dfdf0ec31902acb9262d1a804a01472507dc177b723bce24f331ff58b3",
+      "universe_title": "Lab 18: Multi-Agent",
+      "url": "https://app.notion.com/p/40ece9e8954181d8b26ae32cacc54fb6?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Lab 10: Conditional Edges",
+      "page_id": "40ece9e8954181e69d9cf2ad5f842fab",
+      "page_last_edited_at": "2026-11-12T02:33:14.571Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:45.009+08:00",
+        "utc": "2026-12-14T11:48:45.009Z"
+      },
+      "text_sha256": "6f7409e756a0249ca454a66e104e9bd61c7aebef812bdb3aae3ca2a65bb6e468",
+      "universe_title": "Lab 10: Conditional Edges",
+      "url": "https://app.notion.com/p/40ece9e8954181e69d9cf2ad5f842fab?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 4 — Pretraining Objectives & Training Loops",
+      "page_id": "40ece9e8954181f9a4fdc6e4bb4f68d5",
+      "page_last_edited_at": "2026-11-12T03:26:05.779Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:47.710+08:00",
+        "utc": "2026-12-14T11:48:47.710Z"
+      },
+      "text_sha256": "c1834a0c3e93e9d6541af34a5bc53685e24cb294df6257ffba6e063f91d50442",
+      "universe_title": "Session 4 — Pretraining Objectives & Training Loops",
+      "url": "https://app.notion.com/p/40ece9e8954181f9a4fdc6e4bb4f68d5?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "02 · LangChain Agentic Workflow Development",
+      "page_id": "40ece9e8954181fd9daeea141e564bde",
+      "page_last_edited_at": "2026-12-14T08:43:13.953Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:46.568+08:00",
+        "utc": "2026-12-14T11:48:46.568Z"
+      },
+      "text_sha256": "af9550ab7c1aff2b1f316dcab403f068d687d1369f7b78d4a9f926ff12e920cf",
+      "universe_title": "02 · LangChain Agentic Workflow Development",
+      "url": "https://app.notion.com/p/40ece9e8954181fd9daeea141e564bde?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. Recursive Self Improving Autonomous Agent Organization Implementation in Hermes, LangChain, Grok Bot & Muse.ai",
+      "page_id": "40fce9e895418027b9afd6511640a22d",
+      "page_last_edited_at": "2026-11-13T04:05:49.879Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:49.294+08:00",
+        "utc": "2026-12-14T11:48:49.294Z"
+      },
+      "text_sha256": "598e6239de8ea480d5c4866781d0c49856e4a2226ae1625a42512ac91dbf1907",
+      "universe_title": "12. Recursive Self Improving Autonomous Agent Organization Implementation in Hermes, LangChain, Grok Bot & Muse.ai",
+      "url": "https://app.notion.com/p/40fce9e895418027b9afd6511640a22d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "01 · Gmail Organizer Agentic Workflow",
+      "page_id": "40fce9e89541817892c9f3ac5006cdea",
+      "page_last_edited_at": "2026-11-12T07:22:12.804Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:55.800+08:00",
+        "utc": "2026-12-14T11:48:55.800Z"
+      },
+      "text_sha256": "1533bd506db190f5150b65d343e8fbd899a444f227bfd8b9e7e153faef8c03aa",
+      "universe_title": "📬 01 · Gmail Organizer Agentic Workflow",
+      "url": "https://app.notion.com/p/40fce9e89541817892c9f3ac5006cdea?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "03 · Troubleshooting Guide",
+      "page_id": "40fce9e895418196acc8cc17f2be789b",
+      "page_last_edited_at": "2026-11-12T07:22:17.291Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:58.006+08:00",
+        "utc": "2026-12-14T11:48:58.006Z"
+      },
+      "text_sha256": "77cb0212665d0fabcf7c0fdd880f5942ec694eeb214862c76326d45fca3469a2",
+      "universe_title": "🛠️ 03 · Troubleshooting Guide",
+      "url": "https://app.notion.com/p/40fce9e895418196acc8cc17f2be789b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "1. AAO in Hermes",
+      "page_id": "40fce9e8954181ab870cfb320d8c7799",
+      "page_last_edited_at": "2026-11-13T03:09:01.664Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:57.692+08:00",
+        "utc": "2026-12-14T11:48:57.692Z"
+      },
+      "text_sha256": "dff973f510d200ecf1dddbbba0d4f59394fe56590192dfa363df80e1c9206285",
+      "universe_title": "1. AAO in Hermes",
+      "url": "https://app.notion.com/p/40fce9e8954181ab870cfb320d8c7799?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "2. AAO in LangChain",
+      "page_id": "40fce9e8954181c793f5f004cbe9b8eb",
+      "page_last_edited_at": "2026-11-05T11:38:52.828Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:48:54.756+08:00",
+        "utc": "2026-12-14T11:48:54.756Z"
+      },
+      "text_sha256": "1bdb3d798717c789adff6d14129175400c57d6ab2d9c0db087c5fa1612f25bd3",
+      "universe_title": "2. AAO in LangChain",
+      "url": "https://app.notion.com/p/40fce9e8954181c793f5f004cbe9b8eb?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "02 · WhatsApp Control Profile → Multi-Profile & X",
+      "page_id": "40fce9e8954181d4920fc6fb9f68fe99",
+      "page_last_edited_at": "2026-11-12T07:22:15.196Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:00.658+08:00",
+        "utc": "2026-12-14T11:49:00.658Z"
+      },
+      "text_sha256": "94835703eb02259e01bd42dca457ddcdf0c4889a33648c885206e67ecb3c4eb5",
+      "universe_title": "📱 02 · WhatsApp Control Profile → Multi-Profile & X",
+      "url": "https://app.notion.com/p/40fce9e8954181d4920fc6fb9f68fe99?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "4. AAO in Muse.ai",
+      "page_id": "40fce9e8954181db9c7def563d885d7f",
+      "page_last_edited_at": "2026-11-14T05:11:01.647Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:05.513+08:00",
+        "utc": "2026-12-14T11:49:05.513Z"
+      },
+      "text_sha256": "e8f252ba8b93622d19d3c4bc95c8e963b6730832ff944d2b6f8f6112c829eb53",
+      "universe_title": "4. AAO in Muse.ai",
+      "url": "https://app.notion.com/p/40fce9e8954181db9c7def563d885d7f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "3. AAO in Grok Bot",
+      "page_id": "40fce9e8954181e7afefff9e4491edba",
+      "page_last_edited_at": "2026-11-13T03:09:03.306Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:02.997+08:00",
+        "utc": "2026-12-14T11:49:02.997Z"
+      },
+      "text_sha256": "b7b8ef72ef830e0faeb29fe5aef648d44c6e4513737af33a2b4192ce94773361",
+      "universe_title": "3. AAO in Grok Bot",
+      "url": "https://app.notion.com/p/40fce9e8954181e7afefff9e4491edba?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "04. Dynamic Programming & Optimization — Allocate a Limited Budget",
+      "page_id": "411ce9e895418101a768e738b1c874a8",
+      "page_last_edited_at": "2026-11-07T02:06:33.179Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:07.577+08:00",
+        "utc": "2026-12-14T11:49:07.577Z"
+      },
+      "text_sha256": "cbd7296209efa3bdd98e324c612a30336d2c6c82aea5ae62a0771a559d6eb7f7",
+      "universe_title": "04. Dynamic Programming & Optimization — Allocate a Limited Budget",
+      "url": "https://app.notion.com/p/411ce9e895418101a768e738b1c874a8?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "09. Distributed, Streaming & Online Algorithms — Correctness Under Failure",
+      "page_id": "411ce9e895418102b3afce5372671896",
+      "page_last_edited_at": "2026-11-07T02:07:23.672Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:09.025+08:00",
+        "utc": "2026-12-14T11:49:09.025Z"
+      },
+      "text_sha256": "88282215509aa017744f00bcab9a09f351003d592389dc1fccff462db02c4893",
+      "universe_title": "09. Distributed, Streaming & Online Algorithms — Correctness Under Failure",
+      "url": "https://app.notion.com/p/411ce9e895418102b3afce5372671896?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "08. State Estimation, Signals & Control — Build a Cold-Chain Digital Twin",
+      "page_id": "411ce9e895418125a4b8e3f82ef28364",
+      "page_last_edited_at": "2026-11-07T02:07:23.672Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:08.689+08:00",
+        "utc": "2026-12-14T11:49:08.689Z"
+      },
+      "text_sha256": "4d0e67bc0c5f5a1f7fbcf82550d305b17468696312c185e3af464c5f09a82d09",
+      "universe_title": "08. State Estimation, Signals & Control — Build a Cold-Chain Digital Twin",
+      "url": "https://app.notion.com/p/411ce9e895418125a4b8e3f82ef28364?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "06. Machine Learning as an Algorithm Choice — Baselines, Forecasting & Evaluation",
+      "page_id": "411ce9e8954181609599d8f0bc3238d0",
+      "page_last_edited_at": "2026-11-07T02:06:33.179Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:16.578+08:00",
+        "utc": "2026-12-14T11:49:16.578Z"
+      },
+      "text_sha256": "6a93738fcae62cea7b2c1b517921e3c4cfa140adfeac98e33c14aa181e8ede11",
+      "universe_title": "06. Machine Learning as an Algorithm Choice — Baselines, Forecasting & Evaluation",
+      "url": "https://app.notion.com/p/411ce9e8954181609599d8f0bc3238d0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "13. Computational Algorithms — Taxonomy, Industry Use Cases & Applied Workshops",
+      "page_id": "411ce9e89541816a86d6f7a35b1f4a67",
+      "page_last_edited_at": "2026-11-13T04:32:24.054Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:14.667+08:00",
+        "utc": "2026-12-14T11:49:14.667Z"
+      },
+      "text_sha256": "98d32f72252dc1e3a547161a21a21425e7d48707433083dae3c530c4ed3bf6cc",
+      "universe_title": "13. Computational Algorithms — Taxonomy, Industry Use Cases & Applied Workshops",
+      "url": "https://app.notion.com/p/411ce9e89541816a86d6f7a35b1f4a67?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "13. 计算算法 — 分类、行业用例与应用工作坊（中文版）",
+      "page_id": "411ce9e89541816f838aec6ba6b9601b",
+      "page_last_edited_at": "2026-11-13T04:33:28.253Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:16.119+08:00",
+        "utc": "2026-12-14T11:49:16.119Z"
+      },
+      "text_sha256": "ae829d1693f36aaa68675eedf8d9f53c0d8cbda7b95267c9ac6577ca8323914b",
+      "universe_title": "13. 计算算法 — 分类、行业用例与应用工作坊（中文版）",
+      "url": "https://app.notion.com/p/411ce9e89541816f838aec6ba6b9601b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "10. Secure Transformations — Compression, Integrity, Parsing & Verification",
+      "page_id": "411ce9e89541817aacf3c8df538dbaed",
+      "page_last_edited_at": "2026-11-07T02:08:28.506Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:18.279+08:00",
+        "utc": "2026-12-14T11:49:18.279Z"
+      },
+      "text_sha256": "e1f7af7a1da8c82796a8bea7a8b931545d91ddc0f74ffe2e8ad0df5743871f9a",
+      "universe_title": "10. Secure Transformations — Compression, Integrity, Parsing & Verification",
+      "url": "https://app.notion.com/p/411ce9e89541817aacf3c8df538dbaed?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "07. Retrieval, Strings & Databases — Find Evidence Before Generating Answers",
+      "page_id": "411ce9e8954181a48174e2fd5e68aa6c",
+      "page_last_edited_at": "2026-11-07T02:07:23.672Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:23.383+08:00",
+        "utc": "2026-12-14T11:49:23.383Z"
+      },
+      "text_sha256": "45da32c5cd5c174a51e3362e1646808cd8ac9369cba270c53f101be8987e88f4",
+      "universe_title": "07. Retrieval, Strings & Databases — Find Evidence Before Generating Answers",
+      "url": "https://app.notion.com/p/411ce9e8954181a48174e2fd5e68aa6c?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "02. Graph Search & Route Planning — BFS, Dijkstra and A*",
+      "page_id": "411ce9e8954181bd9577f412e64f75c4",
+      "page_last_edited_at": "2026-11-07T02:05:38.438Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:22.479+08:00",
+        "utc": "2026-12-14T11:49:22.479Z"
+      },
+      "text_sha256": "3c12076c39e03899beafa9acf0a39fb9fa38b7bbb630f867cdc0049dd2908e83",
+      "universe_title": "02. Graph Search & Route Planning — BFS, Dijkstra and A*",
+      "url": "https://app.notion.com/p/411ce9e8954181bd9577f412e64f75c4?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "01. From Business Intent to Algorithm Choice — Search, Sorting & Hashing",
+      "page_id": "411ce9e8954181c19265ee623824ad99",
+      "page_last_edited_at": "2026-11-13T04:32:25.644Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:25.492+08:00",
+        "utc": "2026-12-14T11:49:25.492Z"
+      },
+      "text_sha256": "b5ee34bfad8f1eda29a73818642a0b7dc182167f619761889ef47544550e4da9",
+      "universe_title": "01. From Business Intent to Algorithm Choice — Search, Sorting & Hashing",
+      "url": "https://app.notion.com/p/411ce9e8954181c19265ee623824ad99?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "11. Simulation & Computational Efficiency — Measure Before You Parallelize",
+      "page_id": "411ce9e8954181ddb43bf6316326a4d2",
+      "page_last_edited_at": "2026-11-07T02:08:28.506Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:27.526+08:00",
+        "utc": "2026-12-14T11:49:27.526Z"
+      },
+      "text_sha256": "fc0dc88d7b5b118b938e1abc6b60ab9162e60da45daf7da0c1b9afe2bcfd7fa8",
+      "universe_title": "11. Simulation & Computational Efficiency — Measure Before You Parallelize",
+      "url": "https://app.notion.com/p/411ce9e8954181ddb43bf6316326a4d2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "05. Uncertainty, Bayesian Diagnosis & Information-Gain Decisions",
+      "page_id": "411ce9e8954181ef8b5deb75767934fe",
+      "page_last_edited_at": "2026-11-07T02:06:33.179Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:27.069+08:00",
+        "utc": "2026-12-14T11:49:27.069Z"
+      },
+      "text_sha256": "bf38e0cf6a302659ed8da8f46299b21f569dbc2c4c7116cfd4af102c3233342a",
+      "universe_title": "05. Uncertainty, Bayesian Diagnosis & Information-Gain Decisions",
+      "url": "https://app.notion.com/p/411ce9e8954181ef8b5deb75767934fe?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "03. Constraint Solving, Matching & Scheduling — Feasibility Before Optimization",
+      "page_id": "411ce9e8954181f89b15c8a7eeb54b08",
+      "page_last_edited_at": "2026-11-07T02:05:38.438Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:32.217+08:00",
+        "utc": "2026-12-14T11:49:32.217Z"
+      },
+      "text_sha256": "e343ed6ddd0b9c99a488c18c42b6204a95240e18fed72642f3f4b504710ddd78",
+      "universe_title": "03. Constraint Solving, Matching & Scheduling — Feasibility Before Optimization",
+      "url": "https://app.notion.com/p/411ce9e8954181f89b15c8a7eeb54b08?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "12. Capstone — Plan, Simulate, Verify & Improve an Industry Decision Loop",
+      "page_id": "411ce9e8954181fca2f8c6f06c5b912b",
+      "page_last_edited_at": "2026-11-13T04:32:26.953Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:35.636+08:00",
+        "utc": "2026-12-14T11:49:35.636Z"
+      },
+      "text_sha256": "e7b2c4b604dd22b0a34445d834aec826c147217852ec31138bb403925ec17aba",
+      "universe_title": "12. Capstone — Plan, Simulate, Verify & Improve an Industry Decision Loop",
+      "url": "https://app.notion.com/p/411ce9e8954181fca2f8c6f06c5b912b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "16. Weight Space programming application for Smart Glass Assistant",
+      "page_id": "414ce9e8954180568f79da8059e8fa87",
+      "page_last_edited_at": "2026-11-13T08:46:17.671Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:36.035+08:00",
+        "utc": "2026-12-14T11:49:36.035Z"
+      },
+      "text_sha256": "775f2b51b5367968fc1a8f54f35d5ba00da1d0653ceaf85f705a025dedc4be77",
+      "universe_title": "16. Weight Space programming application for Smart Glass Assistant",
+      "url": "https://app.notion.com/p/414ce9e8954180568f79da8059e8fa87?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "17. Domain  Mini World Model (Pending)",
+      "page_id": "414ce9e895418061872ac0cacc9c3b5f",
+      "page_last_edited_at": "2026-11-13T01:54:22.124Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:32.143+08:00",
+        "utc": "2026-12-14T11:49:32.143Z"
+      },
+      "text_sha256": "7ecbcacc50cfff32fe80a57f68608dc00119c4791b5b287196316610f755ea23",
+      "universe_title": "17. Domain  Mini World Model (Pending)",
+      "url": "https://app.notion.com/p/414ce9e895418061872ac0cacc9c3b5f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "15.  Autonomous Driving & Drone (Pending)",
+      "page_id": "414ce9e8954180c9ae35f377797a0220",
+      "page_last_edited_at": "2026-11-13T01:22:38.852Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:43.410+08:00",
+        "utc": "2026-12-14T11:49:43.410Z"
+      },
+      "text_sha256": "034b870b7c7cf72932daf224e3287890d902f6a083beb7cc1db79366077044ea",
+      "universe_title": "15.  Autonomous Driving & Drone (Pending)",
+      "url": "https://app.notion.com/p/414ce9e8954180c9ae35f377797a0220?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "14.  Physical AI ",
+      "page_id": "414ce9e8954180da865afdd3182614f1",
+      "page_last_edited_at": "2026-11-13T08:00:00.318Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:43.568+08:00",
+        "utc": "2026-12-14T11:49:43.568Z"
+      },
+      "text_sha256": "a4f66378b88198b2565e9d3b91ef13f3f74a26f56115e248794606659f16f8c6",
+      "universe_title": "14.  Physical AI",
+      "url": "https://app.notion.com/p/414ce9e8954180da865afdd3182614f1?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Bonus session - Design skills on MCP for best agentic execution",
+      "page_id": "414ce9e89541814eb1d4f9872d6590e7",
+      "page_last_edited_at": "2026-11-12T07:02:58.801Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:41.490+08:00",
+        "utc": "2026-12-14T11:49:41.490Z"
+      },
+      "text_sha256": "9b50e59fd50722f7bea38381e24504c03391313ae00ef678a873de0a19a189c8",
+      "universe_title": "Bonus session - Design skills on MCP for best agentic execution",
+      "url": "https://app.notion.com/p/414ce9e89541814eb1d4f9872d6590e7?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 1 — Mathematical Foundations for Physical Intelligence",
+      "page_id": "414ce9e895418151ae90f60fce3a97d0",
+      "page_last_edited_at": "2026-11-13T08:00:02.679Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:41.636+08:00",
+        "utc": "2026-12-14T11:49:41.636Z"
+      },
+      "text_sha256": "136bfa434c261cfd253932afc36d8bb91213db42ab8a2006d1e015a8b9d2eaae",
+      "universe_title": "📐 Week 1 — Mathematical Foundations for Physical Intelligence",
+      "url": "https://app.notion.com/p/414ce9e895418151ae90f60fce3a97d0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 4 — Algorithmic Thinking & Computational Complexity",
+      "page_id": "414ce9e895418178bfdad0eb9edb0ba4",
+      "page_last_edited_at": "2026-11-13T08:00:04.777Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:44.946+08:00",
+        "utc": "2026-12-14T11:49:44.946Z"
+      },
+      "text_sha256": "bb38dd5130163f5a53ceaa483acd617bfb1c9591a43eecbfb9efbea97f9b3b25",
+      "universe_title": "🧮 Week 4 — Algorithmic Thinking & Computational Complexity",
+      "url": "https://app.notion.com/p/414ce9e895418178bfdad0eb9edb0ba4?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 3 — State Space & Dynamic Systems",
+      "page_id": "414ce9e89541818a832dd77414a53cce",
+      "page_last_edited_at": "2026-11-13T07:59:47.466Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:56.195+08:00",
+        "utc": "2026-12-14T11:49:56.195Z"
+      },
+      "text_sha256": "454a811a97e7d7849e06cb1c955bacc0bcbedd58e512da551b896ef291708bb6",
+      "universe_title": "📐 Week 3 — State Space & Dynamic Systems",
+      "url": "https://app.notion.com/p/414ce9e89541818a832dd77414a53cce?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "04 · Autonomous Agent Organization in Hermes",
+      "page_id": "414ce9e8954181cd9cd3f0a156e83eb4",
+      "page_last_edited_at": "2026-11-12T07:22:19.902Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:50.791+08:00",
+        "utc": "2026-12-14T11:49:50.791Z"
+      },
+      "text_sha256": "02e150efeeb59a93b99a424f295a5b92b4043cb91dc72aacd89c734ef9413f36",
+      "universe_title": "🏗️ 04 · Autonomous Agent Organization in Hermes",
+      "url": "https://app.notion.com/p/414ce9e8954181cd9cd3f0a156e83eb4?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "18. VeritasAI Agent World with multiple AAO (Hermes AAO + Grok Bot AAO + Muse.ai AAO Trial with Demo)",
+      "page_id": "415ce9e8954180d39756f68cc94f6db4",
+      "page_last_edited_at": "2026-11-13T01:54:22.627Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:52.463+08:00",
+        "utc": "2026-12-14T11:49:52.463Z"
+      },
+      "text_sha256": "54bf7f949ad7bda17755b60f31894dd4c5ffa14f5c6a5cf4755c7d3583db56fe",
+      "universe_title": "18. VeritasOS Agent Community with AAO (Trial with Demo)",
+      "url": "https://app.notion.com/p/415ce9e8954180d39756f68cc94f6db4?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 20 — Learning, Adaptation & Self-Improving Physical Intelligence",
+      "page_id": "415ce9e8954181049aa7c2832d5a0b09",
+      "page_last_edited_at": "2026-11-11T05:57:30.462Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:50.478+08:00",
+        "utc": "2026-12-14T11:49:50.478Z"
+      },
+      "text_sha256": "b1b950908617358040f061e3e2d20b7eff08a9c7b3a74a43d52f63bdf971e39e",
+      "universe_title": "🔁 Session 20 — Learning, Adaptation & Self-Improving Physical Intelligence",
+      "url": "https://app.notion.com/p/415ce9e8954181049aa7c2832d5a0b09?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 14 — Motion & Path Planning",
+      "page_id": "415ce9e89541810eb78fd510951717db",
+      "page_last_edited_at": "2026-11-13T08:00:31.672Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:01.448+08:00",
+        "utc": "2026-12-14T11:50:01.448Z"
+      },
+      "text_sha256": "fba43c5aa0935b3ee6948ce98420c1284ba4b13dd85398069639655a3f51422c",
+      "universe_title": "🧭 Week 14 — Motion & Path Planning",
+      "url": "https://app.notion.com/p/415ce9e89541810eb78fd510951717db?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 16 — State Estimation, Sensor Fusion & World Models",
+      "page_id": "415ce9e895418114afe0f0ddbca3bac0",
+      "page_last_edited_at": "2026-11-13T08:00:44.983Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:58.088+08:00",
+        "utc": "2026-12-14T11:49:58.088Z"
+      },
+      "text_sha256": "95c0b2d3d4edb494151ebb244adfcbffbadefbbadebca22923b18f07cc410c86",
+      "universe_title": "🧭 Week 16 — State Estimation, Sensor Fusion & World Models",
+      "url": "https://app.notion.com/p/415ce9e895418114afe0f0ddbca3bac0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 15 — Control Systems & Feedback Intelligence",
+      "page_id": "415ce9e89541811abb3ec702fc2456e0",
+      "page_last_edited_at": "2026-11-13T08:00:42.479Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:49:56.654+08:00",
+        "utc": "2026-12-14T11:49:56.654Z"
+      },
+      "text_sha256": "b0814de5753da8088f26b4c232448167f21ee32603c959e4613a985db8c38a80",
+      "universe_title": "🎛️ Week 15 — Control Systems & Feedback Intelligence",
+      "url": "https://app.notion.com/p/415ce9e89541811abb3ec702fc2456e0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 13 — Robotics Fundamentals & Kinematics",
+      "page_id": "415ce9e89541811e9671ebfbaad6539d",
+      "page_last_edited_at": "2026-11-13T08:00:38.776Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:10.148+08:00",
+        "utc": "2026-12-14T11:50:10.148Z"
+      },
+      "text_sha256": "96676f0c6b2f4ec388b05e0e7b0cc99e409878e092a5cb08eb6ad9b520bcb825",
+      "universe_title": "🤖 Week 13 — Robotics Fundamentals & Kinematics",
+      "url": "https://app.notion.com/p/415ce9e89541811e9671ebfbaad6539d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 6 — Sensor Fusion & State Estimation",
+      "page_id": "415ce9e89541812eae34fe5b6a66eade",
+      "page_last_edited_at": "2026-11-13T08:00:07.249Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:03.686+08:00",
+        "utc": "2026-12-14T11:50:03.686Z"
+      },
+      "text_sha256": "0986c561b4bf40fd24f7cbc79f434abafc0f5b31dea42c8f9a945aaab4dc487f",
+      "universe_title": "📡 Week 6 — Sensor Fusion & State Estimation",
+      "url": "https://app.notion.com/p/415ce9e89541812eae34fe5b6a66eade?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 9 — Learning Theory & System Identification",
+      "page_id": "415ce9e89541813e8f9cef3f370ede8e",
+      "page_last_edited_at": "2026-11-13T08:00:09.578Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:03.248+08:00",
+        "utc": "2026-12-14T11:50:03.248Z"
+      },
+      "text_sha256": "a4b7f8744032d5709242872d62a030a765d97d12293b64ff4bf82ce8dbab329b",
+      "universe_title": "🧠 Week 9 — Learning Theory & System Identification",
+      "url": "https://app.notion.com/p/415ce9e89541813e8f9cef3f370ede8e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 7 — Causal Modeling & Structural Causal Models",
+      "page_id": "415ce9e89541814396a3f37669d7cdbd",
+      "page_last_edited_at": "2026-11-13T08:00:11.904Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:10.394+08:00",
+        "utc": "2026-12-14T11:50:10.394Z"
+      },
+      "text_sha256": "827299c7db92d0afa9de012523def6bc1ea6fee589d39be4c77b2728ad63176e",
+      "universe_title": "🧭 Week 7 — Causal Modeling & Structural Causal Models",
+      "url": "https://app.notion.com/p/415ce9e89541814396a3f37669d7cdbd?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 17 — Perception, Scene Understanding & Semantic Mapping",
+      "page_id": "415ce9e8954181499a6dd6e577d45f01",
+      "page_last_edited_at": "2026-11-13T08:00:47.331Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:08.361+08:00",
+        "utc": "2026-12-14T11:50:08.361Z"
+      },
+      "text_sha256": "749fe272e98bca9dbea3816e4bd33f13c5626346b57e007821455c28341a294a",
+      "universe_title": "👁️ Week 17 — Perception, Scene Understanding & Semantic Mapping",
+      "url": "https://app.notion.com/p/415ce9e8954181499a6dd6e577d45f01?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 5 — Physical World Modeling",
+      "page_id": "415ce9e8954181509fd5e1d807f20a49",
+      "page_last_edited_at": "2026-11-13T08:00:14.151Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:10.376+08:00",
+        "utc": "2026-12-14T11:50:10.376Z"
+      },
+      "text_sha256": "83cceb55052fa1d0768497103f9b9c5e9ede237b9d942abb9621b3ccc3455653",
+      "universe_title": "🌐 Week 5 — Physical World Modeling",
+      "url": "https://app.notion.com/p/415ce9e8954181509fd5e1d807f20a49?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 23 — Goal-Driven Autonomous Physical Planning & Execution",
+      "page_id": "415ce9e89541815aaf24f4b9b37ef3a0",
+      "page_last_edited_at": "2026-11-13T08:00:16.004Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:17.558+08:00",
+        "utc": "2026-12-14T11:50:17.558Z"
+      },
+      "text_sha256": "719a6132db6aa91be7fe376fff2515f9488fed030b3c530979403d1860497eaa",
+      "universe_title": "🎯 Session 23 — Goal-Driven Autonomous Physical Planning & Execution",
+      "url": "https://app.notion.com/p/415ce9e89541815aaf24f4b9b37ef3a0?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 18 — Behavior Prediction & Dynamic Scene Understanding",
+      "page_id": "415ce9e895418166994afa170796f4df",
+      "page_last_edited_at": "2026-11-11T04:29:26.177Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:23.033+08:00",
+        "utc": "2026-12-14T11:50:23.033Z"
+      },
+      "text_sha256": "15105b9255025cf62d190fb69d431b9fe0e128812dad52036be099cc673ebb87",
+      "universe_title": "🔮 Week 18 — Behavior Prediction & Dynamic Scene Understanding",
+      "url": "https://app.notion.com/p/415ce9e895418166994afa170796f4df?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 8 — Causal Physical Intelligence & Autonomous Experimentation",
+      "page_id": "415ce9e8954181789492f445deeb72fb",
+      "page_last_edited_at": "2026-11-13T08:00:24.832Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:15.512+08:00",
+        "utc": "2026-12-14T11:50:15.512Z"
+      },
+      "text_sha256": "2764dc4874cbc57cf6d89f5d68d7f6b395b61130b02da893401d36fb19033597",
+      "universe_title": "🧪 Week 8 — Causal Physical Intelligence & Autonomous Experimentation",
+      "url": "https://app.notion.com/p/415ce9e8954181789492f445deeb72fb?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 21 — Safe Autonomy, Runtime Assurance & Formal Verification",
+      "page_id": "415ce9e895418189aaa6ccebcfe7a952",
+      "page_last_edited_at": "2026-11-13T08:00:20.204Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:16.010+08:00",
+        "utc": "2026-12-14T11:50:16.010Z"
+      },
+      "text_sha256": "d45f8ac728c0e34b7dac962c5a3a7b5ff4b18e54f1eaec930323dca3220f6ac0",
+      "universe_title": "🛡️ Session 21 — Safe Autonomy, Runtime Assurance & Formal Verification",
+      "url": "https://app.notion.com/p/415ce9e895418189aaa6ccebcfe7a952?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 11 — Model-Based Learning & Predictive Intelligence",
+      "page_id": "415ce9e895418190af68ce55711d42a7",
+      "page_last_edited_at": "2026-11-13T08:00:29.412Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:20.396+08:00",
+        "utc": "2026-12-14T11:50:20.396Z"
+      },
+      "text_sha256": "625bfc5bac4eb362503149a3f52ffa19618bb16e826910371d047c44a2075586",
+      "universe_title": "🧭 Week 11 — Model-Based Learning & Predictive Intelligence",
+      "url": "https://app.notion.com/p/415ce9e895418190af68ce55711d42a7?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 19 — Decision Making & Task/Motion Coordination",
+      "page_id": "415ce9e8954181949b09ef4520384c88",
+      "page_last_edited_at": "2026-11-11T05:44:11.383Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:24.318+08:00",
+        "utc": "2026-12-14T11:50:24.318Z"
+      },
+      "text_sha256": "2075c992e511b94b9786918219fa655963ff227281d2239db2e10129b1dc80ff",
+      "universe_title": "🧭 Week 19 — Decision Making & Task/Motion Coordination",
+      "url": "https://app.notion.com/p/415ce9e8954181949b09ef4520384c88?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 24 — Autonomous Physical Experimentation, Causal Discovery & Self-Directed Learning",
+      "page_id": "415ce9e8954181aebed6f06da8e7dcbf",
+      "page_last_edited_at": "2026-11-13T08:00:33.948Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:27.324+08:00",
+        "utc": "2026-12-14T11:50:27.324Z"
+      },
+      "text_sha256": "3b132ddb21eccb9f1a9ef894e0089da5848132f5725833a52ffcee904f9b9259",
+      "universe_title": "🔬 Session 24 — Autonomous Physical Experimentation, Causal Discovery & Self-Directed Learning",
+      "url": "https://app.notion.com/p/415ce9e8954181aebed6f06da8e7dcbf?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 12 — Resource-Efficient Intelligence",
+      "page_id": "415ce9e8954181d1b2bfe60dba233cd8",
+      "page_last_edited_at": "2026-11-13T08:00:22.629Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:29.201+08:00",
+        "utc": "2026-12-14T11:50:29.201Z"
+      },
+      "text_sha256": "2303029cd9ee58868ec952e4e258a4cde82eb6c722dc362dcfc72f73f4f41d4f",
+      "universe_title": "⚙️ Week 12 — Resource-Efficient Intelligence",
+      "url": "https://app.notion.com/p/415ce9e8954181d1b2bfe60dba233cd8?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 10 — Optimization Without Gradient Descent",
+      "page_id": "415ce9e8954181d3825fcd5cc02eeb8d",
+      "page_last_edited_at": "2026-11-13T08:00:27.105Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:33.195+08:00",
+        "utc": "2026-12-14T11:50:33.195Z"
+      },
+      "text_sha256": "813214f676fe43ee44bafe0c84b600ab68f4e6a3986295bc0cc680814f263b6b",
+      "universe_title": "🧭 Week 10 — Optimization Without Gradient Descent",
+      "url": "https://app.notion.com/p/415ce9e8954181d3825fcd5cc02eeb8d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Session 22 — Multi-Agent / Multi-Robot Coordination & Distributed Physical Intelligence",
+      "page_id": "415ce9e8954181f096c1d929e26d12f6",
+      "page_last_edited_at": "2026-11-13T08:00:18.110Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:30.619+08:00",
+        "utc": "2026-12-14T11:50:30.619Z"
+      },
+      "text_sha256": "7b28cc8c3e3517be4c2711a54fa65a39e57fb4956686e5d8239ff6109416ca06",
+      "universe_title": "🤖 Session 22 — Multi-Agent / Multi-Robot Coordination & Distributed Physical Intelligence",
+      "url": "https://app.notion.com/p/415ce9e8954181f096c1d929e26d12f6?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "19. Research on Machine-Learned Continuous Weight Representation and Evolution Engine for Small Language Models (Leveraging weight space programming + Sparse MoE)",
+      "page_id": "416ce9e89541803e9015fc75334b7d1b",
+      "page_last_edited_at": "2026-11-13T13:06:48.694Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:36.910+08:00",
+        "utc": "2026-12-14T11:50:36.910Z"
+      },
+      "text_sha256": "f1c99323b639cbee238823bd29b0011f32b06a662a01294f4acdcdc117124825",
+      "universe_title": "19. Research on Machine-Learned Continuous Weight Representation and Evolution Engine for Small Language Models (Leveraging weight space programming + Sparse MoE)",
+      "url": "https://app.notion.com/p/416ce9e89541803e9015fc75334b7d1b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 15 — WSP and Distillation Integration: Factorial Causal Tests, Order Effects and Capability Retention",
+      "page_id": "416ce9e8954181048863e46c0b0d609c",
+      "page_last_edited_at": "2026-11-13T08:47:57.847Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:40.591+08:00",
+        "utc": "2026-12-14T11:50:40.591Z"
+      },
+      "text_sha256": "3673f2ddff3c8a50197287bdf79df9189b1fc87a85459fe0baf97fc3fa836c87",
+      "universe_title": "🧪 WSP Session 15 — WSP and Distillation Integration: Factorial Causal Tests, Order Effects and Capability Retention",
+      "url": "https://app.notion.com/p/416ce9e8954181048863e46c0b0d609c?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 16 — RSI Controller：递归自我改进控制器与受治理的自主实验选择",
+      "page_id": "416ce9e895418105ab04d63e2e2801ee",
+      "page_last_edited_at": "2026-11-13T08:48:00.926Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:46.372+08:00",
+        "utc": "2026-12-14T11:50:46.372Z"
+      },
+      "text_sha256": "db1fe8c155d411c97fa8a927d63244570588142737bd68bb0766efb75c25a35a",
+      "universe_title": "🧠 WSP Session 16 — RSI Controller：递归自我改进控制器与受治理的自主实验选择",
+      "url": "https://app.notion.com/p/416ce9e895418105ab04d63e2e2801ee?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S12 — Execution Strategies: Materialized Weights vs Dynamic Functional GEMM",
+      "page_id": "416ce9e8954181088231fb980e5d503b",
+      "page_last_edited_at": "2026-11-13T10:28:45.837Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:35.903+08:00",
+        "utc": "2026-12-14T11:50:35.903Z"
+      },
+      "text_sha256": "b70d46c39ef50d90ccc9710b6bed810d6f86026fe6bad7659f41f535ab4d2dec",
+      "universe_title": "🧪 S12 — Execution Strategies: Materialized Weights vs Dynamic Functional GEMM",
+      "url": "https://app.notion.com/p/416ce9e8954181088231fb980e5d503b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S01 — Research Charter, Hypotheses, and Falsifiable Success Criteria",
+      "page_id": "416ce9e89541811a85fbd9ce8332daad",
+      "page_last_edited_at": "2026-11-13T10:27:34.444Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:42.410+08:00",
+        "utc": "2026-12-14T11:50:42.410Z"
+      },
+      "text_sha256": "bb4f344dda4a4706d72d565eb7506964b1224d10598f646a53ca2f3c8c5d97ad",
+      "universe_title": "🧪 S01 — Research Charter, Hypotheses, and Falsifiable Success Criteria",
+      "url": "https://app.notion.com/p/416ce9e89541811a85fbd9ce8332daad?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 23 — Full RSI and ACDE Integration：完整递归自我改进与智能演化系统集成",
+      "page_id": "416ce9e89541811d9d2ace71f895d377",
+      "page_last_edited_at": "2026-11-13T08:48:32.806Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:42.643+08:00",
+        "utc": "2026-12-14T11:50:42.643Z"
+      },
+      "text_sha256": "72bf59fccf01d78578b34191c654553610204349557f9878fd1f68ae4bb59b98",
+      "universe_title": "🧠 WSP Session 23 — Full RSI and ACDE Integration：完整递归自我改进与智能演化系统集成",
+      "url": "https://app.notion.com/p/416ce9e89541811d9d2ace71f895d377?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 11 — Modular Capability Architecture: Isolated, Composable and Evolvable Intelligence",
+      "page_id": "416ce9e89541811e8ec7c703b5ff0d42",
+      "page_last_edited_at": "2026-11-13T08:47:25.515Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:49.681+08:00",
+        "utc": "2026-12-14T11:50:49.681Z"
+      },
+      "text_sha256": "71d5dd5ee3e4df0af4beb7055dd0ef4e59cf2c6ca3691e0b47ad5114d107aa53",
+      "universe_title": "🧩 WSP Session 11 — Modular Capability Architecture: Isolated, Composable and Evolvable Intelligence",
+      "url": "https://app.notion.com/p/416ce9e89541811e8ec7c703b5ff0d42?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 01 — SmartGlass Repository Deep Audit & Integration Blueprint",
+      "page_id": "416ce9e895418124a2a8d928da829887",
+      "page_last_edited_at": "2026-11-13T08:46:24.782Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:46.191+08:00",
+        "utc": "2026-12-14T11:50:46.191Z"
+      },
+      "text_sha256": "85e3640c9ced30e7b6374b53a839a268d93f1b1cb41a1aefc75da8a92f14448f",
+      "universe_title": "🔍 WSP Session 01 — SmartGlass Repository Deep Audit & Integration Blueprint",
+      "url": "https://app.notion.com/p/416ce9e895418124a2a8d928da829887?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 04 — SLM Selection and Baseline Benchmark for SmartGlass ACDE",
+      "page_id": "416ce9e89541812aa15fe1160cd5c0f9",
+      "page_last_edited_at": "2026-11-13T08:46:43.687Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:49.903+08:00",
+        "utc": "2026-12-14T11:50:49.903Z"
+      },
+      "text_sha256": "4599534b207fc1a001a9bf2ff0ea8b23d59dbf2bac81e7c21864983a0de1fdee",
+      "universe_title": "🧪 WSP Session 04 — SLM Selection and Baseline Benchmark for SmartGlass ACDE",
+      "url": "https://app.notion.com/p/416ce9e89541812aa15fe1160cd5c0f9?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 14 — WSP Experiment Engine: Hypothesis-Driven Bounded Edits, Independent Evaluation and Statistical Acceptance",
+      "page_id": "416ce9e89541812ab9f9cf58df60697d",
+      "page_last_edited_at": "2026-11-13T08:47:51.344Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:52.167+08:00",
+        "utc": "2026-12-14T11:50:52.167Z"
+      },
+      "text_sha256": "030b18482945a2fd2e575641a7df9d55ce021c5bc49ab38db89607d51d272c7f",
+      "universe_title": "🧪 WSP Session 14 — WSP Experiment Engine: Hypothesis-Driven Bounded Edits, Independent Evaluation and Statistical Acceptance",
+      "url": "https://app.notion.com/p/416ce9e89541812ab9f9cf58df60697d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 02 — Product & Device Requirements: Glasses, Android Phone and CPU Edge",
+      "page_id": "416ce9e89541812db778d0b72286d5ca",
+      "page_last_edited_at": "2026-11-13T08:46:31.223Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:02.316+08:00",
+        "utc": "2026-12-14T11:51:02.316Z"
+      },
+      "text_sha256": "521a060e226f7c889803db762f69a522b29b07f3639f3837e64312a883cc2516",
+      "universe_title": "📱 WSP Session 02 — Product & Device Requirements: Glasses, Android Phone and CPU Edge",
+      "url": "https://app.notion.com/p/416ce9e89541812db778d0b72286d5ca?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 24 — Production Capstone and Release：端到端验收、生产发布与最终交付",
+      "page_id": "416ce9e8954181328991e4fe2e47e4cd",
+      "page_last_edited_at": "2026-11-13T08:48:39.210Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:57.946+08:00",
+        "utc": "2026-12-14T11:50:57.946Z"
+      },
+      "text_sha256": "95865105df980b776652d275531a1acb891fd5a433cbaaece99b838f0dcc65e5",
+      "universe_title": "🚀 WSP Session 24 — Production Capstone and Release：端到端验收、生产发布与最终交付",
+      "url": "https://app.notion.com/p/416ce9e8954181328991e4fe2e47e4cd?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S05 — Single Continuous INR Expert: First Weight-Function Baseline",
+      "page_id": "416ce9e89541813c9c81dc1dd2826d74",
+      "page_last_edited_at": "2026-11-13T10:28:00.363Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:55.639+08:00",
+        "utc": "2026-12-14T11:50:55.639Z"
+      },
+      "text_sha256": "3afbdfddac96ab23ff80589e06d5c7f0b6e2ec935ed03fa92613b2c15fcb33b2",
+      "universe_title": "🧪 S05 — Single Continuous INR Expert: First Weight-Function Baseline",
+      "url": "https://app.notion.com/p/416ce9e89541813c9c81dc1dd2826d74?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 11 — Modular Capability Architecture: Contracts, Isolation and Composable SmartGlass Skills",
+      "page_id": "416ce9e89541813fb82ceed0ac750809",
+      "page_last_edited_at": "2026-11-13T08:48:06.999Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:50:57.670+08:00",
+        "utc": "2026-12-14T11:50:57.670Z"
+      },
+      "text_sha256": "f5d3ed6521469f30fe02133a36d8bd3de892a215d3d18d41c046e63e01527965",
+      "universe_title": "🧩 WSP Session 11 — Modular Capability Architecture: Contracts, Isolation and Composable SmartGlass Skills",
+      "url": "https://app.notion.com/p/416ce9e89541813fb82ceed0ac750809?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S04 — Weight Coordinate Dataset and Blockwise Training Pipeline",
+      "page_id": "416ce9e895418140ace6ffb8bd034e69",
+      "page_last_edited_at": "2026-11-13T10:27:54.199Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:06.184+08:00",
+        "utc": "2026-12-14T11:51:06.184Z"
+      },
+      "text_sha256": "618eb575a8075751972085bab6fa5c3188ffd017ac5b8aa38a5eade6faae3668",
+      "universe_title": "🧪 S04 — Weight Coordinate Dataset and Blockwise Training Pipeline",
+      "url": "https://app.notion.com/p/416ce9e895418140ace6ffb8bd034e69?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S15 — Checkpoint Format, Quantization, Export, and Portable Inference",
+      "page_id": "416ce9e89541814cb838f482923bb0fa",
+      "page_last_edited_at": "2026-11-13T10:29:06.281Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:06.360+08:00",
+        "utc": "2026-12-14T11:51:06.360Z"
+      },
+      "text_sha256": "975f8b285d0ee9e7746c79b7bcf905a5042bfa1fae7acc78819be5db97f633f3",
+      "universe_title": "🧪 S15 — Checkpoint Format, Quantization, Export, and Portable Inference",
+      "url": "https://app.notion.com/p/416ce9e89541814cb838f482923bb0fa?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S06 — Basis Functions, Multi-Scale Coordinates, and Structured Weight Fields",
+      "page_id": "416ce9e89541814eb528f985a3012132",
+      "page_last_edited_at": "2026-11-13T10:28:07.031Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:02.175+08:00",
+        "utc": "2026-12-14T11:51:02.175Z"
+      },
+      "text_sha256": "a5f95848811c3c02ed7c1f1ec231533ddcf9f84ae8858c0e7d4de7758a7f70cd",
+      "universe_title": "🧪 S06 — Basis Functions, Multi-Scale Coordinates, and Structured Weight Fields",
+      "url": "https://app.notion.com/p/416ce9e89541814eb528f985a3012132?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 07 — Teacher Model Infrastructure: Provider Abstraction, Supervision Quality and Provenance",
+      "page_id": "416ce9e89541815093f3d7d178a9170d",
+      "page_last_edited_at": "2026-11-13T10:03:11.814Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:07.967+08:00",
+        "utc": "2026-12-14T11:51:07.967Z"
+      },
+      "text_sha256": "494db96076a94fa9638644b26c582e3101b616105843c452122530cbac4b019b",
+      "universe_title": "🎓 WSP Session 07 — Teacher Model Infrastructure: Provider Abstraction, Supervision Quality and Provenance",
+      "url": "https://app.notion.com/p/416ce9e89541815093f3d7d178a9170d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 17 — Cognitive Safety and Governance：身份、权限、隐私与受治理的模型演化",
+      "page_id": "416ce9e895418154b65fdba4d90712b3",
+      "page_last_edited_at": "2026-11-13T08:48:10.529Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:09.470+08:00",
+        "utc": "2026-12-14T11:51:09.470Z"
+      },
+      "text_sha256": "b3de28a897dd3833cf8a2007752e1af3c295b6173c69520df0b5c15bddd2eb21",
+      "universe_title": "🛡️ WSP Session 17 — Cognitive Safety and Governance：身份、权限、隐私与受治理的模型演化",
+      "url": "https://app.notion.com/p/416ce9e895418154b65fdba4d90712b3?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S02 — Teacher Model Selection, Reproducible Environment, and Baseline Capture",
+      "page_id": "416ce9e8954181609483caf9a5f3f3e1",
+      "page_last_edited_at": "2026-11-13T10:27:41.261Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:15.413+08:00",
+        "utc": "2026-12-14T11:51:15.413Z"
+      },
+      "text_sha256": "67e2d4003393e6f4c4399a40a5ca9912df09203017ab0d4eacd2fe13da6d08c1",
+      "universe_title": "🧪 S02 — Teacher Model Selection, Reproducible Environment, and Baseline Capture",
+      "url": "https://app.notion.com/p/416ce9e8954181609483caf9a5f3f3e1?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 22 — Distributed Evolution：分布式智能演化、多节点协同学习与可信计算网络",
+      "page_id": "416ce9e895418168bb07e8b3cff08a8e",
+      "page_last_edited_at": "2026-11-13T08:48:26.507Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:18.005+08:00",
+        "utc": "2026-12-14T11:51:18.005Z"
+      },
+      "text_sha256": "e2a22eac2b77baeb685a8847dae37412b459818acc571c8a9ce19b503afe8a9e",
+      "universe_title": "🌐 WSP Session 22 — Distributed Evolution：分布式智能演化、多节点协同学习与可信计算网络",
+      "url": "https://app.notion.com/p/416ce9e895418168bb07e8b3cff08a8e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 18 — Android Edge Runtime：安全推理、生命周期与设备端执行",
+      "page_id": "416ce9e89541816b9045cde6d0faed45",
+      "page_last_edited_at": "2026-11-13T08:48:13.842Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:17.487+08:00",
+        "utc": "2026-12-14T11:51:17.487Z"
+      },
+      "text_sha256": "569b072ffe041ad024c2ba9de2ae1518a107727d70788b0d2bf4d1d5d8877198",
+      "universe_title": "📱 WSP Session 18 — Android Edge Runtime：安全推理、生命周期与设备端执行",
+      "url": "https://app.notion.com/p/416ce9e89541816b9045cde6d0faed45?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 08 — SLM Baseline and Control Groups: Frozen Reference, Ablations and Causal Attribution",
+      "page_id": "416ce9e895418188978dc711d6fae566",
+      "page_last_edited_at": "2026-11-13T08:47:12.855Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:13.219+08:00",
+        "utc": "2026-12-14T11:51:13.219Z"
+      },
+      "text_sha256": "6fb2135d9e13eb691eab8bec83baced90f5f4366e876a2434ab8c7feda417753",
+      "universe_title": "⚖️ WSP Session 08 — SLM Baseline and Control Groups: Frozen Reference, Ablations and Causal Attribution",
+      "url": "https://app.notion.com/p/416ce9e895418188978dc711d6fae566?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S07 — Sparse Continuous Weight MoE: Router, Top-K, and Expert Specialization",
+      "page_id": "416ce9e89541818eaa7aca1e18480be3",
+      "page_last_edited_at": "2026-11-13T10:28:13.244Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:21.659+08:00",
+        "utc": "2026-12-14T11:51:21.659Z"
+      },
+      "text_sha256": "947a91fd8c721c1a85b9e0714483b1f19e04718d712ad5a7d22d537482b8c280",
+      "universe_title": "🧪 S07 — Sparse Continuous Weight MoE: Router, Top-K, and Expert Specialization",
+      "url": "https://app.notion.com/p/416ce9e89541818eaa7aca1e18480be3?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 03 — Target Cognitive Architecture: Evidence-Based SmartGlass ACDE System Design",
+      "page_id": "416ce9e8954181a583c6d63258b572cf",
+      "page_last_edited_at": "2026-11-13T08:46:37.404Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:23.062+08:00",
+        "utc": "2026-12-14T11:51:23.062Z"
+      },
+      "text_sha256": "04fbea7aeb583b16e9c0e38b37ecaf2fa77271b52593cfaff257cfe9e8a6fb67",
+      "universe_title": "🏗️ WSP Session 03 — Target Cognitive Architecture: Evidence-Based SmartGlass ACDE System Design",
+      "url": "https://app.notion.com/p/416ce9e8954181a583c6d63258b572cf?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Bonus Session 11.5 — DeepSeek-Inspired SLM Optimization: Sparse Experts, Distillation and Weight-Space Evolution",
+      "page_id": "416ce9e8954181a6b0ecda32cc4cad65",
+      "page_last_edited_at": "2026-11-13T08:47:31.855Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:24.000+08:00",
+        "utc": "2026-12-14T11:51:24.000Z"
+      },
+      "text_sha256": "0aa7d6fb837d49f580e4a4a7d1ae6564fdb20b1ed55d4518ec05afc33b7d4ccd",
+      "universe_title": "🧠 WSP Bonus Session 11.5 — DeepSeek-Inspired SLM Optimization: Sparse Experts, Distillation and Weight-Space Evolution",
+      "url": "https://app.notion.com/p/416ce9e8954181a6b0ecda32cc4cad65?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S10 — Joint Training: Weight Reconstruction, Functional Distillation, and Task Loss",
+      "page_id": "416ce9e8954181a99a98fbfa80d255ff",
+      "page_last_edited_at": "2026-11-13T10:28:32.964Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:27.011+08:00",
+        "utc": "2026-12-14T11:51:27.011Z"
+      },
+      "text_sha256": "753851d2ceed39a24762afd2f30f977b0aa4d245b79a1f5395b2ca973ff04966",
+      "universe_title": "🧪 S10 — Joint Training: Weight Reconstruction, Functional Distillation, and Task Loss",
+      "url": "https://app.notion.com/p/416ce9e8954181a99a98fbfa80d255ff?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 12 — Dynamic Capability Routing: Task-Aware, Resource-Constrained and Governed Expert Selection",
+      "page_id": "416ce9e8954181a9a116c45f940d9209",
+      "page_last_edited_at": "2026-11-13T08:47:38.531Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:31.416+08:00",
+        "utc": "2026-12-14T11:51:31.416Z"
+      },
+      "text_sha256": "19dfbd41a689de405818630a163f688b5fc97609da5f534bd1d3e912f9f1f8a6",
+      "universe_title": "🧭 WSP Session 12 — Dynamic Capability Routing: Task-Aware, Resource-Constrained and Governed Expert Selection",
+      "url": "https://app.notion.com/p/416ce9e8954181a9a116c45f940d9209?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 06 — Evaluation Harness and Acceptance Gates: Reproducible Capability, Safety and Edge Benchmarking",
+      "page_id": "416ce9e8954181aa962ddcc4b897bcbd",
+      "page_last_edited_at": "2026-11-13T08:46:59.601Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:30.967+08:00",
+        "utc": "2026-12-14T11:51:30.967Z"
+      },
+      "text_sha256": "dcb383343ed3d7b0c128a9dfce8e2429c540ccda5b227184e89d19838f1ad44e",
+      "universe_title": "🧪 WSP Session 06 — Evaluation Harness and Acceptance Gates: Reproducible Capability, Safety and Edge Benchmarking",
+      "url": "https://app.notion.com/p/416ce9e8954181aa962ddcc4b897bcbd?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S03 — Weight Inventory, Tensor Semantics, and Functional Trace Capture",
+      "page_id": "416ce9e8954181bf86b1ecee37d7db67",
+      "page_last_edited_at": "2026-11-13T10:27:47.419Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:32.175+08:00",
+        "utc": "2026-12-14T11:51:32.175Z"
+      },
+      "text_sha256": "d3ddffc21b3f74c5cff5e844b2ebdb19531477b7967db8f7400e52dfda5ea46c",
+      "universe_title": "🧪 S03 — Weight Inventory, Tensor Semantics, and Functional Trace Capture",
+      "url": "https://app.notion.com/p/416ce9e8954181bf86b1ecee37d7db67?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Cross-Series Session 04 — Goal & Intent Engineering: 从人类意图到机器可执行目标",
+      "page_id": "416ce9e8954181c88768d789f45c65c2",
+      "page_last_edited_at": "2026-11-13T08:46:49.857Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:33.975+08:00",
+        "utc": "2026-12-14T11:51:33.975Z"
+      },
+      "text_sha256": "202d4d08a159f0a604c9dab34ea71ba2f1f8e9e5faece58be48412fe1989a273",
+      "universe_title": "🎯 Cross-Series Session 04 — Goal & Intent Engineering: 从人类意图到机器可执行目标",
+      "url": "https://app.notion.com/p/416ce9e8954181c88768d789f45c65c2?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S08 — Shared Experts, Latent Decoder, and DeepSeek-Inspired Routing Balance",
+      "page_id": "416ce9e8954181ca92def513d5774bf3",
+      "page_last_edited_at": "2026-11-13T10:28:19.897Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:36.191+08:00",
+        "utc": "2026-12-14T11:51:36.191Z"
+      },
+      "text_sha256": "179fd7a56facef64673572e485630f002238c12409ed4c14e159e11bac8ec810",
+      "universe_title": "🧪 S08 — Shared Experts, Latent Decoder, and DeepSeek-Inspired Routing Balance",
+      "url": "https://app.notion.com/p/416ce9e8954181ca92def513d5774bf3?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S14 — Expert Evolution and RSI: Residual-Guided Split, Merge, Create, and Prune",
+      "page_id": "416ce9e8954181cc8b26df2ca022072d",
+      "page_last_edited_at": "2026-11-13T10:28:59.774Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:40.831+08:00",
+        "utc": "2026-12-14T11:51:40.831Z"
+      },
+      "text_sha256": "e4cbdb4728555564a047afdd3354fa9bf1da046c1b2ea4639e52ecd39eef6629",
+      "universe_title": "🧪 S14 — Expert Evolution and RSI: Residual-Guided Split, Merge, Create, and Prune",
+      "url": "https://app.notion.com/p/416ce9e8954181cc8b26df2ca022072d?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 21 — Personal Cognitive Adaptation：个性化认知、用户记忆与持续适应",
+      "page_id": "416ce9e8954181ceab06f28345fa11c4",
+      "page_last_edited_at": "2026-11-13T08:48:23.246Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:40.711+08:00",
+        "utc": "2026-12-14T11:51:40.711Z"
+      },
+      "text_sha256": "15ea26e763d4016c20e4122ce988d80f5eb9309d62db736fba6b6da97e1c54ed",
+      "universe_title": "🧠 WSP Session 21 — Personal Cognitive Adaptation：个性化认知、用户记忆与持续适应",
+      "url": "https://app.notion.com/p/416ce9e8954181ceab06f28345fa11c4?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S11 — DeepSeek-Inspired Training and Numerical Optimizations",
+      "page_id": "416ce9e8954181d58071ccd6a324996b",
+      "page_last_edited_at": "2026-11-13T10:28:39.471Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:47.705+08:00",
+        "utc": "2026-12-14T11:51:47.705Z"
+      },
+      "text_sha256": "6c91e28f3a0ecf948751818dc5ad037203fb6d64579211080fd00ecc86cb082a",
+      "universe_title": "🧪 S11 — DeepSeek-Inspired Training and Numerical Optimizations",
+      "url": "https://app.notion.com/p/416ce9e8954181d58071ccd6a324996b?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 05 — Cognitive Dataset Engineering: SmartGlass Capability Data, Provenance and Split Governance",
+      "page_id": "416ce9e8954181dca494ef344912478f",
+      "page_last_edited_at": "2026-11-13T08:46:52.753Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:42.942+08:00",
+        "utc": "2026-12-14T11:51:42.942Z"
+      },
+      "text_sha256": "98ca926fb8324275c187730ede201d20ba621b019f754bee8817c01e04151404",
+      "universe_title": "🧬 WSP Session 05 — Cognitive Dataset Engineering: SmartGlass Capability Data, Provenance and Split Governance",
+      "url": "https://app.notion.com/p/416ce9e8954181dca494ef344912478f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 19 — Edge Optimization：Android 端侧性能、能耗与持续运行优化",
+      "page_id": "416ce9e8954181dd854ad4a444babbb7",
+      "page_last_edited_at": "2026-11-13T08:48:16.881Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:45.249+08:00",
+        "utc": "2026-12-14T11:51:45.249Z"
+      },
+      "text_sha256": "5be59d11bbc41d9f8b3e5de8bdf2209f2b1a5f917a816ab087d25eb095b2a355",
+      "universe_title": "⚡ WSP Session 19 — Edge Optimization：Android 端侧性能、能耗与持续运行优化",
+      "url": "https://app.notion.com/p/416ce9e8954181dd854ad4a444babbb7?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 10 — Distillation Optimization: Target Quality, Training Efficiency and Capability Retention",
+      "page_id": "416ce9e8954181dd977bca60466508e8",
+      "page_last_edited_at": "2026-11-13T08:47:22.477Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:49.746+08:00",
+        "utc": "2026-12-14T11:51:49.746Z"
+      },
+      "text_sha256": "53783596561d870cd5b969e982d426aebcd5c76469591f71050ab7a413b1eed7",
+      "universe_title": "⚙️ WSP Session 10 — Distillation Optimization: Target Quality, Training Efficiency and Capability Retention",
+      "url": "https://app.notion.com/p/416ce9e8954181dd977bca60466508e8?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S09 — Residual Weight Matrix: Low-Rank, Block-Sparse, and Quantized Corrections",
+      "page_id": "416ce9e8954181dea133d6865b6e4f29",
+      "page_last_edited_at": "2026-11-13T10:28:26.469Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:47.742+08:00",
+        "utc": "2026-12-14T11:51:47.742Z"
+      },
+      "text_sha256": "0c7133513d711ee036e3a653b3f7e16cd28b018814c5303ac4622d9473cdabd9",
+      "universe_title": "🧪 S09 — Residual Weight Matrix: Low-Rank, Block-Sparse, and Quantized Corrections",
+      "url": "https://app.notion.com/p/416ce9e8954181dea133d6865b6e4f29?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S16 — End-to-End Reproduction, Final Research Report, and Release Decision",
+      "page_id": "416ce9e8954181e090f1c38f7100e71e",
+      "page_last_edited_at": "2026-11-13T10:29:12.525Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:59.333+08:00",
+        "utc": "2026-12-14T11:51:59.333Z"
+      },
+      "text_sha256": "b26b0a23e40a2d3ed65406389874f01936bd68f0945aa3040910eed0e635cad3",
+      "universe_title": "🧪 S16 — End-to-End Reproduction, Final Research Report, and Release Decision",
+      "url": "https://app.notion.com/p/416ce9e8954181e090f1c38f7100e71e?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 09 — Knowledge Distillation Implementation: Teacher-to-Student Capability Transfer",
+      "page_id": "416ce9e8954181e0b30bd5da88e7b2b3",
+      "page_last_edited_at": "2026-11-13T08:47:16.063Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:53.225+08:00",
+        "utc": "2026-12-14T11:51:53.225Z"
+      },
+      "text_sha256": "b2ea965a86f5f86ff15271f5db47ce62c9a4ab3ac16bc5af205ae1be4358250d",
+      "universe_title": "🧪 WSP Session 09 — Knowledge Distillation Implementation: Teacher-to-Student Capability Transfer",
+      "url": "https://app.notion.com/p/416ce9e8954181e0b30bd5da88e7b2b3?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 13 — WSP Research Sandbox: Immutable Checkpoints, Bounded Tensor Edits and Reproducible Isolation",
+      "page_id": "416ce9e8954181f0a80cc390660d893f",
+      "page_last_edited_at": "2026-11-13T08:47:45.168Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:58.006+08:00",
+        "utc": "2026-12-14T11:51:58.006Z"
+      },
+      "text_sha256": "eca019dce2be5c2d0ce99fadd0e3dafb767be359df3939d4bc13c7aa84cb025b",
+      "universe_title": "🧪 WSP Session 13 — WSP Research Sandbox: Immutable Checkpoints, Bounded Tensor Edits and Reproducible Isolation",
+      "url": "https://app.notion.com/p/416ce9e8954181f0a80cc390660d893f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "WSP Session 20 — Real SmartGlass Hardware Integration：真实智能眼镜硬件集成与端到端验证",
+      "page_id": "416ce9e8954181f78033f02fcffe248f",
+      "page_last_edited_at": "2026-11-13T08:48:19.994Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:56.115+08:00",
+        "utc": "2026-12-14T11:51:56.115Z"
+      },
+      "text_sha256": "6c42bd5d99a787ec20e24b34a69551d9c9ec6dcea9011c2d1de040ccd5ae8b26",
+      "universe_title": "🕶️ WSP Session 20 — Real SmartGlass Hardware Integration：真实智能眼镜硬件集成与端到端验证",
+      "url": "https://app.notion.com/p/416ce9e8954181f78033f02fcffe248f?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "S13 — Evaluation, Ablation, Generalization, and Full Cost Accounting",
+      "page_id": "416ce9e8954181fbbeb4f7dcf8b33d96",
+      "page_last_edited_at": "2026-11-13T10:28:53.466Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:51:55.856+08:00",
+        "utc": "2026-12-14T11:51:55.856Z"
+      },
+      "text_sha256": "6d16aec26c1697cca84eb43d4dec45c7fd2a1226bcb5ca5705c07c2bf07b7e79",
+      "universe_title": "🧪 S13 — Evaluation, Ablation, Generalization, and Full Cost Accounting",
+      "url": "https://app.notion.com/p/416ce9e8954181fbbeb4f7dcf8b33d96?pvs=204"
+    },
+    {
+      "attempts": 1,
+      "error": null,
+      "fetched_title": "Week 2 — Classical Mechanics & Physical Laws",
+      "page_id": "9655fd17e8b24ac497c4ec2a16334a1d",
+      "page_last_edited_at": "2026-11-13T08:00:36.031Z",
+      "retrieved_at": {
+        "asia_kuala_lumpur": "2026-12-14T19:52:00.666+08:00",
+        "utc": "2026-12-14T11:52:00.666Z"
+      },
+      "text_sha256": "511adcd91ffdd15097f515181fa7e5b278e44b4e67005c2048fbd95b4dc64939",
+      "universe_title": "Week 2 — Classical Mechanics & Physical Laws",
+      "url": "https://app.notion.com/p/9655fd17e8b24ac497c4ec2a16334a1d?pvs=204"
+    }
+  ],
+  "pre_snapshot_sha256": "680749b40f780933bd1107835dd3b52f5c78b0f528a3cf323b737acfcd5634ed",
+  "start": {
+    "asia_kuala_lumpur": "2026-12-14T19:43:12.236+08:00",
+    "utc": "2026-12-14T11:43:12.236Z"
+  }
+}

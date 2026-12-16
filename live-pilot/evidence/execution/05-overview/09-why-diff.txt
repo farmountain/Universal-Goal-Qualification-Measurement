@@ -1,0 +1,13 @@
+--- before-normalised
++++ after-normalised
+@@ -7,6 +7,10 @@
+ ### 学习目标
+ 
+ 完成本系列后，你将能够解释 MCP 的 Host、Client、Server 架构以及 Tools、Resources、Prompts 三大原语各自负责什么；能够判断一个内部系统或第三方工具应如何通过 MCP 暴露给 Agent；并能够从安全与治理角度检查这种暴露是否可控，而不只是能被调用。
++
++### 为什么需要本系列
++
++本系列面向正在把内部系统和第三方工具接入 Agent 的企业团队：每接一个工具就写一套定制集成，会形成 N×M 的集成负担，也会把安全边界留到最后。它承接 Tool Calling 中 MCP 与 function calling 的区别，把问题从单次工具调用推进到企业级 Agent 平台的协议、网关与实施路线。
+ 
+ <page url="https://app.notion.com/p/40dce9e8954181fdae05d1dfbd2e6e53">
+ 1. MCP 到底是什么？

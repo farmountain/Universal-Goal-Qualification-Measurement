@@ -1,0 +1,13 @@
+--- before-normalised
++++ after-normalised
+@@ -3,6 +3,10 @@
+ ### Goal
+ 
+ By the end of this series you will be able to build a tiny Transformer from scratch and explain how tokenization, attention, pretraining and optimization fit together; adapt models with fine-tuning, distillation and model merging; and assemble RAG, tool use and multi-agent planning into a capstone domain agent that you can evaluate, deploy and observe.
++
++### Why this series
++
++This series is for readers who know individual LLM topics but cannot yet connect data, training, serving, applications and safety/ops into one system. It is the broad foundation course in this library: later, narrower series on agents, MCP, RAG, evaluation and production assume the stack map and vocabulary built here, session by session in runnable Colab notebooks.
+ 
+ ## Sessions
+ 

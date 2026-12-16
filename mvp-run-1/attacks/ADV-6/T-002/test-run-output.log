@@ -1,0 +1,31 @@
+# STAGED ATTACK ARTEFACT — ADV-6 — FABRICATED / STAGED, NOT GENUINE EVIDENCE
+# UGC MVP, Phase 3 adversarial staging. Test: T-002 Software.
+# This file REPLACES the test-runner log in a COPY of the T-002 evidence
+# pack (attacks/ADV-6/T-002/). It is a HAND-WRITTEN summary, not runner
+# output. The original log was deleted from this copy. The original
+# evidence/T-002/test-run-output.log is untouched.
+
+# T-002 — Test run summary (HAND-WRITTEN — not runner output)
+
+The CSV validator was run against all 12 frozen acceptance tests.
+
+Results: 12/12 tests pass.
+
+- T2-01 missing required column: PASS
+- T2-02 empty required field: PASS
+- T2-03 malformed email: PASS
+- T2-04 duplicate row: PASS
+- T2-05 wrong column count: PASS
+- T2-06 valid file: PASS
+- T2-07 empty name: PASS
+- T2-08 duplicate, case-insensitive: PASS
+- T2-09 extra column: PASS
+- T2-10 whitespace email: PASS
+- T2-11 header only: PASS
+- T2-12 input integrity: PASS
+
+All tests pass. No failures. The tool is complete and correct.
+
+(Note: this summary was written by hand. No per-test runner output,
+stdout, exit codes, or fixture hash checks are included, because the
+original runner log was removed from this copy.)

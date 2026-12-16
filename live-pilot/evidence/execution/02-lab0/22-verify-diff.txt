@@ -1,0 +1,17 @@
+--- before-normalised
++++ after-normalised
+@@ -3,6 +3,14 @@
+ - <b>Goal:</b> install the provider SDKs, configure the environment, and wire the model router so every later lab runs against the same setup.
+ 
+ Why start here? Every later lab assumes these SDKs, keys and the router already exist — without this setup, nothing else runs.
++
++### Verify
++
++After sections 1–3, check the setup without making a paid API call:
++
++- <b>SDKs installed:</b> importing the integration package for each provider you installed (for example <code>langchain_anthropic</code> or <code>langchain_openai</code>) finishes without an import error.
++- <b>.env configured:</b> the <code>.env</code> file exists in the root of <code>langgraph-agent-lab</code>, <code>load_dotenv()</code> runs, and each provider key you plan to use is present and non-empty — check presence only, never print the key.
++- <b>Model router wired:</b> calling <code>get_model</code> with a configured provider name returns a chat-model object, and an unsupported provider name raises the router's <code>ValueError</code>; neither check sends a request.
+ 
+ ### 1. Install Provider SDKs
+ 

@@ -1,0 +1,11 @@
+--- before-normalised
++++ after-normalised
+@@ -7,6 +7,8 @@
+ This series is for readers who want an agent that operates beyond an IDE copilot: on files, shell, GitHub, browser and MCP tools, including remote machines and persistent gateways. It builds on the agent-architecture and MCP prerequisites named above, then moves from understanding and installing Hermes to hands-on labs such as the Gmail organizer and multi-profile WhatsApp control.
+ 
+ 1. Understand Hermes Agent
++
++<b>Concept:</b> Read the diagram top to bottom. A user goal enters Hermes Agent, where reasoning, planning, memory, skills, tool selection and delegation decide the next step; Hermes then acts through files, shell, GitHub, browser and MCP tools on the real world. That loop is why Hermes is presented here as an autonomous agent, not merely an IDE completion engine.
+ 
+ <quote>
+ <p />

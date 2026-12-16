@@ -1,0 +1,100 @@
+[
+ {
+  "repair": 1,
+  "slug": "05-overview",
+  "page_id": "40dce9e8954181f2bbdce5e78459f961",
+  "label": "就绪检查：",
+  "old_line": "\\*\\*就绪检查：\\*\\*你能说清 function calling 与 MCP 的区别（前置阅读中已说明），并能举出一个你想暴露给 Agent 的内部系统或第三方工具。",
+  "new_line": "就绪检查：你能说清 function calling 与 MCP 的区别（前置阅读中已说明），并能举出一个你想暴露给 Agent 的内部系统或第三方工具。",
+  "before_path": "evidence/execution/05-overview/10-repair1-before.json",
+  "before_sha256": "0cd356b2bc8fe1f0b1a2d59b3ca185ba7cc47b6cfd21648f3e23648f92d2e2e4",
+  "before_fetched_at": "2026-12-14T09:00:59.643947Z",
+  "title": "05 · MCP（模型上下文协议）企业级完整指南",
+  "status_prop": "Done",
+  "visibility_prop": "Public",
+  "before_edited_at": "2026-12-14T08:43:48.113Z",
+  "replacement_path": "evidence/execution/05-overview/10-repair1-replacement.md",
+  "replacement_sha256": "e73b8b8aa9ad2f88c40ddc045feb54e83f72c1a19754e5982675e0ca6728448f",
+  "write_started_at": "2026-12-14T09:00:59.644289Z",
+  "write_finished_at": "2026-12-14T09:01:01.264290Z",
+  "write_result_path": "evidence/execution/05-overview/10-repair1-write-result.json",
+  "write_result_sha256": "8cf12db0c369d8d9f7e2063799eecaaf65eb2d68df7dc22498007c4e02cac8cd",
+  "write_rc": 0,
+  "write_ok": true,
+  "write_warnings": null,
+  "after_path": "evidence/execution/05-overview/10-repair1-after.json",
+  "after_sha256": "414cb0adcf85ec353ee3dc28c8e8735924733122578d0a8b212b2201f3669871",
+  "after_fetched_at": "2026-12-14T09:01:03.142974Z",
+  "after_edited_at": "2026-12-14T09:01:01.851Z",
+  "diff_path": "evidence/execution/05-overview/10-repair1-diff.txt",
+  "diff_sha256": "b8d552d4a1fdda16b9cc04933a2ce5cb54eb068a01cbd537a6d2bd80eddf6186",
+  "added_lines": 1,
+  "removed_lines": 1,
+  "added_lines_text": [
+   "就绪检查：你能说清 function calling 与 MCP 的区别（前置阅读中已说明），并能举出一个你想暴露给 Agent 的内部系统或第三方工具。"
+  ],
+  "removed_lines_text": [
+   "\\*\\*就绪检查：\\*\\*你能说清 function calling 与 MCP 的区别（前置阅读中已说明），并能举出一个你想暴露给 Agent 的内部系统或第三方工具。"
+  ],
+  "checks": {
+   "write_ok": true,
+   "no_warnings": true,
+   "diff_exactly_one_line": true,
+   "title_unchanged": true,
+   "props_unchanged": true,
+   "fences_unchanged": true,
+   "plain_label_once": true,
+   "artifact_label_gone": true
+  },
+  "status": "repair-verified"
+ },
+ {
+  "repair": 2,
+  "slug": "05-overview",
+  "page_id": "40dce9e8954181f2bbdce5e78459f961",
+  "label": "完成检查：",
+  "old_line": "\\*\\*完成检查：\\*\\*你能画出 Host、Client、Server 与 Tools、Resources、Prompts 的关系，并指出你的企业 MCP 方案中安全架构与实施路线各自落在哪一步；可用本系列的 MCP 掌握程度自测逐项核对。",
+  "new_line": "完成检查：你能画出 Host、Client、Server 与 Tools、Resources、Prompts 的关系，并指出你的企业 MCP 方案中安全架构与实施路线各自落在哪一步；可用本系列的 MCP 掌握程度自测逐项核对。",
+  "before_path": "evidence/execution/05-overview/10-repair2-before.json",
+  "before_sha256": "95f5cc78ce39c88376ecd1a83471b77cd8b39353178b840a98e56c7b04232def",
+  "before_fetched_at": "2026-12-14T09:01:04.646392Z",
+  "title": "05 · MCP（模型上下文协议）企业级完整指南",
+  "status_prop": "Done",
+  "visibility_prop": "Public",
+  "before_edited_at": "2026-12-14T09:01:01.851Z",
+  "replacement_path": "evidence/execution/05-overview/10-repair2-replacement.md",
+  "replacement_sha256": "821e1a6cc314f95773fbf273769be7956d9010ed152a2936694b1ecd3d3825db",
+  "write_started_at": "2026-12-14T09:01:04.646570Z",
+  "write_finished_at": "2026-12-14T09:01:06.182307Z",
+  "write_result_path": "evidence/execution/05-overview/10-repair2-write-result.json",
+  "write_result_sha256": "8cf12db0c369d8d9f7e2063799eecaaf65eb2d68df7dc22498007c4e02cac8cd",
+  "write_rc": 0,
+  "write_ok": true,
+  "write_warnings": null,
+  "after_path": "evidence/execution/05-overview/10-repair2-after.json",
+  "after_sha256": "41dfdc17613849ed79824a7cbd01003104ec07ad00324589c1618a397ddf6926",
+  "after_fetched_at": "2026-12-14T09:01:07.425493Z",
+  "after_edited_at": "2026-12-14T09:01:06.725Z",
+  "diff_path": "evidence/execution/05-overview/10-repair2-diff.txt",
+  "diff_sha256": "f488395d5870a8821e25f806e6754587a7250cbacff52487a09fc676de0cf4fe",
+  "added_lines": 1,
+  "removed_lines": 1,
+  "added_lines_text": [
+   "完成检查：你能画出 Host、Client、Server 与 Tools、Resources、Prompts 的关系，并指出你的企业 MCP 方案中安全架构与实施路线各自落在哪一步；可用本系列的 MCP 掌握程度自测逐项核对。"
+  ],
+  "removed_lines_text": [
+   "\\*\\*完成检查：\\*\\*你能画出 Host、Client、Server 与 Tools、Resources、Prompts 的关系，并指出你的企业 MCP 方案中安全架构与实施路线各自落在哪一步；可用本系列的 MCP 掌握程度自测逐项核对。"
+  ],
+  "checks": {
+   "write_ok": true,
+   "no_warnings": true,
+   "diff_exactly_one_line": true,
+   "title_unchanged": true,
+   "props_unchanged": true,
+   "fences_unchanged": true,
+   "plain_label_once": true,
+   "artifact_label_gone": true
+  },
+  "status": "repair-verified"
+ }
+]

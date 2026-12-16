@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "02-overview",
+    "page_id": "40ece9e8954181fd9daeea141e564bde",
+    "file": "verification/fetch/fetch_02-overview_40ece9e8954181fd9daeea141e564bde.json",
+    "sha256": "09528920795ecdbd6da14abcb8432185d1f38ce3d158d71eb5972a8e2358ca15",
+    "bytes": 40361,
+    "title": "02 · LangChain Agentic Workflow Development",
+    "page_last_edited_at": "2026-12-14T08:43:13.953Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:27.776Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:27.776+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "03-overview",
+    "page_id": "40ece9e895418195b260e2b7ef45e10f",
+    "file": "verification/fetch/fetch_03-overview_40ece9e895418195b260e2b7ef45e10f.json",
+    "sha256": "6c7601c212385a98a4d9ca68df27ce25e4938d4d3da96e836935196fee4d67ec",
+    "bytes": 36877,
+    "title": "03 · LLM Engineering Course — 18-Week Learning Path",
+    "page_last_edited_at": "2026-12-14T08:43:24.904Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:29.391Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:29.391+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "04-overview",
+    "page_id": "40dce9e895418144ac94dc7c9133a714",
+    "file": "verification/fetch/fetch_04-overview_40dce9e895418144ac94dc7c9133a714.json",
+    "sha256": "045db91a3cb993e09bfcfd01f4db4259f053c9444929f02561e42de90528cb6e",
+    "bytes": 34553,
+    "title": "04 · AI Agents 与 Tool Calling 完整技术全景：从架构设计到企业级生产落地",
+    "page_last_edited_at": "2026-12-14T08:43:34.221Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:30.637Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:30.637+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "05-overview",
+    "page_id": "40dce9e8954181f2bbdce5e78459f961",
+    "file": "verification/fetch/fetch_05-overview_40dce9e8954181f2bbdce5e78459f961.json",
+    "sha256": "613e19ae71e2d744e5342cd16670c30c0d58452a435f05f0b0934456ed7b343a",
+    "bytes": 31933,
+    "title": "05 · MCP（模型上下文协议）企业级完整指南",
+    "page_last_edited_at": "2026-12-14T09:01:06.725Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:31.589Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:31.589+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "06-overview",
+    "page_id": "3f2ce9e8954180e5bcc9c5c01ff93e2f",
+    "file": "verification/fetch/fetch_06-overview_3f2ce9e8954180e5bcc9c5c01ff93e2f.json",
+    "sha256": "9579e7e54efa68a43dc4fc6d8404066442b4945e43b76e78f82bb6a4693ac228",
+    "bytes": 48701,
+    "title": "06 · Hermes Agent - From Zero to Hero",
+    "page_last_edited_at": "2026-12-14T09:01:21.892Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:32.999Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:32.999+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "07-overview",
+    "page_id": "40dce9e8954181828c0dca8eb412626a",
+    "file": "verification/fetch/fetch_07-overview_40dce9e8954181828c0dca8eb412626a.json",
+    "sha256": "e1655244d5000d89a82801b20d2062cf7f062224c430afce62aab7c8c1459baf",
+    "bytes": 37117,
+    "title": "07 · Enterprise RAG & Agentic AI: A Decision Framework for Heterogeneous Enterprise Knowledge",
+    "page_last_edited_at": "2026-12-14T09:05:08.929Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:34.344Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:34.344+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "08-overview",
+    "page_id": "40dce9e89541818bb71bec7f260c8242",
+    "file": "verification/fetch/fetch_08-overview_40dce9e89541818bb71bec7f260c8242.json",
+    "sha256": "33a88318468b569d392a3b200194978154b2b72e1acc545cc4efff8dcfba4f88",
+    "bytes": 36721,
+    "title": "08 · LLM, RAG & Agentic AI Evaluation: Metrics, Formulas and Interpretation",
+    "page_last_edited_at": "2026-12-14T09:05:21.243Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:35.498Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:35.498+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "09-overview",
+    "page_id": "40dce9e895418110ab6fe1f11a635e9d",
+    "file": "verification/fetch/fetch_09-overview_40dce9e895418110ab6fe1f11a635e9d.json",
+    "sha256": "c9359e88250cdce75f9fc16954d3bed682fd059b9bc69a83b2b8de6fc6572988",
+    "bytes": 71525,
+    "title": "09 · AI 推理与生产部署全景：从模型上线到企业级 LLMOps",
+    "page_last_edited_at": "2026-12-14T09:05:25.638Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:36.974Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:36.974+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "10-overview",
+    "page_id": "40dce9e895418122bf63e9964258b135",
+    "file": "verification/fetch/fetch_10-overview_40dce9e895418122bf63e9964258b135.json",
+    "sha256": "573f56147b448b8b79e802d203213c737699d7f3caf988eecb8ea5d0c5c51477",
+    "bytes": 34885,
+    "title": "10 · 云原生 AI（Cloud-Native AI）企业级全景指南",
+    "page_last_edited_at": "2026-12-14T09:05:39.542Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:38.032Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:38.032+08:00"
+    },
+    "attempts": 1
+  },
+  {
+    "slug": "02-lab0",
+    "page_id": "277ce9e8954180988abadfb6d7d085d8",
+    "file": "verification/fetch/fetch_02-lab0_277ce9e8954180988abadfb6d7d085d8.json",
+    "sha256": "b58a2d62a1316fc825833e1a1978b5c8fed73af8cf5263d53b2a29def880a6e6",
+    "bytes": 25963,
+    "title": "Lab 0: Pre-requisites (Provider SDKs, .env, Model Router)",
+    "page_last_edited_at": "2026-12-14T09:05:44.915Z",
+    "retrieved_at": {
+      "utc": "2026-12-14T11:42:39.002Z",
+      "asia_kuala_lumpur": "2026-12-14T19:42:39.002+08:00"
+    },
+    "attempts": 1
+  }
+]

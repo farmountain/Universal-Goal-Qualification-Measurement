@@ -1,0 +1,15 @@
+--- before-normalised
++++ after-normalised
+@@ -7,6 +7,12 @@
+ ### Why this series
+ 
+ This series is for readers who know individual LLM topics but cannot yet connect data, training, serving, applications and safety/ops into one system. It is the broad foundation course in this library: later, narrower series on agents, MCP, RAG, evaluation and production assume the stack map and vocabulary built here, session by session in runnable Colab notebooks.
++
++### Verify
++
++<b>Readiness check:</b> you can open and run a Google Colab notebook, since every session in this series comes with runnable Colab code.
++
++<b>Completion check:</b> your capstone ships an end-to-end domain agent, and you can point to where its RAG or memory, tool use, evaluation and deployment pieces sit in the stack from data to safety/ops.
+ 
+ ## Sessions
+ 

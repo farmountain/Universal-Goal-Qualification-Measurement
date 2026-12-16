@@ -1,0 +1,13 @@
+--- before-normalised
++++ after-normalised
+@@ -7,6 +7,10 @@
+ The key distinction is between <b>component-level evaluation</b> and <b>end-to-end system evaluation</b>. A RAG pipeline can have excellent retrieval recall but still produce incorrect answers; an agent can have a high tool-call success rate yet fail its business objective.
+ 
+ I'll organize the metrics into a practical evaluation taxonomy, with formulas, interpretations, failure modes and examples.
++
++### Goal
++
++By the end of this series you will be able to choose metrics for LLM answer quality, RAG retrieval and generation, and agentic behaviour, and interpret each formula's failure modes; separate component-level scores from end-to-end system outcomes; and assemble those metrics into a production evaluation framework that also covers safety, robustness, latency, cost and evaluator quality.
+ 
+ <page url="https://app.notion.com/p/40dce9e8954181a1a19be2bf239f9460">
+ 1. The complete evaluation landscape

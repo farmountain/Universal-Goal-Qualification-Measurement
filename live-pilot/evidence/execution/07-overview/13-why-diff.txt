@@ -1,0 +1,13 @@
+--- before-normalised
++++ after-normalised
+@@ -9,6 +9,10 @@
+ The central principle is:
+ 
+ > Route each source through the cheapest pipeline that preserves the information needed for its intended use. Route each query through the retrieval strategy most likely to produce sufficient, authoritative evidence. Allow an agent to act only when its goals, state, permissions, evidence, and verification conditions are satisfied.
++
++### Why this series
++
++This series is for enterprise teams whose knowledge is heterogeneous — many sources, structures, update rates and risk levels — so one ingestion pipeline, one chunking algorithm or one retrieval method cannot fit all of it. It builds on the RAG, grounding, citation and agent-orchestration prerequisites above, and it sets up the evaluation series that follows by defining what evidence an agent's claims must pass.
+ 
+ <page url="https://app.notion.com/p/40dce9e895418164a33df07ff8fd35e0">
+ 1. Reference architecture

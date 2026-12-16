@@ -1,0 +1,11 @@
+--- before-normalised
++++ after-normalised
+@@ -1,4 +1,8 @@
+ An 18-week, hands-on Google Colab program that walks the full LLM system stack — from data → training → serving → app → safety/ops. It starts with an LLM systems map and a tiny Transformer built from scratch with DeepSeek-style optimization intuition, then moves through tokenization, attention, pretraining, optimization, scaling, inference, fine-tuning, distillation and model merging, before turning to RAG and memory, tool use and multi-agent planning, safety, evaluation, deployment, observability, industry case labs, and a capstone that ships an end-to-end domain agent. Each session comes with runnable Colab code.
++
++### Goal
++
++By the end of this series you will be able to build a tiny Transformer from scratch and explain how tokenization, attention, pretraining and optimization fit together; adapt models with fine-tuning, distillation and model merging; and assemble RAG, tool use and multi-agent planning into a capstone domain agent that you can evaluate, deploy and observe.
+ 
+ ## Sessions
+ 

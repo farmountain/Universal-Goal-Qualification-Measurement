@@ -1,0 +1,13 @@
+--- before-normalised
++++ after-normalised
+@@ -1,6 +1,10 @@
+ <callout icon="📌">
+ Prerequisite: <mention url="https://app.notion.com/p/40dce9e8954181499191e4ea34e5dc1e" /> and <mention url="https://app.notion.com/p/40dce9e8954181fdae05d1dfbd2e6e53" /> (Hermes uses skills, tools and MCP).
+ </callout>
++
++### Why this series
++
++This series is for readers who want an agent that operates beyond an IDE copilot: on files, shell, GitHub, browser and MCP tools, including remote machines and persistent gateways. It builds on the agent-architecture and MCP prerequisites named above, then moves from understanding and installing Hermes to hands-on labs such as the Gmail organizer and multi-profile WhatsApp control.
+ 
+ 1. Understand Hermes Agent
+ 

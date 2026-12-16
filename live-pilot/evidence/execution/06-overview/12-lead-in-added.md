@@ -1,0 +1,1 @@
+**Concept:** Read the diagram top to bottom. A user goal enters Hermes Agent, where reasoning, planning, memory, skills, tool selection and delegation decide the next step; Hermes then acts through files, shell, GitHub, browser and MCP tools on the real world. That loop is why Hermes is presented here as an autonomous agent, not merely an IDE completion engine.
