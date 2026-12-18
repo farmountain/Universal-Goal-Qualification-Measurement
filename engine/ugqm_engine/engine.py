@@ -145,6 +145,24 @@ class Engine:
         self._set_status(contract, Status.FROZEN, "goal_giver")
         return contract
 
+    def record_rehearsal(self, contract: Contract, passed: bool,
+                         failures: list, checks: list | None = None,
+                         actions: list | None = None,
+                         actor_role: str = "coordinator"):
+        """No-write rehearsal result (clause 1), bound to the exact frozen
+        hash. EXECUTING requires the latest rehearsal for that hash to
+        have passed — a later failed rehearsal re-blocks execution."""
+        self._require(contract, {Status.FROZEN}, "record_rehearsal")
+        return self.store.append(
+            contract.contract_id,
+            "rehearsal_passed" if passed else "rehearsal_failed",
+            actor_role,
+            {"version": contract.version,
+             "content_hash": contract.content_hash(),
+             "failures": list(failures),
+             "checks": checks or [], "actions": actions or []},
+            self.clock())
+
     def begin_execution(self, contract: Contract, actor_role: str = "executor"):
         self._require(contract, {Status.FROZEN}, "begin_execution")
         approvals = [r for r in self.store.find(contract.contract_id,
@@ -155,6 +173,19 @@ class Engine:
             raise TransitionRefused(
                 "execution refused: no Gate 1 approval bound to the exact "
                 f"frozen hash of {self.key(contract)}")
+        rehearsals = [r for r in self.store.find(contract.contract_id,
+                                                 "rehearsal_passed")
+                      + self.store.find(contract.contract_id,
+                                        "rehearsal_failed")
+                      if r.payload.get("version") == contract.version
+                      and r.payload.get("content_hash")
+                      == contract.content_hash()]
+        rehearsals.sort(key=lambda r: r.seq)
+        if not rehearsals or rehearsals[-1].kind != "rehearsal_passed":
+            raise TransitionRefused(
+                "execution refused: no passed no-write rehearsal bound to "
+                f"the exact frozen hash of {self.key(contract)} "
+                "(tooling qualification, clause 1)")
         self._set_status(contract, Status.EXECUTING, actor_role)
         return contract
 
@@ -209,6 +240,19 @@ class Engine:
             raise TransitionRefused(
                 "verdict refused: requires frozen findings and a "
                 "reconciliation record")
+        # Clause 2: unratified landed-but-unrecorded work caps the
+        # verdict at INCONCLUSIVE.
+        ratified = {r.payload.get("intervention_id") for r in
+                    self.store.find(contract.contract_id, "ratification")}
+        unratified = [r.payload.get("intervention_id") for r in
+                       self.store.find(contract.contract_id,
+                                       "landed_unrecorded")
+                       if r.payload.get("intervention_id") not in ratified]
+        if unratified and verdict != "INCONCLUSIVE":
+            raise TransitionRefused(
+                f"{verdict} refused: unratified landed-but-unrecorded work "
+                f"on {unratified} caps the verdict at INCONCLUSIVE "
+                "(ratification, clause 2)")
         if verdict == "PASS":
             findings = frozen[-1].payload["findings"]
             not_pass = [c.cid for c in contract.criteria if c.mandatory

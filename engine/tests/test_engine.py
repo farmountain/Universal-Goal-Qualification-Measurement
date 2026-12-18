@@ -64,12 +64,15 @@ def pilot_shaped_contract() -> Contract:
 
 
 def qualified_engine():
-    """Engine with the synthetic contract frozen at Gate 1."""
+    """Engine with the synthetic contract frozen at Gate 1 and tooling
+    qualified by a passed no-write rehearsal (Phase 3 gate)."""
     eng = Engine()
     c = eng.register(pilot_shaped_contract())
     eng.begin_qualification(c)
     eng.submit_gate1(c)
     eng.approve_gate1(c, approver="goal-giver")
+    eng.record_rehearsal(c, passed=True, failures=[],
+                         checks=["synthetic-check"], actions=["synthetic"])
     return eng, c
 
 

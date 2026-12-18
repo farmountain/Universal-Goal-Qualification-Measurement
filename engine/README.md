@@ -1,7 +1,8 @@
-# UGQM engine — Phases 1–2
+# UGQM engine — Phases 1–3
 
-Contract-as-data + state machine + evidence store (Phase 1) and the
-qualification harness (Phase 2) for the Universal Goal Qualification &
+Contract-as-data + state machine + evidence store (Phase 1), the
+qualification harness (Phase 2), and the execution interface + no-write
+rehearsal gate (Phase 3) for the Universal Goal Qualification &
 Measurement (UGQM) discipline, per the approved engine plan
 (`engine-plan-v0-1.md` in the programme records); each later phase needs
 its own authorisation.
@@ -53,6 +54,25 @@ Pure Python 3 stdlib. No network calls in the engine core.
   criteria, warning on optional ones. Qualification may conclude
   UNQUALIFIABLE with recorded failed questions; terminal.
 
+- **Execution interface + rehearsal gate** (`ugqm_engine/execution.py`,
+  Phase 3): scoped executor briefs generated from the frozen contract;
+  executor session invocation is a callable interface, execution stays
+  agent-operated — the engine performs no domain writes. Before
+  EXECUTING, executor checks are rehearsed no-write against the frozen
+  planned actions (clause 1): planned-good accepted, planted-bad
+  rejected, a crashing check fails rehearsal; the result is recorded
+  bound to the frozen contract hash and the state machine refuses
+  EXECUTING without a passed rehearsal as the latest record for that
+  hash. Per-action evidence capture with before/after references and
+  drift checks (contracted universe/interventions, constitutional
+  constraints); breach holds the run and writes an escalation record —
+  resume needs recorded goal-giver authorisation. Rendered results are
+  re-read and checked for markup artifacts (clause 3); an artifact stops
+  the run. Landed-but-unrecorded work ratifies only as an explicitly
+  RECONSTRUCTED, hash-bound record with unknowns null, never invented
+  (clause 2); unratified landed work caps the verdict at INCONCLUSIVE,
+  enforced in the verdict transition.
+
 ## Run the tests
 
 ```sh
@@ -69,12 +89,15 @@ decision items (the Phase 2 done criterion), and the Phase 2 negative
 tests: Target = Baseline rejected, unverified/missing-checker
 prerequisites blocking Gate 1, gameable metrics linted and blocked,
 UNQUALIFIABLE terminal, baseline flags generating decision items, and
-malformed session output rejected.
+malformed session output rejected. Phase 3 tests replay both pilot stop
+defects against the pilot's exact frozen planned texts (intervention 10
+rendering artifact; intervention 12 single-paragraph check crash) and
+prove rehearsal catches both before any write with EXECUTING blocked,
+plus drift/breach, evidence-capture, artifact-stop, and ratification
+negative tests.
 
-## What Phases 1–2 do not do
+## What Phases 1–3 do not do
 
-- No execution interface, drift checks, or no-write rehearsal gate —
-  Phase 3.
 - No verification harness (blind presentation) or boundary-proof adapters
   (Notion / workspace files) — Phase 4.
 - No persistence layer: contracts and the evidence store live in memory;

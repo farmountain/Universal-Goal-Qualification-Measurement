@@ -22,7 +22,8 @@ ROLES = {"goal_giver", "qualifier", "evaluator", "executor", "verifier",
          "coordinator"}
 
 # Record kinds the verifier must not see before findings freeze.
-VERIFIER_BLINDED_KINDS = {"executor_evidence", "ledger", "staging"}
+VERIFIER_BLINDED_KINDS = {"executor_evidence", "executor_action", "breach",
+                          "ledger", "staging"}
 
 
 class AccessRefused(Exception):

@@ -1,5 +1,5 @@
-"""UGQM engine Phases 1–2: contract-as-data, state machine, evidence
-store, qualification harness.
+"""UGQM engine Phases 1–3: contract-as-data, state machine, evidence
+store, qualification harness, execution interface + rehearsal gate.
 
 Stdlib only. No network calls. See README.md for scope and limits.
 """
@@ -28,6 +28,16 @@ from .qualify import (
     QualificationResult,
     SessionBrief,
     lint_criteria,
+)
+from .execution import (
+    BreachError,
+    ExecutionInterface,
+    ExecutorBrief,
+    ExecutorCheck,
+    PlannedAction,
+    RehearsalResult,
+    rendering_artifact_check,
+    simulate_render,
 )
 
 __all__ = [
@@ -60,4 +70,12 @@ __all__ = [
     "QualificationResult",
     "SessionBrief",
     "lint_criteria",
+    "BreachError",
+    "ExecutionInterface",
+    "ExecutorBrief",
+    "ExecutorCheck",
+    "PlannedAction",
+    "RehearsalResult",
+    "rendering_artifact_check",
+    "simulate_render",
 ]
