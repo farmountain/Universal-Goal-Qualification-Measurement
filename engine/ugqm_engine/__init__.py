@@ -1,4 +1,5 @@
-"""UGQM engine Phase 1: contract-as-data, state machine, evidence store.
+"""UGQM engine Phases 1–2: contract-as-data, state machine, evidence
+store, qualification harness.
 
 Stdlib only. No network calls. See README.md for scope and limits.
 """
@@ -10,6 +11,8 @@ from .schema import (
     Contract,
     Criterion,
     GoalTuple,
+    Intervention,
+    Prerequisite,
     QualificationQuestion,
     Status,
     NINE_QUESTIONS,
@@ -17,6 +20,15 @@ from .schema import (
 from .store import EvidenceStore, Record, AccessRefused, ChainBroken
 from .engine import Engine, TransitionRefused, FrozenContractError, ValidationFailed
 from .views import render_contract, render_cover, render_verdict
+from .qualify import (
+    BaselineEntry,
+    CheckResult,
+    LintFinding,
+    QualificationHarness,
+    QualificationResult,
+    SessionBrief,
+    lint_criteria,
+)
 
 __all__ = [
     "AmbiguityItem",
@@ -39,4 +51,13 @@ __all__ = [
     "render_contract",
     "render_cover",
     "render_verdict",
+    "Intervention",
+    "Prerequisite",
+    "BaselineEntry",
+    "CheckResult",
+    "LintFinding",
+    "QualificationHarness",
+    "QualificationResult",
+    "SessionBrief",
+    "lint_criteria",
 ]

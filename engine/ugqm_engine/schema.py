@@ -70,13 +70,22 @@ class QualificationQuestion:
 @dataclass
 class Criterion:
     """Typed binary mandatory criterion. A(G)=1 only if every mandatory
-    criterion passes; no weighted compensation (UGC v0.1)."""
+    criterion passes; no weighted compensation (UGC v0.1).
+
+    Phase 2 fields (baseline/target/metric shape) are optional so Phase 1
+    contracts keep working; when present they are validated in code
+    (Target = Baseline rejection, metric lint — see qualify.py)."""
 
     cid: str
     statement: str
     measurement_method: str
     evidence_requirement: str
     mandatory: bool = True
+    baseline_value: object = None   # measured baseline, if quantified
+    target_value: object = None     # quantified target, if any
+    metric_kind: str = ""           # e.g. "section_presence", "ratio", "count"
+    denominator: float | None = None  # for ratio/percentage metrics
+    aggregation: str = "binary_all"   # "weighted_average" is linted/blocked
 
 
 @dataclass
@@ -109,6 +118,28 @@ class BoundaryDeclaration:
 
 
 @dataclass
+class Prerequisite:
+    """Something the contract depends on existing (data, access, material).
+    Verified to exist, with evidence citation, before Gate 1 — the Run 1
+    lesson mechanised. Status is set only by a registered checker."""
+
+    pid: str
+    description: str
+    checker_id: str = ""       # registered checker that verifies existence
+    status: str = "unverified"  # unverified|verified|absent|unverifiable
+    evidence_citation: str = ""
+
+
+@dataclass
+class Intervention:
+    """One contracted unit of work (scope accounting)."""
+
+    iid: str
+    target: str                # contracted object, e.g. a page/file id
+    description: str = ""
+
+
+@dataclass
 class Contract:
     contract_id: str
     title: str
@@ -120,6 +151,11 @@ class Contract:
     constitutional: list = field(default_factory=list) # ConstitutionalConstraint
     ambiguities: list = field(default_factory=list)    # AmbiguityItem
     boundary: BoundaryDeclaration | None = None
+    prerequisites: list = field(default_factory=list)  # Prerequisite (Phase 2)
+    interventions: list = field(default_factory=list)  # Intervention (Phase 2)
+    baseline_freeze: dict | None = None  # per-run freeze record (Phase 2):
+    # {frozen_at, entries:[{item_id, content_hash, timestamp, meets_target}],
+    #  flagged:[item_id,...]} — set by the qualification harness only.
     supersedes: str | None = None  # "contract_id@version" this fork replaces
 
     def __post_init__(self):
@@ -154,6 +190,29 @@ class Contract:
                 problems.append(f"criterion {c.cid}: no measurement method")
             if not c.evidence_requirement.strip():
                 problems.append(f"criterion {c.cid}: no evidence requirement")
+            # Target = Baseline: contracting work already done would
+            # "pass" by doing nothing (pilot series-09 catch, mechanised).
+            if (c.baseline_value is not None and c.target_value is not None
+                    and c.baseline_value == c.target_value):
+                problems.append(
+                    f"criterion {c.cid}: target equals baseline "
+                    f"({c.target_value!r}) — invalid metric, fails "
+                    "qualification")
+        for p in self.prerequisites:
+            if p.status != "verified":
+                problems.append(
+                    f"prerequisite {p.pid} not verified "
+                    f"(status: {p.status}) — {p.description}")
+            elif not p.evidence_citation.strip():
+                problems.append(
+                    f"prerequisite {p.pid} verified without evidence "
+                    "citation")
+        # Blocking metric-lint findings (qualify.py). Lazy import: lint
+        # reads schema types; schema must not import it at module load.
+        from .qualify import lint_criteria
+        for f in lint_criteria(self.criteria):
+            if f.severity == "blocking":
+                problems.append(f"metric lint [{f.rule}] {f.message}")
         if not any(c.mandatory for c in self.criteria):
             problems.append("no mandatory criterion")
         if self.boundary is None:
