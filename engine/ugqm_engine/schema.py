@@ -153,6 +153,13 @@ class Contract:
     boundary: BoundaryDeclaration | None = None
     prerequisites: list = field(default_factory=list)  # Prerequisite (Phase 2)
     interventions: list = field(default_factory=list)  # Intervention (Phase 2)
+    placement_rules: list = field(default_factory=list)  # PlacementRule
+    # (fix phase Fix 1): structured placement data; underspecified or
+    # substring-matching rules fail qualification.
+    baseline_content_spec: dict | None = None  # fix phase Fix 2:
+    # {size_bound_bytes, reduced_form: bool,
+    #  not_blindly_derivable: [cid,...]} — declared at Gate 1; baseline
+    # content bounded by contracted criteria, volume-guarded.
     baseline_freeze: dict | None = None  # per-run freeze record (Phase 2):
     # {frozen_at, entries:[{item_id, content_hash, timestamp, meets_target}],
     #  flagged:[item_id,...]} — set by the qualification harness only.
@@ -222,7 +229,42 @@ class Contract:
             # never discovered at verification (plan §1, Phase 4).
             from .boundary import blind_spot_problems
             problems += blind_spot_problems(self.boundary)
+        for r in self.placement_rules:
+            problems += r.problems()
+        problems += self._baseline_content_problems()
         for a in self.ambiguities:
             if a.load_bearing and not a.resolved:
                 problems.append(f"ambiguity {a.aid} unresolved (load-bearing)")
+        return problems
+
+    def _baseline_content_problems(self) -> list:
+        # Fix 2 volume guard + content presence, priced at Gate 1:
+        # over-bound baseline content needs a declared reduced form
+        # (line-hash sets + properties) or the no-regression criterion
+        # declared not-blindly-derivable (INCONCLUSIVE by design) —
+        # stated before execution, never discovered at verification.
+        spec = self.baseline_content_spec
+        if not spec or not self.baseline_freeze:
+            return []
+        problems = []
+        freeze = self.baseline_freeze
+        bound = spec.get("size_bound_bytes")
+        total = freeze.get("content_bytes", 0)
+        if bound is not None and total > bound \
+                and freeze.get("form") != "reduced" \
+                and not spec.get("not_blindly_derivable"):
+            problems.append(
+                f"baseline content {total} bytes exceeds declared bound "
+                f"{bound} with no reduced form and no "
+                "not-blindly-derivable declaration (Fix 2 volume guard)")
+        if not spec.get("not_blindly_derivable"):
+            for e in freeze.get("entries", []):
+                if not (e.get("body_text") or e.get("line_hashes")
+                        or e.get("properties")):
+                    problems.append(
+                        f"baseline entry {e.get('item_id')}: hashes only, "
+                        "no content — no-regression diffs not "
+                        "re-derivable blind (Fix 2); capture content or "
+                        "declare the criterion not-blindly-derivable")
+                    break
         return problems

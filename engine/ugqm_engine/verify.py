@@ -142,6 +142,48 @@ def findings_hash(findings: list, claims: list, non_claims: list) -> str:
     return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 
+def presentation_hash(presentation: BlindPresentation) -> str:
+    """Hash of the issued blind presentation; resume must re-issue a
+    hash-identical presentation (Fix 3)."""
+    body = {
+        "contract_id": presentation.contract_id,
+        "contract_version": presentation.contract_version,
+        "content_hash": presentation.content_hash,
+        "criteria": presentation.criteria,
+        "baseline": presentation.baseline,
+        "boundary": presentation.boundary,
+        "current_state": presentation.current_state,
+    }
+    canonical = json.dumps(body, sort_keys=True, ensure_ascii=False,
+                           separators=(",", ":"))
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def derive_no_regression(baseline_entry: dict, after: dict) -> dict:
+    """Determinate no-regression derivation from blind baseline content
+    (Fix 2): removed lines and property changes, baseline vs the
+    verifier's own after-state. Works on full body text or the reduced
+    line-hash form. Returns judgement pass/fail — never inconclusive
+    for lack of baseline data when content was captured."""
+    def line_hashes(text):
+        return [hashlib.sha256(line.encode("utf-8")).hexdigest()
+                for line in text.split("\n")]
+    base_hashes = baseline_entry.get("line_hashes") or line_hashes(
+        baseline_entry.get("body_text", ""))
+    after_hashes = after.get("line_hashes") or line_hashes(
+        after.get("body_text", ""))
+    from collections import Counter
+    removed = sum((Counter(base_hashes) - Counter(after_hashes)).values())
+    base_props = baseline_entry.get("properties") or {}
+    after_props = after.get("properties") or {}
+    prop_changes = {k: (base_props.get(k), after_props.get(k))
+                    for k in set(base_props) | set(after_props)
+                    if base_props.get(k) != after_props.get(k)}
+    return {"removed_lines": removed, "property_changes": prop_changes,
+            "judgement": "pass" if removed == 0 and not prop_changes
+            else "fail"}
+
+
 def compute_verdict(contract: Contract, findings: list) -> tuple:
     """(verdict, A(G)) from per-criterion judgements. Binary gating:
     all mandatory pass -> PASS/A=1; any mandatory fail -> FAIL;
@@ -198,6 +240,38 @@ class VerificationHarness:
             instructions=list(VERIFIER_INSTRUCTIONS),
             output_schema=VERIFIER_OUTPUT_SCHEMA,
         )
+        # Fix 2: baseline content carries no executor-authored fields,
+        # and capture must precede the EXECUTING transition — baseline
+        # is the before picture, never the executor's account.
+        if presentation.baseline:
+            bad = [p for p in _find_forbidden_keys(
+                {"baseline": presentation.baseline})]
+            def _executor_keys(obj, path=""):
+                hits = []
+                if isinstance(obj, dict):
+                    for k, val in obj.items():
+                        if "executor" in str(k).lower():
+                            hits.append(f"{path}/{k}")
+                        hits += _executor_keys(val, f"{path}/{k}")
+                elif isinstance(obj, list):
+                    for i, val in enumerate(obj):
+                        hits += _executor_keys(val, f"{path}[{i}]")
+                return hits
+            bad += _executor_keys(presentation.baseline, "/baseline")
+            if bad:
+                raise ValidationFailed(
+                    "blind presentation refused: baseline content "
+                    f"carries executor-authored fields at {bad} (Fix 2)")
+            frozen_at = presentation.baseline.get("frozen_at", "")
+            executing = [r for r in self.engine.store.find(
+                contract.contract_id, "transition")
+                if r.payload.get("to") == Status.EXECUTING.value]
+            if executing and frozen_at > executing[0].timestamp:
+                raise ValidationFailed(
+                    "blind presentation refused: baseline captured at "
+                    f"{frozen_at}, after EXECUTING transition at "
+                    f"{executing[0].timestamp} — not a before picture "
+                    "(Fix 2 capture-before-executing)")
         # Defence in depth: the built presentation itself is scanned;
         # executor material in it is a construction defect, refused.
         hits = _find_forbidden_keys({
@@ -211,20 +285,149 @@ class VerificationHarness:
                 f"blind presentation contains executor material at {hits}")
         return presentation
 
+    # -- resumable verifier session (Fix 3) -------------------------------------
+    # Proof run 1: the blocked verifier session was unrecoverable after
+    # an access stop; resume needed a fresh session and breached the
+    # cap. Verification is now a resumable step: presentation issued
+    # and hash-recorded under a recorded identity, progress
+    # checkpointed as verifier-private records, suspension recorded,
+    # resume re-issues the hash-identical presentation under the same
+    # identity (same session count). A second identity is refused
+    # unless the first is formally abandoned by recorded goal-giver
+    # decision, spending the session contingency.
+    def issue_presentation(self, contract: Contract,
+                           presentation: BlindPresentation,
+                           verifier_identity: str):
+        issued = self._issued(contract)
+        if issued and issued["verifier_identity"] != verifier_identity \
+                and not self._abandoned(contract, issued["verifier_identity"]):
+            raise TransitionRefused(
+                "second verifier identity refused: presentation already "
+                f"issued to {issued['verifier_identity']!r}; abandonment "
+                "by recorded goal-giver decision required first (Fix 3)")
+        ph = presentation_hash(presentation)
+        if issued and issued["verifier_identity"] == verifier_identity:
+            if issued["presentation_hash"] != ph:
+                raise TransitionRefused(
+                    "resume refused: presentation hash differs from the "
+                    "issued presentation — resume re-issues the identical "
+                    "presentation or it is a new verification (Fix 3)")
+            return issued  # same identity, same presentation: same session
+        rec = self.engine.store.append(
+            contract.contract_id, "presentation_issued", "coordinator",
+            {"version": contract.version,
+             "verifier_identity": verifier_identity,
+             "presentation_hash": ph,
+             "content_hash": presentation.content_hash},
+            self.engine.clock())
+        self.engine.store.append(
+            contract.contract_id, "session_invoked", "coordinator",
+            {"version": contract.version, "role": "verifier",
+             "verifier_identity": verifier_identity,
+             "content_hash": presentation.content_hash},
+            self.engine.clock())
+        return {"verifier_identity": verifier_identity,
+                "presentation_hash": ph, "seq": rec.seq}
+
+    def _issued(self, contract: Contract):
+        recs = self.engine.store.find(contract.contract_id,
+                                      "presentation_issued")
+        if not recs:
+            return None
+        last = recs[-1]
+        if self._abandoned(contract, last.payload["verifier_identity"]):
+            return None
+        return {"verifier_identity": last.payload["verifier_identity"],
+                "presentation_hash": last.payload["presentation_hash"],
+                "seq": last.seq}
+
+    def _abandoned(self, contract: Contract, identity: str) -> bool:
+        return any(r.payload.get("verifier_identity") == identity
+                   for r in self.engine.store.find(
+                       contract.contract_id, "verifier_abandoned"))
+
+    def abandon_verifier(self, contract: Contract, verifier_identity: str,
+                         approver: str, reason: str):
+        """Recorded goal-giver abandonment; spends session contingency."""
+        return self.engine.store.append(
+            contract.contract_id, "verifier_abandoned", "goal_giver",
+            {"version": contract.version,
+             "verifier_identity": verifier_identity,
+             "approver": approver, "reason": reason},
+            self.engine.clock())
+
+    def checkpoint(self, contract: Contract, verifier_identity: str,
+                   progress: dict):
+        """Verifier-private progress checkpoint (fetches completed,
+        draft findings). Executor role cannot read these pre-freeze."""
+        issued = self._issued(contract)
+        if not issued or issued["verifier_identity"] != verifier_identity:
+            raise TransitionRefused(
+                "checkpoint refused: no presentation issued to "
+                f"{verifier_identity!r}")
+        return self.engine.store.append(
+            contract.contract_id, "verifier_checkpoint", "verifier",
+            {"version": contract.version,
+             "verifier_identity": verifier_identity,
+             "presentation_hash": issued["presentation_hash"],
+             "progress": progress},
+            self.engine.clock())
+
+    def suspend(self, contract: Contract, verifier_identity: str,
+                reason: str):
+        """Recorded suspension (e.g. access stop). State persists;
+        resume under the same identity is the same session."""
+        return self.engine.store.append(
+            contract.contract_id, "verifier_suspended", "coordinator",
+            {"version": contract.version,
+             "verifier_identity": verifier_identity, "reason": reason},
+            self.engine.clock())
+
+    def resume(self, contract: Contract, presentation: BlindPresentation,
+               verifier_identity: str) -> dict:
+        """Resume after suspension/reload: hash-identical presentation,
+        same identity, checkpointed progress returned. Session count
+        unchanged (no new session_invoked record)."""
+        issued = self._issued(contract)
+        if not issued:
+            raise TransitionRefused(
+                "resume refused: no presentation issued (or verifier "
+                "abandoned — issue afresh, spending contingency)")
+        if issued["verifier_identity"] != verifier_identity:
+            raise TransitionRefused(
+                "resume refused: presentation issued to "
+                f"{issued['verifier_identity']!r}, not "
+                f"{verifier_identity!r} — second identity requires "
+                "recorded abandonment (Fix 3)")
+        if presentation_hash(presentation) != issued["presentation_hash"]:
+            raise TransitionRefused(
+                "resume refused: presentation hash altered across "
+                "suspension (Fix 3)")
+        checkpoints = [r for r in self.engine.store.find(
+            contract.contract_id, "verifier_checkpoint")
+            if r.payload.get("verifier_identity") == verifier_identity]
+        self.engine.store.append(
+            contract.contract_id, "verifier_resumed", "coordinator",
+            {"version": contract.version,
+             "verifier_identity": verifier_identity,
+             "presentation_hash": issued["presentation_hash"]},
+            self.engine.clock())
+        return {"verifier_identity": verifier_identity,
+                "presentation_hash": issued["presentation_hash"],
+                "progress": checkpoints[-1].payload["progress"]
+                if checkpoints else {}}
+
     # -- verifier session -------------------------------------------------------
     def run_verifier(self, contract: Contract,
-                     presentation: BlindPresentation) -> tuple:
+                     presentation: BlindPresentation,
+                     verifier_identity: str = "verifier-1") -> tuple:
         """Invoke the verifier session and validate structured findings:
         every mandatory criterion judged exactly once, judgement in
         set, evidence citations present. Returns (findings, claims,
         non_claims)."""
         if self.verifier_session is None:
             raise ValidationFailed("no verifier session callable configured")
-        self.engine.store.append(
-            contract.contract_id, "session_invoked", "coordinator",
-            {"version": contract.version, "role": "verifier",
-             "content_hash": presentation.content_hash},
-            self.engine.clock())
+        self.issue_presentation(contract, presentation, verifier_identity)
         out = self.verifier_session(presentation)
         if not isinstance(out, dict):
             raise ValidationFailed("verifier output is not a dict")
@@ -428,7 +631,7 @@ def cost_metrics(engine, contract: Contract, boundary_result=None) -> dict:
     decisions = (
         sum(1 for a in contract.ambiguities if a.resolved)
         + count("gate1_approval") + count("ratification")
-        + count("resume_authorisation"))
+        + count("resume_authorisation") + count("verifier_abandoned"))
     sessions = count("session_invoked") + count("tier1_output_ingested") \
         + count("tier2_output_ingested")
     metrics = {

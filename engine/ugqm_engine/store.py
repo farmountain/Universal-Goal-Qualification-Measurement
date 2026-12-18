@@ -25,6 +25,10 @@ ROLES = {"goal_giver", "qualifier", "evaluator", "executor", "verifier",
 VERIFIER_BLINDED_KINDS = {"executor_evidence", "executor_action", "breach",
                           "ledger", "staging"}
 
+# Verifier-private progress (Fix 3): draft findings/checkpoints the
+# executor must not read before findings freeze.
+VERIFIER_PRIVATE_KINDS = {"verifier_checkpoint"}
+
 
 class AccessRefused(Exception):
     pass
@@ -92,6 +96,11 @@ class EvidenceStore:
     def read(self, role: str, contract_id: str, kind: str | None = None) -> list:
         if role not in ROLES:
             raise AccessRefused(f"unknown role: {role}")
+        if (role == "executor" and not self.findings_frozen(contract_id)
+                and kind in VERIFIER_PRIVATE_KINDS):
+            raise AccessRefused(
+                "executor cannot read verifier-private checkpoints for "
+                f"{contract_id} before findings freeze")
         if (role == "verifier" and not self.findings_frozen(contract_id)
                 and (kind is None or kind in VERIFIER_BLINDED_KINDS)):
             raise AccessRefused(

@@ -34,6 +34,7 @@ import json
 from dataclasses import dataclass, field
 
 from .engine import ValidationFailed
+from .placement import PlacementRule
 from .schema import (
     AmbiguityItem, BoundaryDeclaration, ConstitutionalConstraint, Contract,
     Criterion, GoalTuple, Intervention, Prerequisite, Status, NINE_QUESTIONS,
@@ -134,6 +135,12 @@ TIER2_OUTPUT_SCHEMA = {
                        "checker_id": "str"}],
     "interventions": [{"iid": "str", "target": "str",
                        "description": "str"}],
+    "placement_rules": [{"rule_id": "str", "anchor_text": "str, exact "
+                         "heading text", "anchor_level": "int 1..6",
+                         "match_mode": "exact_heading (substring is "
+                         "lint-rejected)", "uniqueness": "unique | first",
+                         "fallback": "start_of_body | end_of_body | stop",
+                         "description": "str"}],
     "boundary": {"universe": "str",
                  "adapter": "notion | workspace-files (registered)",
                  "blind_spots": ["str — must declare every required "
@@ -172,6 +179,13 @@ class BaselineEntry:
     content_hash: str
     timestamp: str
     meets_target: bool = False  # baseline already at target → flagged
+    # Fix 2: baseline CONTENT bounded by contracted criteria, so
+    # no-regression diffs are re-derivable blind. Pre-execution state,
+    # captured by qualification — no executor material.
+    body_text: str = ""          # normalised body, if volume allows
+    line_hashes: list = field(default_factory=list)  # reduced form
+    properties: dict = field(default_factory=dict)
+    outline: list = field(default_factory=list)      # heading outline
 
 
 @dataclass
@@ -354,6 +368,14 @@ class QualificationHarness:
         interventions = [Intervention(iid=i["iid"], target=i["target"],
                                       description=i.get("description", ""))
                          for i in out.get("interventions", [])]
+        placement_rules = [PlacementRule(
+            rule_id=r["rule_id"], anchor_text=r.get("anchor_text", ""),
+            anchor_level=r.get("anchor_level", 0),
+            match_mode=r.get("match_mode", ""),
+            uniqueness=r.get("uniqueness", ""),
+            fallback=r.get("fallback", ""),
+            description=r.get("description", ""))
+            for r in out.get("placement_rules", [])]
         b = out.get("boundary")
         boundary = (BoundaryDeclaration(universe=b["universe"],
                                         adapter=b["adapter"],
@@ -364,6 +386,7 @@ class QualificationHarness:
             c.criteria = criteria
             c.prerequisites = prereqs
             c.interventions = interventions
+            c.placement_rules = placement_rules
             if boundary is not None:
                 c.boundary = boundary
         self.engine.update_content(contract, mutate, "evaluator")
@@ -404,10 +427,27 @@ class QualificationHarness:
             return []
         entries = self.baseline_provider(contract)
         flagged = [e.item_id for e in entries if e.meets_target]
+        spec = contract.baseline_content_spec or {}
+        total = sum(len(e.body_text.encode("utf-8")) for e in entries)
+        form = "full"
+        bound = spec.get("size_bound_bytes")
+        if bound is not None and total > bound and spec.get("reduced_form"):
+            # Declared reduced form: line-hash sets + properties,
+            # sufficient for removed-lines / property-identity diffs.
+            for e in entries:
+                if e.body_text and not e.line_hashes:
+                    e.line_hashes = [
+                        hashlib.sha256(line.encode("utf-8")).hexdigest()
+                        for line in e.body_text.split("\n")]
+                e.body_text = ""
+            form = "reduced"
+            total = sum(len(h) for e in entries for h in e.line_hashes)
         freeze = {
             "frozen_at": self.engine.clock(),
             "entries": [vars(e) for e in entries],
             "flagged": flagged,
+            "content_bytes": total,
+            "form": form,
         }
 
         def mutate(c: Contract):

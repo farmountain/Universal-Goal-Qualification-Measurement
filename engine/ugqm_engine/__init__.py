@@ -1,4 +1,5 @@
-"""UGQM engine Phases 1–4: contract-as-data, state machine, evidence
+"""UGQM engine Phases 1–4 + fix phase (placement traps, blind
+baseline content, resumable verifier, sweep parser): contract-as-data, state machine, evidence
 store, qualification harness, execution interface + rehearsal gate,
 verification harness + boundary-proof adapters.
 
@@ -50,6 +51,13 @@ from .verify import (
     cost_metrics,
     findings_hash,
 )
+from .persist import load_engine, save_engine
+from .placement import (
+    PlacementRule, check_placement_claim, generate_cases, parse_headings,
+    rehearse_placement, resolve_placement,
+)
+from .sweep import classify_version_changes_response
+from .verify import derive_no_regression, presentation_hash
 from .execution import (
     BreachError,
     ExecutionInterface,
@@ -115,4 +123,15 @@ __all__ = [
     "compute_verdict",
     "cost_metrics",
     "findings_hash",
+    "load_engine",
+    "save_engine",
+    "PlacementRule",
+    "check_placement_claim",
+    "generate_cases",
+    "parse_headings",
+    "rehearse_placement",
+    "resolve_placement",
+    "classify_version_changes_response",
+    "derive_no_regression",
+    "presentation_hash",
 ]

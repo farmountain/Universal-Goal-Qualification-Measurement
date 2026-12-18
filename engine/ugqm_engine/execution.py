@@ -39,6 +39,7 @@ import re
 from dataclasses import dataclass, field
 
 from .engine import TransitionRefused, ValidationFailed
+from .placement import rehearse_placement
 from .schema import Contract, Status
 
 
@@ -225,7 +226,7 @@ class ExecutionInterface:
 
     # -- rehearsal gate (clause 1) ---------------------------------------------
     def rehearse(self, contract: Contract, actions: list,
-                 checks: list) -> RehearsalResult:
+                 checks: list, placement_fn=None) -> RehearsalResult:
         """No-write rehearsal of executor checks against frozen planned
         actions. Planned-good must be accepted, planted-bad rejected, a
         crashing check fails. Result recorded bound to the contract hash;
@@ -235,6 +236,17 @@ class ExecutionInterface:
                 f"rehearsal refused: {contract.contract_id} is "
                 f"{contract.status.value}, requires FROZEN (Gate 1 first)")
         failures = []
+        # Fix 1: generated placement traps. A contract declaring
+        # placement rules cannot qualify executor tooling without a
+        # placement function rehearsed against the generated trap set.
+        for rule in contract.placement_rules:
+            if placement_fn is None:
+                failures.append(
+                    f"placement rule {rule.rule_id}: no placement "
+                    "function supplied for generated-trap rehearsal — "
+                    "cannot be qualified (fix phase Fix 1)")
+            else:
+                failures += rehearse_placement(rule, placement_fn)
         all_checks = list(checks) + BUILTIN_CHECKS
         for check in all_checks:
             if not check.bad_cases:

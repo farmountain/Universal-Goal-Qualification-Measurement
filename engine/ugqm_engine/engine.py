@@ -180,6 +180,16 @@ class Engine:
                       if r.payload.get("version") == contract.version
                       and r.payload.get("content_hash")
                       == contract.content_hash()]
+        if contract.baseline_content_spec:
+            # Fix 2: baseline content must be captured before EXECUTING,
+            # recorded in the store during qualification — a baseline
+            # captured after execution starts is not a before picture.
+            if not contract.baseline_freeze or not self.store.find(
+                    contract.contract_id, "baseline_freeze"):
+                raise TransitionRefused(
+                    "execution refused: baseline content spec declared "
+                    "but no baseline freeze captured before EXECUTING "
+                    "(Fix 2 capture-before-executing)")
         rehearsals.sort(key=lambda r: r.seq)
         if not rehearsals or rehearsals[-1].kind != "rehearsal_passed":
             raise TransitionRefused(

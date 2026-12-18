@@ -1,4 +1,4 @@
-# UGQM engine — Phases 1–4
+# UGQM engine — Phases 1–4 + fix phase
 
 Contract-as-data + state machine + evidence store (Phase 1), the
 qualification harness (Phase 2), the execution interface + no-write
@@ -102,6 +102,40 @@ Pure Python 3 stdlib. No network calls in the engine core.
   without a full fetch per page — proven against the pilot's recorded
   manifests, priced at Gate 1 of the proof run, not assumed live.
 
+- **Fix phase** (after proof run 1 FAIL, A(G) = 0 — never re-decided;
+  fixes prospective, proven against recorded defects):
+  1. *Placement rules as structured contract data*
+     (`ugqm_engine/placement.py`): anchor text/level, exact-heading
+     match (bare substring matching lint-rejected at qualification),
+     uniqueness, fallback. Rehearsal planted-bad cases are GENERATED
+     by mutation (target word in subsection title, same-level extra
+     words, multiple candidates, no candidate → fallback, fallback
+     overuse, heading in code block/quote); underspecified rules fail
+     qualification. Proof: proof run 1's exact G2 defect (I21) is
+     rejected pre-write, corrected fallback accepted.
+  2. *Blind baseline content*: baseline freeze captures per-item
+     content bounded by contracted criteria (normalised body or
+     line-hash reduced form, properties, outline), volume-guarded at
+     Gate 1 with declared reduced form or not-blindly-derivable
+     (INCONCLUSIVE by design). Presentation refuses executor-authored
+     baseline fields and baseline captured after EXECUTING.
+     `derive_no_regression` re-derives removed-lines/property diffs
+     determinately. Honest caveat: proof run 1 records lack exact
+     baseline content (that was the defect), so the proof test uses a
+     synthetic contracted set; G3 historical judgement unchanged.
+  3. *Resumable verifier; persistence promoted*: versioned state
+     (v2 written, v1 read), round-trip tests for every lifecycle
+     state, presentation issued hash-recorded under a recorded
+     identity, verifier-private checkpoints, recorded suspension,
+     resume re-issues the hash-identical presentation under the same
+     identity (same session count); second identity refused without
+     recorded goal-giver abandonment spending contingency.
+  4. *Sweep parser* (`ugqm_engine/sweep.py`): rate-limited / error /
+     unavailable version-changes responses never count as checked
+     (proof run 1 sweep defect as test fixture). Drift completion
+     over the 272-page universe runs paced across quota windows
+     beside the proof records.
+
 ## Run the tests
 
 ```sh
@@ -136,10 +170,11 @@ freeze refused, executor material in presentation refused, tampered
 frozen findings detected, non-contracted boundary change fails the
 criterion, absent blind spots block Gate 1.
 
-## What Phases 1–4 do not do
+## What this does not do
 
-- No proof run on a real goal — Phase 5, separately authorised.
-- No persistence layer: contracts and the evidence store live in memory;
-  serialisation is a later-phase concern.
+- No second proof run — separately gated at its Gate 1.
+- Persistence is whole-engine JSON save/load with hash-chain
+  verification on load (supported feature since the fix phase).
+  No database or partial updates.
 - It does not decide goals, amend UGC v0.1 semantics, or close Finding B /
   the criterion-6 scope limit.
