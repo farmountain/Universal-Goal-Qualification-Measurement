@@ -201,18 +201,22 @@ class Engine:
         return contract
 
     def freeze_findings(self, contract: Contract, findings: dict,
-                        actor_role: str = "verifier"):
+                        actor_role: str = "verifier",
+                        detail: dict | None = None):
         """findings: {criterion_id: "pass"|"fail"|"inconclusive", ...} plus
-        any narrative under other keys. Hash-recorded; lifts verifier blind."""
+        any narrative under other keys. detail (Phase 4): structured
+        findings, claims/non-claims, and their hash, recorded with the
+        freeze so tampering afterwards is detectable. Hash-recorded;
+        lifts verifier blind."""
         self._require(contract, {Status.VERIFYING}, "freeze_findings")
         if self.store.findings_frozen(contract.contract_id):
             raise TransitionRefused("findings already frozen for "
                                     f"{contract.contract_id}")
+        payload = {"version": contract.version, "findings": findings}
+        if detail is not None:
+            payload["detail"] = detail
         rec = self.store.append(contract.contract_id, "findings_frozen",
-                                actor_role,
-                                {"version": contract.version,
-                                 "findings": findings},
-                                self.clock())
+                                actor_role, payload, self.clock())
         self.store.register_findings_freeze(contract.contract_id)
         return rec
 

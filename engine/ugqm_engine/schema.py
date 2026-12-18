@@ -217,6 +217,11 @@ class Contract:
             problems.append("no mandatory criterion")
         if self.boundary is None:
             problems.append("no boundary-proof declaration")
+        else:
+            # Blind spots declared at Gate 1, priced before execution,
+            # never discovered at verification (plan §1, Phase 4).
+            from .boundary import blind_spot_problems
+            problems += blind_spot_problems(self.boundary)
         for a in self.ambiguities:
             if a.load_bearing and not a.resolved:
                 problems.append(f"ambiguity {a.aid} unresolved (load-bearing)")

@@ -89,7 +89,7 @@ def tier2_output(**overrides):
              "checker_id": "universe-enumerable"}],
         "interventions": pilot_interventions(),
         "boundary": {"universe": "272 pages", "adapter": "notion",
-                     "blind_spots": ["comments", "moves", "edit-and-revert"]},
+                     "blind_spots": ["outside-universe creations/edits invisible", "comments", "moves", "trash/restore", "sharing changes", "edit-and-revert", "shared-account attribution"]},
         "ambiguities": [{
             "question": "Verify variant: readiness, completion, or both?",
             "options": ["readiness", "completion", "both"],

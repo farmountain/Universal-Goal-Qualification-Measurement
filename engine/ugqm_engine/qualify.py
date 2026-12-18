@@ -134,8 +134,14 @@ TIER2_OUTPUT_SCHEMA = {
                        "checker_id": "str"}],
     "interventions": [{"iid": "str", "target": "str",
                        "description": "str"}],
-    "boundary": {"universe": "str", "adapter": "str",
-                 "blind_spots": ["str"]},
+    "boundary": {"universe": "str",
+                 "adapter": "notion | workspace-files (registered)",
+                 "blind_spots": ["str — must declare every required "
+                                 "category for the adapter (notion: "
+                                 "outside-universe, comments, moves, "
+                                 "trash, sharing, edit-and-revert, "
+                                 "shared-account attribution); absent "
+                                 "blind spots block Gate 1"]},
     "ambiguities": [{"question": "str", "options": ["str"],
                      "recommendation": "str", "clarity_check": "str",
                      "load_bearing": "bool"}],

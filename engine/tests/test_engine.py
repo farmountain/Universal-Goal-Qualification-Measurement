@@ -54,8 +54,7 @@ def pilot_shaped_contract() -> Contract:
         boundary=BoundaryDeclaration(
             universe="272 synthetic pages",
             adapter="notion",
-            blind_spots=["comments", "moves", "edit-and-revert",
-                         "shared-account attribution"]),
+            blind_spots=["outside-universe creations/edits invisible", "comments", "moves", "trash/restore", "sharing changes", "edit-and-revert", "shared-account attribution"]),
     )
     for q in c.questions:
         q.answer = f"synthetic answer for {q.qid}"

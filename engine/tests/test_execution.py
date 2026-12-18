@@ -88,7 +88,7 @@ def frozen_contract():
             "No fabricated content; missing evidence blocks")],
         boundary=BoundaryDeclaration(universe="2 synthetic pages",
                                      adapter="notion",
-                                     blind_spots=["comments"]),
+                                     blind_spots=["outside-universe creations/edits invisible", "comments", "moves", "trash/restore", "sharing changes", "edit-and-revert", "shared-account attribution"]),
         interventions=[
             Intervention("I10", "page-05", "add verify section"),
             Intervention("I12", "page-06", "add concept lead-in"),

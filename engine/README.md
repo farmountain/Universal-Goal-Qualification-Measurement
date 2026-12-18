@@ -1,8 +1,9 @@
-# UGQM engine — Phases 1–3
+# UGQM engine — Phases 1–4
 
 Contract-as-data + state machine + evidence store (Phase 1), the
-qualification harness (Phase 2), and the execution interface + no-write
-rehearsal gate (Phase 3) for the Universal Goal Qualification &
+qualification harness (Phase 2), the execution interface + no-write
+rehearsal gate (Phase 3), and the verification harness + boundary-proof
+adapters (Phase 4) for the Universal Goal Qualification &
 Measurement (UGQM) discipline, per the approved engine plan
 (`engine-plan-v0-1.md` in the programme records); each later phase needs
 its own authorisation.
@@ -73,6 +74,34 @@ Pure Python 3 stdlib. No network calls in the engine core.
   (clause 2); unratified landed work caps the verdict at INCONCLUSIVE,
   enforced in the verdict transition.
 
+- **Verification harness + boundary adapters**
+  (`ugqm_engine/verify.py`, `ugqm_engine/boundary.py`, Phase 4): the
+  engine builds the blind presentation (frozen contract, baseline,
+  boundary declaration, current re-derived state — never executor
+  claims/ledger/friction material; caller state carrying executor
+  material is refused, not stripped), issues it to a fresh verifier
+  session via a callable interface, validates structured per-criterion
+  findings (PASS/FAIL/INCONCLUSIVE + evidence citations, claims and
+  non-claims required), freezes findings by hash before executor
+  evidence releases, reconciles recording divergences, and enters the
+  verdict through the state machine. A(G) = 1 only if every mandatory
+  criterion passes; any FAIL gives FAIL; any INCONCLUSIVE without FAIL
+  gives INCONCLUSIVE; unratified landed work caps at INCONCLUSIVE
+  (clause 2). Boundary adapters make "zero edits elsewhere" incremental:
+  workspace files (hash manifests, stat pre-filter, hash only
+  candidates) and Notion (last-edited pre-filter over an injected fetch
+  callable, full fetch only for changed candidates, fetch counts
+  emitted as cost metrics). Blind spots are declared in the contract at
+  Gate 1: each registered adapter has required blind-spot categories,
+  and an absent/incomplete declaration (or unregistered adapter) blocks
+  Gate 1 submission. Cost metrics (§3 bar quantities: goal-giver
+  decisions, agent sessions, evidence records, escalations,
+  hand-managed evidence files, boundary full fetches vs universe) are
+  emitted from the engine's own records. Honest limit: the Notion
+  saving assumes a metadata listing (page_id → last_edited) obtainable
+  without a full fetch per page — proven against the pilot's recorded
+  manifests, priced at Gate 1 of the proof run, not assumed live.
+
 ## Run the tests
 
 ```sh
@@ -94,12 +123,22 @@ defects against the pilot's exact frozen planned texts (intervention 10
 rendering artifact; intervention 12 single-paragraph check crash) and
 prove rehearsal catches both before any write with EXECUTING blocked,
 plus drift/breach, evidence-capture, artifact-stop, and ratification
-negative tests.
+negative tests. Phase 4 tests replay the pilot's frozen evidence:
+blind re-verification reaches the same verdict (PASS, A(G) = 1,
+M1–M10; scripted verifier replaying the pilot's frozen judgements and
+deriving M6 from the adapter result), and the Notion adapter reproduces
+the pilot's changed-set (exactly the 10 contracted pages) from its two
+recorded manifests with 10 full fetches + 272 metadata checks post
+(vs 272 full fetches actually spent; 20 full fetches total in
+metadata-baseline mode vs 544), zero live Notion calls. Plus harness
+negative tests: verifier blind break refused, reconciliation before
+freeze refused, executor material in presentation refused, tampered
+frozen findings detected, non-contracted boundary change fails the
+criterion, absent blind spots block Gate 1.
 
-## What Phases 1–3 do not do
+## What Phases 1–4 do not do
 
-- No verification harness (blind presentation) or boundary-proof adapters
-  (Notion / workspace files) — Phase 4.
+- No proof run on a real goal — Phase 5, separately authorised.
 - No persistence layer: contracts and the evidence store live in memory;
   serialisation is a later-phase concern.
 - It does not decide goals, amend UGC v0.1 semantics, or close Finding B /

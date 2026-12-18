@@ -1,5 +1,6 @@
-"""UGQM engine Phases 1–3: contract-as-data, state machine, evidence
-store, qualification harness, execution interface + rehearsal gate.
+"""UGQM engine Phases 1–4: contract-as-data, state machine, evidence
+store, qualification harness, execution interface + rehearsal gate,
+verification harness + boundary-proof adapters.
 
 Stdlib only. No network calls. See README.md for scope and limits.
 """
@@ -28,6 +29,26 @@ from .qualify import (
     QualificationResult,
     SessionBrief,
     lint_criteria,
+)
+from .boundary import (
+    BoundaryResult,
+    ManifestEntry,
+    NotionBoundaryAdapter,
+    WorkspaceFileAdapter,
+    NOTION_BLIND_SPOTS,
+    WORKSPACE_FILE_BLIND_SPOTS,
+    blind_spot_problems,
+    import_pilot_manifest,
+    manifest_metadata,
+)
+from .verify import (
+    BlindPresentation,
+    CriterionFinding,
+    VerificationHarness,
+    VerdictRecord,
+    compute_verdict,
+    cost_metrics,
+    findings_hash,
 )
 from .execution import (
     BreachError,
@@ -78,4 +99,20 @@ __all__ = [
     "RehearsalResult",
     "rendering_artifact_check",
     "simulate_render",
+    "BoundaryResult",
+    "ManifestEntry",
+    "NotionBoundaryAdapter",
+    "WorkspaceFileAdapter",
+    "NOTION_BLIND_SPOTS",
+    "WORKSPACE_FILE_BLIND_SPOTS",
+    "blind_spot_problems",
+    "import_pilot_manifest",
+    "manifest_metadata",
+    "BlindPresentation",
+    "CriterionFinding",
+    "VerificationHarness",
+    "VerdictRecord",
+    "compute_verdict",
+    "cost_metrics",
+    "findings_hash",
 ]
