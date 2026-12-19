@@ -68,6 +68,7 @@ from .execution import (
     rendering_artifact_check,
     simulate_render,
 )
+from .session_resume import ResumeRefused, SessionResume, slot_accounting
 
 __all__ = [
     "AmbiguityItem",
@@ -134,4 +135,7 @@ __all__ = [
     "classify_version_changes_response",
     "derive_no_regression",
     "presentation_hash",
+    "ResumeRefused",
+    "SessionResume",
+    "slot_accounting",
 ]

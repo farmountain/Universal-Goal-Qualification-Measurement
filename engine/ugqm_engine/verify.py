@@ -35,6 +35,7 @@ from dataclasses import dataclass, field
 
 from .engine import TransitionRefused, ValidationFailed
 from .schema import Contract, Status
+from .session_resume import slot_accounting
 from .views import render_contract
 
 JUDGEMENTS = {"pass", "fail", "inconclusive"}
@@ -617,11 +618,19 @@ class VerificationHarness:
 def cost_metrics(engine, contract: Contract, boundary_result=None) -> dict:
     """§3 quantities measured from records, not recollection:
     goal-giver decisions (resolved ambiguity items + Gate 1 approvals +
-    ratifications + resume authorisations), agent sessions invoked
-    through harnesses, evidence records in the store, escalations
-    (breach records), hand-managed evidence files (0 by construction —
-    documents are generated views over the store), and boundary
-    operations when a boundary result is supplied."""
+    ratifications + resume authorisations), agent sessions, evidence
+    records in the store, escalations (breach records), hand-managed
+    evidence files (0 by construction — documents are generated views
+    over the store), and boundary operations when a boundary result is
+    supplied.
+
+    Session counting (session-resume protocol): agent_sessions is the
+    distinct role-slot count (distinct role_slot_id among
+    session_invoked, plus one per legacy session_invoked without a
+    slot id, plus one per tier1/tier2 ingested output);
+    agent_session_incarnations is the raw spawn count (total
+    session_invoked + tier ingested), so slot counting never hides
+    spawns; role_rehydrations is the role_claimed count."""
     store = engine.store
     cid = contract.contract_id
 
@@ -632,11 +641,12 @@ def cost_metrics(engine, contract: Contract, boundary_result=None) -> dict:
         sum(1 for a in contract.ambiguities if a.resolved)
         + count("gate1_approval") + count("ratification")
         + count("resume_authorisation") + count("verifier_abandoned"))
-    sessions = count("session_invoked") + count("tier1_output_ingested") \
-        + count("tier2_output_ingested")
+    accounting = slot_accounting(engine, contract)
     metrics = {
         "goal_giver_decisions": decisions,
-        "agent_sessions": sessions,
+        "agent_sessions": accounting["slots"],
+        "agent_session_incarnations": accounting["incarnations"],
+        "role_rehydrations": accounting["rehydrations"],
         "evidence_records": sum(
             1 for r in store._records if r.contract_id == cid),
         "escalations": count("escalation"),

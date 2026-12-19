@@ -29,6 +29,12 @@ VERIFIER_BLINDED_KINDS = {"executor_evidence", "executor_action", "breach",
 # executor must not read before findings freeze.
 VERIFIER_PRIVATE_KINDS = {"verifier_checkpoint"}
 
+# Role checkpoints (session-resume protocol) are role-aware, not a
+# blanket blind kind: an executor checkpoint is verifier-blinded and a
+# verifier checkpoint is executor-private before findings freeze, while
+# same-role and coordinator reads work. See read().
+OPPOSING_ROLES = {"executor": "verifier", "verifier": "executor"}
+
 
 class AccessRefused(Exception):
     pass
@@ -106,9 +112,27 @@ class EvidenceStore:
             raise AccessRefused(
                 "verifier cannot read executor evidence / ledger / staging "
                 f"for {contract_id} before findings freeze")
-        return [r for r in self._records
-                if r.contract_id == contract_id
-                and (kind is None or r.kind == kind)]
+        records = [r for r in self._records
+                   if r.contract_id == contract_id
+                   and (kind is None or r.kind == kind)]
+        if not self.findings_frozen(contract_id):
+            opposing = OPPOSING_ROLES.get(role)
+            if kind == "role_checkpoint" and opposing is not None and any(
+                    r.actor_role == opposing for r in records):
+                raise AccessRefused(
+                    f"{role} cannot read {opposing} role checkpoints for "
+                    f"{contract_id} before findings freeze (blindness "
+                    "preserved; claim reads go through the resume "
+                    "protocol)")
+            if kind is None:
+                # Unfiltered reads never leak opposing-role checkpoints
+                # (or verifier-private records to the executor).
+                records = [r for r in records if not (
+                    (r.kind == "role_checkpoint"
+                     and r.actor_role == opposing)
+                    or (role == "executor"
+                        and r.kind in VERIFIER_PRIVATE_KINDS))]
+        return records
 
     def find(self, contract_id: str, kind: str) -> list:
         """Engine-internal lookup (precondition checks), not a role read."""

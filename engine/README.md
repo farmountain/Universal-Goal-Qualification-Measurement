@@ -136,6 +136,41 @@ Pure Python 3 stdlib. No network calls in the engine core.
      over the 272-page universe runs paced across quota windows
      beside the proof records.
 
+## Session-resume protocol (role checkpoint/claim)
+
+Role identity is bound to a role slot, not an agent process
+(`ugqm_engine/session_resume.py`, generalising the verifier Fix 3
+precedent to all roles). An incarnation checkpoints into the
+hash-chained store (`role_checkpoint`: contract version + frozen
+content hash, role, `role_slot_id`, incarnation, per-slot monotonic
+`checkpoint_seq`, phase, cursor, canonical-JSON state ≤64 KiB with
+exact round-trip, `state_hash`, `inputs_hash`, `completed_step_ids`
+idempotency ledger, `outputs_manifest_hash`) and may then terminate.
+A fresh session claims the same slot (`role_claimed`: from checkpoint
+seq + checkpoint record hash, new incarnation, claim basis) and
+rehydrates state identical by hash; `role_completed` (final outputs
+hash) is terminal for the slot. Claim validation refuses, in code:
+stale checkpoint, double claim, completed slot (and checkpoint after
+completion), tampered state (`state_hash` mismatch or broken chain),
+wrong contract version/hash, role mismatch, incarnation ≠ previous
++ 1, a second rehydration in one slot, and oversize / non-JSON /
+non-round-tripping state is refused at checkpoint time. Blindness is
+preserved role-aware in the store: executor checkpoints are
+verifier-blinded and verifier checkpoints executor-private before
+findings freeze; same-role and coordinator reads work, and claim
+reads go through the protocol, not raw opposing-role store reads.
+Counting: `cost_metrics` reports `agent_sessions` as distinct role
+slots (legacy `session_invoked` without a slot id and tier1/tier2
+ingested outputs count one slot each), `agent_session_incarnations`
+as the raw spawn count, and `role_rehydrations` — slot counting never
+hides spawns.
+
+Honest limits: runtime session resume is **not** fixed — a terminal
+session stays terminal; the protocol routes around it by having a
+fresh session claim the slot. Role is asserted by the caller, not
+authenticated: the protocol validates lineage, hashes and counting,
+not identity, and no session-authentication claim is made.
+
 ## Run the tests
 
 ```sh
