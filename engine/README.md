@@ -205,6 +205,17 @@ freeze refused, executor material in presentation refused, tampered
 frozen findings detected, non-contracted boundary change fails the
 criterion, absent blind spots block Gate 1.
 
+- *Token economics wiring* (`ugqm_engine/economics.py`, 2026-12-30):
+  role/slot/incarnation -> agent_id mapping recorded in the evidence
+  store at dispatch (multiple incarnations per slot; attribution
+  rewrite refused), read-only usage-query SQL helper for the
+  runtime's per-agent/per-message token table, per-slot and run-total
+  economics records with measured/partial/unavailable labelling
+  (unavailable is never zero, never estimated), overhead-inclusion
+  note on every record, dollar figures only as a labelled upper
+  bound with a named rate source. Engine core still makes no
+  database or network calls; the operator runs the query.
+
 ## What this does not do
 
 - No second proof run — separately gated at its Gate 1.

@@ -69,6 +69,10 @@ from .execution import (
     simulate_render,
 )
 from .session_resume import ResumeRefused, SessionResume, slot_accounting
+from .economics import (
+    EconomicsRefused, agent_mapping, build_economics_records,
+    record_agent_mapping, record_economics, token_usage_sql,
+)
 
 __all__ = [
     "AmbiguityItem",
@@ -138,4 +142,10 @@ __all__ = [
     "ResumeRefused",
     "SessionResume",
     "slot_accounting",
+    "EconomicsRefused",
+    "agent_mapping",
+    "build_economics_records",
+    "record_agent_mapping",
+    "record_economics",
+    "token_usage_sql",
 ]
